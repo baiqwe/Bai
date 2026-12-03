@@ -1,5 +1,8 @@
 # 资产沉淀与同步日志
 
+## 2026-12-03 — Codex 规则归档
+- `[CREATE]` `01-bootstrap/rules/website-change-rules.md`：归档存量保护与网站改动审批规范，补充首页导航及索引。
+
 ## 2026-12-03 — v2 架构升级：[CREATE/UPGRADE] 可迁移 Skill + 建站 6 阶段细分 + 爬虫/雷达同步 + LLM-Wiki 引擎
 - `[CREATE]` 封装可迁移核心 Skill `bai-knowledge-curator`（`01-bootstrap/skills/bai-knowledge-curator/` 及 `02-ai-craft/skills/agents-and-ops/bai-knowledge-curator/`），内置 `wiki_dedup_check.py` 与 `sanitize_check.py`，并在 `README.md` 提供给任意新 Agent 的一键启动指令。
 - `[UPGRADE]` 将 `03-site-building/` 从 4 个粗目录重构为 **6 大阶段 × 15 个精细子目录**（找词挖掘 / 立项域名 / 建站前端 / SEO与外链 / 运营变现 / 爬虫与运维）。

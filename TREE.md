@@ -21,7 +21,8 @@ Bai/
 │   │       └── scripts/{wiki_dedup_check.py, sanitize_check.py}
 │   ├── rules/
 │   │   ├── global-rules.md                                       # 全局站长与协作规范（脱敏）
-│   │   └── cross-agent-curation-protocol.md                      # 多 Agent 协作投递协议
+│   │   ├── cross-agent-curation-protocol.md                      # 多 Agent 协作投递协议
+│   │   └── website-change-rules.md                               # 网站改动审批与存量保护
 │   └── agents/{hermes, data-finder, curator}/                  # 现有 3 套 Bot 的 SOUL / MEMORY 快照（脱敏）
 │
 ├── 02-ai-craft/                                                  # 【AI 使用姿势与能力资产】

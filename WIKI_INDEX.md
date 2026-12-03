@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-03｜共收录 **45** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-03｜共收录 **46** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -15,6 +15,7 @@
 | [`01-bootstrap/agents/hermes/SOUL.md`](./01-bootstrap/agents/hermes/SOUL.md) | Hermes | - | 2026-12-03 |
 | [`01-bootstrap/rules/cross-agent-curation-protocol.md`](./01-bootstrap/rules/cross-agent-curation-protocol.md) | 多 Agent 协作与 LLM-Wiki 沉淀协议 | `多Agent`, `协作投递`, `LLM-Wiki` | 2026-12-03 |
 | [`01-bootstrap/rules/global-rules.md`](./01-bootstrap/rules/global-rules.md) | 全局规则与站长配置（脱敏版） | `全局规则`, `站长配置`, `脱敏` | 2026-12-03 |
+| [`01-bootstrap/rules/website-change-rules.md`](./01-bootstrap/rules/website-change-rules.md) | 网站改动规则：严格保护存量内容 | `网站改动`, `SEO`, `审批` | 2026-12-03 |
 | [`02-ai-craft/mcp/README.md`](./02-ai-craft/mcp/README.md) | MCP 能力清单与脱敏接入指南 | `MCP`, `gefeisites`, `scrapling`, `脱敏模板` | 2026-12-03 |
 | [`02-ai-craft/playbooks/multi-agent-collaboration.md`](./02-ai-craft/playbooks/multi-agent-collaboration.md) | 多 Agent 分工与协作姿势 | `多Agent`, `Orca`, `协作姿势` | 2026-12-03 |
 | [`02-ai-craft/playbooks/ui-design-with-ai.md`](./02-ai-craft/playbooks/ui-design-with-ai.md) | AI 做前端与 UI 设计的实战姿势（索引） | `AI使用姿势`, `前端UI`, `交叉索引` | 2026-12-03 |
