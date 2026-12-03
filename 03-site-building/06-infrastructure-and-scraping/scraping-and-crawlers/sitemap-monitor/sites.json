@@ -1,0 +1,2426 @@
+[
+ {
+  "name": "CapCut (剪映海外)",
+  "domain": "capcut.com",
+  "sitemap": "https://www.capcut.com/sitemap.xml",
+  "category": "video",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "civitai.com",
+  "domain": "civitai.com",
+  "sitemap": "https://civitai.com/sitemap.xml",
+  "category": "图像/模型",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Copy.ai",
+  "domain": "copy.ai",
+  "sitemap": "https://www.copy.ai/sitemap.xml",
+  "category": "text",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "VistaCreate",
+  "domain": "create.vista.com",
+  "sitemap": "https://create.vista.com/sitemap.xml",
+  "category": "AI设计平台",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "deepl.com",
+  "domain": "deepl.com",
+  "sitemap": "https://www.deepl.com/sitemap.xml",
+  "category": "AI翻译",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Descript",
+  "domain": "descript.com",
+  "sitemap": "https://www.descript.com/sitemap.xml",
+  "category": "audio",
+  "priority": 3,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "Microsoft Designer",
+  "domain": "designer.microsoft.com",
+  "sitemap": "https://designer.microsoft.com/sitemap.xml",
+  "category": "AI设计平台",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "designevo.com",
+  "domain": "designevo.com",
+  "sitemap": "https://www.designevo.com/sitemap.xml",
+  "category": "AI Logo",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "ElevenLabs",
+  "domain": "elevenlabs.io",
+  "sitemap": "https://elevenlabs.io/sitemap.xml",
+  "category": "audio",
+  "priority": 3,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "Figma",
+  "domain": "figma.com",
+  "sitemap": "https://www.figma.com/sitemap.xml",
+  "category": "design",
+  "priority": 3,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "Filmora (Wondershare)",
+  "domain": "filmora.wondershare.com",
+  "sitemap": "https://filmora.wondershare.com/sitemap.xml",
+  "category": "video",
+  "priority": 3,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "firefly.adobe.com",
+  "domain": "firefly.adobe.com",
+  "sitemap": "https://firefly.adobe.com/sitemap.xml",
+  "category": "图像",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "fotor.com",
+  "domain": "fotor.com",
+  "sitemap": "https://www.fotor.com/sitemap.xml",
+  "category": "AI图像编辑",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Framer",
+  "domain": "framer.com",
+  "sitemap": "https://www.framer.com/sitemap.xml",
+  "category": "AI建站",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "GitHub Copilot",
+  "domain": "github.com",
+  "sitemap": "https://github.com/sitemap.xml",
+  "category": "AI代码",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "Grammarly",
+  "domain": "grammarly.com",
+  "sitemap": "https://www.grammarly.com/sitemap.xml",
+  "category": "text",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "HeyGen",
+  "domain": "heygen.com",
+  "sitemap": "https://www.heygen.com/sitemap.xml",
+  "category": "video",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Hostinger AI",
+  "domain": "hostinger.com",
+  "sitemap": "https://www.hostinger.com/sitemap.xml",
+  "category": "AI建站",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "HubSpot AI",
+  "domain": "hubspot.com",
+  "sitemap": "https://www.hubspot.com/sitemap.xml",
+  "category": "AI营销",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "HuggingFace",
+  "domain": "huggingface.co",
+  "sitemap": "https://huggingface.co/sitemap.xml",
+  "category": "image",
+  "priority": 3,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "Ideogram",
+  "domain": "ideogram.ai",
+  "sitemap": "https://ideogram.ai/sitemap.xml",
+  "category": "AI生图",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "ilovepdf.com",
+  "domain": "ilovepdf.com",
+  "sitemap": "https://www.ilovepdf.com/sitemap.xml",
+  "category": "AI PDF",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "invideo.io",
+  "domain": "invideo.io",
+  "sitemap": "https://invideo.io/sitemap_index.xml",
+  "category": "视频",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Jasper AI",
+  "domain": "jasper.ai",
+  "sitemap": "https://www.jasper.ai/sitemap.xml",
+  "category": "text",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "leonardo.ai",
+  "domain": "leonardo.ai",
+  "sitemap": "https://leonardo.ai/sitemap.xml",
+  "category": "AI图像",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "MagicSlides",
+  "domain": "magicslides.app",
+  "sitemap": "https://www.magicslides.app/sitemap.xml",
+  "category": "AI PPT",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "Mailchimp",
+  "domain": "mailchimp.com",
+  "sitemap": "https://mailchimp.com/sitemap.xml",
+  "category": "AI营销",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "midjourney.com",
+  "domain": "midjourney.com",
+  "sitemap": "https://www.midjourney.com/sitemap.xml",
+  "category": "AI图像",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Notion (AI)",
+  "domain": "notion.so",
+  "sitemap": "https://www.notion.so/sitemap.xml",
+  "category": "text",
+  "priority": 3,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "OpenAI",
+  "domain": "openai.com",
+  "sitemap": "https://openai.com/sitemap.xml",
+  "category": "image",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "otter.ai",
+  "domain": "otter.ai",
+  "sitemap": "https://otter.ai/sitemap.xml",
+  "category": "AI转录",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Pebblely AI",
+  "domain": "pebblely.com",
+  "sitemap": "https://pebblely.com/sitemap.xml",
+  "category": "AI电商摄影",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "PhotoAI",
+  "domain": "photoai.com",
+  "sitemap": "https://photoai.com/sitemap.xml",
+  "category": "AI头像",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "PhotoRoom",
+  "domain": "photoroom.com",
+  "sitemap": "https://www.photoroom.com/sitemap.xml",
+  "category": "image",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "picsart.com",
+  "domain": "picsart.com",
+  "sitemap": "https://picsart.com/sitemap.xml",
+  "category": "AI图像/社区",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "OpenAI Platform",
+  "domain": "platform.openai.com",
+  "sitemap": "https://platform.openai.com/sitemap.xml",
+  "category": "AI平台",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "Plus AI",
+  "domain": "plusdocs.com",
+  "sitemap": "https://www.plusdocs.com/sitemap.xml",
+  "category": "AI PPT",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "reimaginehome.ai",
+  "domain": "reimaginehome.ai",
+  "sitemap": "https://reimaginehome.ai/sitemap.xml",
+  "category": "AI室内",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "remini.ai",
+  "domain": "remini.ai",
+  "sitemap": "https://remini.ai/sitemap.xml",
+  "category": "AI修图",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Remove.bg",
+  "domain": "remove.bg",
+  "sitemap": "https://www.remove.bg/sitemap.xml",
+  "category": "image",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "RunwayML",
+  "domain": "runwayml.com",
+  "sitemap": "https://runwayml.com/sitemap.xml",
+  "category": "video",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Shopify AI",
+  "domain": "shopify.com",
+  "sitemap": "https://www.shopify.com/sitemap.xml",
+  "category": "AI电商",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "smallpdf.com",
+  "domain": "smallpdf.com",
+  "sitemap": "https://smallpdf.com/sitemap.xml",
+  "category": "AI PDF",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Smartling",
+  "domain": "smartling.com",
+  "sitemap": "https://www.smartling.com/sitemap.xml",
+  "category": "AI翻译",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "Speechify",
+  "domain": "speechify.com",
+  "sitemap": "https://speechify.com/sitemap.xml",
+  "category": "audio",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "stability.ai",
+  "domain": "stability.ai",
+  "sitemap": "https://stability.ai/sitemap.xml",
+  "category": "图像",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Suno AI",
+  "domain": "suno.com",
+  "sitemap": "https://suno.com/sitemap.xml",
+  "category": "AI音乐",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "Synthesia",
+  "domain": "synthesia.io",
+  "sitemap": "https://www.synthesia.io/sitemap.xml",
+  "category": "video",
+  "priority": 3,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Transifex",
+  "domain": "transifex.com",
+  "sitemap": "https://www.transifex.com/sitemap.xml",
+  "category": "AI翻译",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "Trint",
+  "domain": "trint.com",
+  "sitemap": "https://trint.com/sitemap.xml",
+  "category": "AI语音转文字",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "vanceai.com",
+  "domain": "vanceai.com",
+  "sitemap": "https://vanceai.com/sitemap.xml",
+  "category": "AI放大",
+  "priority": 3,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "VEED.io",
+  "domain": "veed.io",
+  "sitemap": "https://www.veed.io/sitemap.xml",
+  "category": "video",
+  "priority": 3,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "Webflow",
+  "domain": "webflow.com",
+  "sitemap": "https://webflow.com/sitemap.xml",
+  "category": "AI建站",
+  "priority": 3,
+  "source": "work-v4"
+ },
+ {
+  "name": "Wix (AI建站)",
+  "domain": "wix.com",
+  "sitemap": "https://www.wix.com/sitemap.xml",
+  "category": "design",
+  "priority": 3,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "10Web",
+  "domain": "10web.io",
+  "sitemap": "https://10web.io/sitemap.xml",
+  "category": "design",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "adalo.com",
+  "domain": "adalo.com",
+  "sitemap": "https://www.adalo.com/sitemap.xml",
+  "category": "AI应用生成",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "AdCreative.ai",
+  "domain": "adcreative.ai",
+  "sitemap": "https://www.adcreative.ai/sitemap.xml",
+  "category": "AI电商广告",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "adobe-acrobat.com",
+  "domain": "adobe-acrobat.com",
+  "sitemap": "https://www.adobe.com/acrobat/sitemap-index.xml",
+  "category": "AI综合/PDF",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "adobe-creativecloud.com",
+  "domain": "adobe-creativecloud.com",
+  "sitemap": "https://www.adobe.com/creativecloud/sitemap-index.xml",
+  "category": "AI创意云",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "adobe-learn.com",
+  "domain": "adobe-learn.com",
+  "sitemap": "https://www.adobe.com/learn/sitemap_index.xml",
+  "category": "AI教程",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Adobe Express",
+  "domain": "adobe.com",
+  "sitemap": "https://www.adobe.com/express/sitemap-index.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "aiimagegenerator.org",
+  "domain": "aiimagegenerator.org",
+  "sitemap": "https://aiimagegenerator.org/sitemap.xml",
+  "category": "AI图像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Aiva AI",
+  "domain": "aiva.ai",
+  "sitemap": "https://www.aiva.ai/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Animaker",
+  "domain": "animaker.com",
+  "sitemap": "https://www.animaker.com/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "AnimeGen",
+  "domain": "animegen.ai",
+  "sitemap": "https://animegen.ai/sitemap.xml",
+  "category": "AI动漫",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "anyword.ai",
+  "domain": "anyword.ai",
+  "sitemap": "https://anyword.ai/sitemap.xml",
+  "category": "AI文案",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Anyword",
+  "domain": "anyword.com",
+  "sitemap": "https://www.anyword.com/sitemap.xml",
+  "category": "text",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Aragon AI",
+  "domain": "aragon.ai",
+  "sitemap": "https://www.aragon.ai/sitemap.xml",
+  "category": "AI头像",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "architext.ai",
+  "domain": "architext.ai",
+  "sitemap": "https://architext.ai/sitemap.xml",
+  "category": "AI建筑",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "artbreeder.com",
+  "domain": "artbreeder.com",
+  "sitemap": "https://www.artbreeder.com/sitemap.xml",
+  "category": "AI艺术",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Artguru AI",
+  "domain": "artguru.ai",
+  "sitemap": "https://www.artguru.ai/sitemap.xml",
+  "category": "AI生图",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "AvatarAI",
+  "domain": "avatarai.me",
+  "sitemap": "https://avatarai.me/sitemap.xml",
+  "category": "avatar",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "aviaryai.com",
+  "domain": "aviaryai.com",
+  "sitemap": "https://aviaryai.com/sitemap.xml",
+  "category": "AI头像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Bannerbear",
+  "domain": "bannerbear.com",
+  "sitemap": "https://www.bannerbear.com/sitemap.xml",
+  "category": "AI电商摄影",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Beatoven.ai",
+  "domain": "beatoven.ai",
+  "sitemap": "https://www.beatoven.ai/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "Beautiful.ai",
+  "domain": "beautiful.ai",
+  "sitemap": "https://www.beautiful.ai/sitemap.xml",
+  "category": "text",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "bigjpg.com",
+  "domain": "bigjpg.com",
+  "sitemap": "https://bigjpg.com/sitemap.xml",
+  "category": "AI放大",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "blackbox.ai",
+  "domain": "blackbox.ai",
+  "sitemap": "https://www.blackbox.ai/sitemap.xml",
+  "category": "AI代码",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Bolt.new",
+  "domain": "bolt.new",
+  "sitemap": "https://bolt.new/sitemap.xml",
+  "category": "code",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "Bookmark",
+  "domain": "bookmark.com",
+  "sitemap": "https://www.bookmark.com/sitemap.xml",
+  "category": "AI建站",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Boomy",
+  "domain": "boomy.com",
+  "sitemap": "https://www.boomy.com/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "brandmark.io",
+  "domain": "brandmark.io",
+  "sitemap": "https://brandmark.io/sitemap.xml",
+  "category": "AI Logo",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Bria AI",
+  "domain": "bria.ai",
+  "sitemap": "https://bria.ai/sitemap.xml",
+  "category": "AI生图API",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "cala.ai",
+  "domain": "cala.ai",
+  "sitemap": "https://cala.ai/sitemap.xml",
+  "category": "AI时尚",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Canva",
+  "domain": "canva.com",
+  "sitemap": "https://sitemap.canva.com/sitemap_index.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "Character.ai",
+  "domain": "character.ai",
+  "sitemap": "https://www.character.ai/sitemap.xml",
+  "category": "text",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "claude.ai",
+  "domain": "claude.ai",
+  "sitemap": "https://claude.ai/sitemap.xml",
+  "category": "AI对话",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "cleanup.pictures",
+  "domain": "cleanup.pictures",
+  "sitemap": "https://cleanup.pictures/sitemap.xml",
+  "category": "AI修图",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "clipchamp.com",
+  "domain": "clipchamp.com",
+  "sitemap": "https://clipchamp.com/sitemap.xml",
+  "category": "AI视频编辑",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Clipdrop",
+  "domain": "clipdrop.co",
+  "sitemap": "https://clipdrop.co/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Codeium",
+  "domain": "codeium.com",
+  "sitemap": "https://codeium.com/sitemap.xml",
+  "category": "code",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "collov.ai",
+  "domain": "collov.ai",
+  "sitemap": "https://collov.ai/sitemap.xml",
+  "category": "AI室内",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "ComfyUI (comfy.org)",
+  "domain": "comfy.org",
+  "sitemap": "https://www.comfy.org/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "coolors.co",
+  "domain": "coolors.co",
+  "sitemap": "https://coolors.co/sitemap.xml",
+  "category": "AI配色",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "craiyon.com",
+  "domain": "craiyon.com",
+  "sitemap": "https://craiyon.com/sitemap.xml",
+  "category": "AI图像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Cursor",
+  "domain": "cursor.com",
+  "sitemap": "https://www.cursor.com/sitemap.xml",
+  "category": "code",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "cursor.sh",
+  "domain": "cursor.sh",
+  "sitemap": "https://cursor.sh/sitemap.xml",
+  "category": "AI代码IDE",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Cutout.Pro",
+  "domain": "cutout.pro",
+  "sitemap": "https://www.cutout.pro/sitemap.xml",
+  "category": "AI修图",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "D-ID",
+  "domain": "d-id.com",
+  "sitemap": "https://www.d-id.com/sitemap.xml",
+  "category": "avatar",
+  "priority": 2,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "Dawn AI",
+  "domain": "dawnai.com",
+  "sitemap": "https://dawnai.com/sitemap.xml",
+  "category": "AI生图",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Decktopus",
+  "domain": "decktopus.com",
+  "sitemap": "https://www.decktopus.com/sitemap.xml",
+  "category": "AI PPT",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "deep-poet.com",
+  "domain": "deep-poet.com",
+  "sitemap": "https://deep-poet.com/sitemap.xml",
+  "category": "AI诗歌",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "DeepAI",
+  "domain": "deepai.org",
+  "sitemap": "https://deepai.org/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "DeepBrain",
+  "domain": "deepbrain.io",
+  "sitemap": "https://www.deepbrain.io/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "deepdreamgenerator.com",
+  "domain": "deepdreamgenerator.com",
+  "sitemap": "https://deepdreamgenerator.com/sitemap.xml",
+  "category": "AI图像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "DeepMotion",
+  "domain": "deepmotion.com",
+  "sitemap": "https://www.deepmotion.com/sitemap.xml",
+  "category": "3d",
+  "priority": 2,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "deepseek.com",
+  "domain": "deepseek.com",
+  "sitemap": "https://www.deepseek.com/sitemap.xml",
+  "category": "AI对话",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "designs.ai",
+  "domain": "designs.ai",
+  "sitemap": "https://designs.ai/sitemap.xml",
+  "category": "AI设计",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Devin AI",
+  "domain": "devin.ai",
+  "sitemap": "https://devin.ai/sitemap.xml",
+  "category": "code",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "Dify AI",
+  "domain": "dify.ai",
+  "sitemap": "https://dify.ai/sitemap.xml",
+  "category": "code",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "dishgen.com",
+  "domain": "dishgen.com",
+  "sitemap": "https://dishgen.com/sitemap.xml",
+  "category": "AI食谱",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Dorik",
+  "domain": "dorik.com",
+  "sitemap": "https://dorik.com/sitemap.xml",
+  "category": "design",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "dreamstudio.ai",
+  "domain": "dreamstudio.ai",
+  "sitemap": "https://dreamstudio.ai/sitemap.xml",
+  "category": "AI图像",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Dubverse",
+  "domain": "dubverse.ai",
+  "sitemap": "https://dubverse.ai/sitemap.xml",
+  "category": "AI视频配音",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Duolingo",
+  "domain": "duolingo.com",
+  "sitemap": "https://www.duolingo.com/sitemap.xml",
+  "category": "AI教育",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Durable",
+  "domain": "durable.co",
+  "sitemap": "https://durable.co/sitemap.xml",
+  "category": "design",
+  "priority": 2,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "Dzine",
+  "domain": "dzine.ai",
+  "sitemap": "https://www.dzine.ai/sitemap.xml",
+  "category": "AI生图/设计",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "elai.io",
+  "domain": "elai.io",
+  "sitemap": "https://elai.io/sitemap_index.xml",
+  "category": "视频",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "enhancv.com",
+  "domain": "enhancv.com",
+  "sitemap": "https://enhancv.com/sitemap.xml",
+  "category": "AI简历",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Factory AI",
+  "domain": "factory.ai",
+  "sitemap": "https://factory.ai/sitemap.xml",
+  "category": "code",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "fathom.video",
+  "domain": "fathom.video",
+  "sitemap": "https://fathom.video/sitemap.xml",
+  "category": "AI会议",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "fireflies.ai",
+  "domain": "fireflies.ai",
+  "sitemap": "https://fireflies.ai/sitemap.xml",
+  "category": "AI会议",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "fitbod.me",
+  "domain": "fitbod.me",
+  "sitemap": "https://fitbod.me/sitemap.xml",
+  "category": "AI健身",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "flair.ai",
+  "domain": "flair.ai",
+  "sitemap": "https://flair.ai/sitemap.xml",
+  "category": "AI产品摄影",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "flexclip.com",
+  "domain": "flexclip.com",
+  "sitemap": "https://www.flexclip.com/sitemap.xml",
+  "category": "AI视频",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "fliki.ai",
+  "domain": "fliki.ai",
+  "sitemap": "https://fliki.ai/sitemap_index.xml",
+  "category": "视频/语音",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "flourish.studio",
+  "domain": "flourish.studio",
+  "sitemap": "https://flourish.studio/sitemap.xml",
+  "category": "AI数据可视化",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Frase.io",
+  "domain": "frase.io",
+  "sitemap": "https://www.frase.io/sitemap.xml",
+  "category": "text",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Futurepedia",
+  "domain": "futurepedia.io",
+  "sitemap": "https://www.futurepedia.io/sitemap.xml",
+  "category": "general",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "gamma.app",
+  "domain": "gamma.app",
+  "sitemap": "https://gamma.app/sitemap.xml",
+  "category": "AI演示",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "gemini.google.com",
+  "domain": "gemini.google.com",
+  "sitemap": "https://gemini.google.com/sitemap.xml",
+  "category": "AI对话",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "gencraft.com",
+  "domain": "gencraft.com",
+  "sitemap": "https://gencraft.com/sitemap.xml",
+  "category": "图像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Generated Photos",
+  "domain": "generated.photos",
+  "sitemap": "https://generated.photos/sitemap.xml",
+  "category": "avatar",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "GetImg",
+  "domain": "getimg.ai",
+  "sitemap": "https://getimg.ai/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "glideapps.com",
+  "domain": "glideapps.com",
+  "sitemap": "https://www.glideapps.com/sitemap.xml",
+  "category": "AI应用生成",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Godmode.space",
+  "domain": "godmode.space",
+  "sitemap": "https://godmode.space/sitemap.xml",
+  "category": "general",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "GoEnhance",
+  "domain": "goenhance.ai",
+  "sitemap": "https://www.goenhance.ai/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "HailuoAI (海螺)",
+  "domain": "hailuoai.video",
+  "sitemap": "https://hailuoai.video/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "HeadshotPro",
+  "domain": "headshotpro.com",
+  "sitemap": "https://www.headshotpro.com/sitemap.xml",
+  "category": "AI头像",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "homestyler.com",
+  "domain": "homestyler.com",
+  "sitemap": "https://www.homestyler.com/sitemap.xml",
+  "category": "AI室内",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "hotpot.ai",
+  "domain": "hotpot.ai",
+  "sitemap": "https://hotpot.ai/sitemap.xml",
+  "category": "AI图像/设计",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "huemint.com",
+  "domain": "huemint.com",
+  "sitemap": "https://huemint.com/sitemap.xml",
+  "category": "AI配色",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "HyperWrite",
+  "domain": "hyperwriteai.com",
+  "sitemap": "https://hyperwriteai.com/sitemap.xml",
+  "category": "AI写作",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "ILoveIMG",
+  "domain": "iloveimg.com",
+  "sitemap": "https://www.iloveimg.com/sitemap.xml",
+  "category": "AI图片工具",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "imagine.art",
+  "domain": "imagine.art",
+  "sitemap": "https://imagine.art/sitemap.xml",
+  "category": "AI图像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Intercom",
+  "domain": "intercom.com",
+  "sitemap": "https://www.intercom.com/sitemap.xml",
+  "category": "AI客服",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "interiorai.com",
+  "domain": "interiorai.com",
+  "sitemap": "https://interiorai.com/sitemap.xml",
+  "category": "AI室内",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Jimdo",
+  "domain": "jimdo.com",
+  "sitemap": "https://www.jimdo.com/sitemap.xml",
+  "category": "AI建站",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "即梦(字节)",
+  "domain": "jimeng.jd.com",
+  "sitemap": "https://jimeng.jd.com/sitemap.xml",
+  "category": "AI绘画/视频(中国)",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "jotform.com",
+  "domain": "jotform.com",
+  "sitemap": "https://www.jotform.com/sitemap.xml",
+  "category": "AI表单",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Kaedim",
+  "domain": "kaedim.com",
+  "sitemap": "https://www.kaedim.com/sitemap.xml",
+  "category": "3d",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "kaedim3d.com",
+  "domain": "kaedim3d.com",
+  "sitemap": "https://kaedim3d.com/sitemap.xml",
+  "category": "AI 3D",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "kaiber.ai",
+  "domain": "kaiber.ai",
+  "sitemap": "https://kaiber.ai/sitemap.xml",
+  "category": "视频/图像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "kapwing.com",
+  "domain": "kapwing.com",
+  "sitemap": "https://www.kapwing.com/sitemap.xml",
+  "category": "AI视频/表情包",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Khan Academy",
+  "domain": "khanacademy.org",
+  "sitemap": "https://www.khanacademy.org/sitemap.xml",
+  "category": "AI教育",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "kickresume.com",
+  "domain": "kickresume.com",
+  "sitemap": "https://kickresume.com/sitemap.xml",
+  "category": "AI简历",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Klaviyo",
+  "domain": "klaviyo.com",
+  "sitemap": "https://www.klaviyo.com/sitemap.xml",
+  "category": "AI营销",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Kling (可灵)",
+  "domain": "klingai.com",
+  "sitemap": "https://klingai.com/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Komo Search",
+  "domain": "komo.ai",
+  "sitemap": "https://komo.ai/sitemap.xml",
+  "category": "general",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Krea.ai",
+  "domain": "krea.ai",
+  "sitemap": "https://www.krea.ai/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "Krisp AI",
+  "domain": "krisp.ai",
+  "sitemap": "https://krisp.ai/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Labelbox",
+  "domain": "labelbox.com",
+  "sitemap": "https://labelbox.com/sitemap.xml",
+  "category": "AI数据",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Lalal.ai",
+  "domain": "lalal.ai",
+  "sitemap": "https://www.lalal.ai/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "languagetool.org",
+  "domain": "languagetool.org",
+  "sitemap": "https://languagetool.org/sitemap.xml",
+  "category": "文本",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Let Enhance",
+  "domain": "letsenhance.io",
+  "sitemap": "https://letsenhance.io/sitemap-index.xml",
+  "category": "AI修图增强",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Lingyiwanwu (零一万物)",
+  "domain": "lingyiwanwu.com",
+  "sitemap": "https://www.lingyiwanwu.com/sitemap.xml",
+  "category": "text",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "listnr.ai",
+  "domain": "listnr.ai",
+  "sitemap": "https://listnr.ai/sitemap.xml",
+  "category": "AI语音",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "logoai.com",
+  "domain": "logoai.com",
+  "sitemap": "https://logoai.com/sitemap.xml",
+  "category": "AI Logo",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "logomaster.ai",
+  "domain": "logomaster.ai",
+  "sitemap": "https://logomaster.ai/sitemap.xml",
+  "category": "AI Logo",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Lokalise",
+  "domain": "lokalise.com",
+  "sitemap": "https://lokalise.com/sitemap.xml",
+  "category": "AI翻译",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "looka.com",
+  "domain": "looka.com",
+  "sitemap": "https://looka.com/sitemap.xml",
+  "category": "AI Logo",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Lovable",
+  "domain": "lovable.dev",
+  "sitemap": "https://lovable.dev/sitemap.xml",
+  "category": "code",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "Lovo.ai",
+  "domain": "lovo.ai",
+  "sitemap": "https://lovo.ai/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "LumaLabs Dream Machine",
+  "domain": "lumalabs.ai",
+  "sitemap": "https://lumalabs.ai/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Lumen5",
+  "domain": "lumen5.com",
+  "sitemap": "https://lumen5.com/sitemap.xml",
+  "category": "AI视频创作",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "lyrics.ai",
+  "domain": "lyrics.ai",
+  "sitemap": "https://lyrics.ai/sitemap.xml",
+  "category": "AI歌词",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Mage.space",
+  "domain": "mage.space",
+  "sitemap": "https://www.mage.space/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "magisto.com",
+  "domain": "magisto.com",
+  "sitemap": "https://www.magisto.com/sitemap.xml",
+  "category": "AI视频",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Magnific (Freepik)",
+  "domain": "magnific.com",
+  "sitemap": "https://www.magnific.com/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "maket.ai",
+  "domain": "maket.ai",
+  "sitemap": "https://maket.ai/sitemap.xml",
+  "category": "AI建筑",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "MasterpieceX",
+  "domain": "masterpiecex.com",
+  "sitemap": "https://www.masterpiecex.com/sitemap.xml",
+  "category": "3d",
+  "priority": 2,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "masterwriter.com",
+  "domain": "masterwriter.com",
+  "sitemap": "https://masterwriter.com/sitemap.xml",
+  "category": "AI写作/歌词",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Meshy",
+  "domain": "meshy.ai",
+  "sitemap": "https://www.meshy.ai/sitemap.xml",
+  "category": "3d",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Moises",
+  "domain": "moises.ai",
+  "sitemap": "https://moises.ai/sitemap.xml",
+  "category": "AI音乐分离",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "morphstudio.com",
+  "domain": "morphstudio.com",
+  "sitemap": "https://morphstudio.com/sitemap.xml",
+  "category": "AI视频",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "mubert.com",
+  "domain": "mubert.com",
+  "sitemap": "https://mubert.com/sitemap.xml",
+  "category": "音乐",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Murf.ai",
+  "domain": "murf.ai",
+  "sitemap": "https://murf.ai/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "namelix.com",
+  "domain": "namelix.com",
+  "sitemap": "https://namelix.com/sitemap.xml",
+  "category": "AI命名",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "NaturalReaders",
+  "domain": "naturalreaders.com",
+  "sitemap": "https://www.naturalreaders.com/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "Neural.Love",
+  "domain": "neural.love",
+  "sitemap": "https://neural.love/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "neuroflash.com",
+  "domain": "neuroflash.com",
+  "sitemap": "https://neuroflash.com/sitemap_index.xml",
+  "category": "文案",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "nightcafe.studio",
+  "domain": "nightcafe.studio",
+  "sitemap": "https://nightcafe.studio/sitemap.xml",
+  "category": "AI艺术",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "NovelAI",
+  "domain": "novelai.net",
+  "sitemap": "https://novelai.net/sitemap.xml",
+  "category": "AI生图/小说",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "openart.ai",
+  "domain": "openart.ai",
+  "sitemap": "https://openart.ai/sitemap.xml",
+  "category": "图像/画廊",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Opus Clip",
+  "domain": "opus.pro",
+  "sitemap": "https://www.opus.pro/sitemap.xml",
+  "category": "AI视频切片",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "perchance.org",
+  "domain": "perchance.org",
+  "sitemap": "https://perchance.org/sitemap.xml",
+  "category": "AI随机",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Perplexity",
+  "domain": "perplexity.ai",
+  "sitemap": "https://www.perplexity.ai/sitemap.xml",
+  "category": "text",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "persona.ai",
+  "domain": "persona.ai",
+  "sitemap": "https://persona.ai/sitemap_index.xml",
+  "category": "AI形象",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "PFPMaker",
+  "domain": "pfpmaker.com",
+  "sitemap": "https://pfpmaker.com/sitemap.xml",
+  "category": "avatar",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "phind.com",
+  "domain": "phind.com",
+  "sitemap": "https://www.phind.com/sitemap.xml",
+  "category": "AI代码/搜索",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "photoleap.ai",
+  "domain": "photoleap.ai",
+  "sitemap": "https://photoleap.ai/sitemap.xml",
+  "category": "AI修图",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "PhotoLeap",
+  "domain": "photoleapapp.com",
+  "sitemap": "https://photoleapapp.com/sitemap.xml",
+  "category": "AI修图App",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "photosonic.ai",
+  "domain": "photosonic.ai",
+  "sitemap": "https://photosonic.ai/sitemap.xml",
+  "category": "AI头像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "pictory.ai",
+  "domain": "pictory.ai",
+  "sitemap": "https://pictory.ai/sitemap_index.xml",
+  "category": "视频",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Pika",
+  "domain": "pika.art",
+  "sitemap": "https://pika.art/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "pitch.com",
+  "domain": "pitch.com",
+  "sitemap": "https://pitch.com/sitemap.xml",
+  "category": "AI演示",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "PixAI",
+  "domain": "pixai.art",
+  "sitemap": "https://pixai.art/sitemap.xml",
+  "category": "AI动漫",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "pixelcut.ai",
+  "domain": "pixelcut.ai",
+  "sitemap": "https://pixelcut.ai/sitemap.xml",
+  "category": "AI修图",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Pixlr",
+  "domain": "pixlr.com",
+  "sitemap": "https://www.pixlr.com/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "pixverse.ai",
+  "domain": "pixverse.ai",
+  "sitemap": "https://pixverse.ai/sitemap-index.xml",
+  "category": "视频",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Placeit",
+  "domain": "placeit.net",
+  "sitemap": "https://placeit.net/sitemap.xml",
+  "category": "AI设计平台",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "planner5d.com",
+  "domain": "planner5d.com",
+  "sitemap": "https://planner5d.com/sitemap.xml",
+  "category": "AI室内",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Plask AI",
+  "domain": "plask.ai",
+  "sitemap": "https://plask.ai/sitemap.xml",
+  "category": "3d",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "play.ht",
+  "domain": "play.ht",
+  "sitemap": "https://play.ht/sitemap.xml",
+  "category": "AI语音",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Playground AI",
+  "domain": "playground.com",
+  "sitemap": "https://playground.com/sitemap.xml",
+  "category": "AI生图",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "PlaygroundAI",
+  "domain": "playgroundai.com",
+  "sitemap": "https://playgroundai.com/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "POEditor",
+  "domain": "poeditor.com",
+  "sitemap": "https://poeditor.com/sitemap.xml",
+  "category": "AI翻译",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "poem-generator.org.uk",
+  "domain": "poem-generator.org.uk",
+  "sitemap": "https://www.poem-generator.org.uk/sitemap.xml",
+  "category": "AI诗歌",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "poly.cam",
+  "domain": "poly.cam",
+  "sitemap": "https://poly.cam/sitemap.xml",
+  "category": "3D扫描",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "PosterMyWall",
+  "domain": "postermywall.com",
+  "sitemap": "https://www.postermywall.com/sitemap.xml",
+  "category": "AI设计平台",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "postwise.ai",
+  "domain": "postwise.ai",
+  "sitemap": "https://postwise.ai/sitemap.xml",
+  "category": "AI社媒",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Powtoon",
+  "domain": "powtoon.com",
+  "sitemap": "https://www.powtoon.com/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Prodia",
+  "domain": "prodia.com",
+  "sitemap": "https://prodia.com/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "profilepics.ai",
+  "domain": "profilepics.ai",
+  "sitemap": "https://profilepics.ai/sitemap.xml",
+  "category": "AI头像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "promeai.com",
+  "domain": "promeai.com",
+  "sitemap": "https://promeai.com/sitemap.xml",
+  "category": "AI图像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "prometheanai.com",
+  "domain": "prometheanai.com",
+  "sitemap": "https://www.prometheanai.com/sitemap.xml",
+  "category": "AI游戏素材",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "QuillBot",
+  "domain": "quillbot.com",
+  "sitemap": "https://www.quillbot.com/sitemap.xml",
+  "category": "text",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Rask AI",
+  "domain": "rask.ai",
+  "sitemap": "https://www.rask.ai/sitemap.xml",
+  "category": "AI视频翻译",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "readyplayer.me",
+  "domain": "readyplayer.me",
+  "sitemap": "https://readyplayer.me/sitemap.xml",
+  "category": "AI 3D头像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Recraft",
+  "domain": "recraft.ai",
+  "sitemap": "https://www.recraft.ai/sitemap.xml",
+  "category": "design",
+  "priority": 2,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "refabric.com",
+  "domain": "refabric.com",
+  "sitemap": "https://refabric.com/sitemap.xml",
+  "category": "AI时尚",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Reface",
+  "domain": "reface.ai",
+  "sitemap": "https://reface.ai/sitemap.xml",
+  "category": "avatar",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "removal.ai",
+  "domain": "removal.ai",
+  "sitemap": "https://removal.ai/sitemap.xml",
+  "category": "AI修图",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Renderforest",
+  "domain": "renderforest.com",
+  "sitemap": "https://www.renderforest.com/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md+work-v4"
+ },
+ {
+  "name": "Replicate",
+  "domain": "replicate.com",
+  "sitemap": "https://replicate.com/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "Replit",
+  "domain": "replit.com",
+  "sitemap": "https://replit.com/sitemap.xml",
+  "category": "code",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Resemble AI",
+  "domain": "resemble.ai",
+  "sitemap": "https://www.resemble.ai/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "Respeecher",
+  "domain": "respeecher.com",
+  "sitemap": "https://respeecher.com/sitemap.xml",
+  "category": "AI语音",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "resumegenius.com",
+  "domain": "resumegenius.com",
+  "sitemap": "https://resumegenius.com/sitemap.xml",
+  "category": "AI简历",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "reverso.net",
+  "domain": "reverso.net",
+  "sitemap": "https://www.reverso.net/sitemap.xml",
+  "category": "AI翻译",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "rezi.ai",
+  "domain": "rezi.ai",
+  "sitemap": "https://www.rezi.ai/sitemap.xml",
+  "category": "AI简历",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "riffusion.com",
+  "domain": "riffusion.com",
+  "sitemap": "https://riffusion.com/sitemap.xml",
+  "category": "AI音乐",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "rytr.me",
+  "domain": "rytr.me",
+  "sitemap": "https://rytr.me/sitemap.xml",
+  "category": "AI文案",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Scale AI",
+  "domain": "scale.com",
+  "sitemap": "https://scale.com/sitemap.xml",
+  "category": "AI数据",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Scalenut",
+  "domain": "scalenut.com",
+  "sitemap": "https://www.scalenut.com/sitemap.xml",
+  "category": "text",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "scenario.gg",
+  "domain": "scenario.gg",
+  "sitemap": "https://scenario.gg/sitemap.xml",
+  "category": "AI游戏素材",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "seaart.ai",
+  "domain": "seaart.ai",
+  "sitemap": "https://seaart.ai/sitemap.xml",
+  "category": "AI艺术",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "sendsteps.ai",
+  "domain": "sendsteps.ai",
+  "sitemap": "https://www.sendsteps.ai/sitemap.xml",
+  "category": "AI演示",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "sider.ai",
+  "domain": "sider.ai",
+  "sitemap": "https://sider.ai/sitemap.xml",
+  "category": "AI助手",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Simplified",
+  "domain": "simplified.com",
+  "sitemap": "https://www.simplified.com/sitemap.xml",
+  "category": "text",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "slidesai.io",
+  "domain": "slidesai.io",
+  "sitemap": "https://slidesai.io/sitemap.xml",
+  "category": "AI演示",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "SnapEdit",
+  "domain": "snapedit.app",
+  "sitemap": "https://snapedit.app/sitemap.xml",
+  "category": "AI修图",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "snapedit.com",
+  "domain": "snapedit.com",
+  "sitemap": "https://snapedit.com/sitemap.xml",
+  "category": "AI修图",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Sonix",
+  "domain": "sonix.ai",
+  "sitemap": "https://sonix.ai/sitemap.xml",
+  "category": "AI语音转文字",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "soundraw.io",
+  "domain": "soundraw.io",
+  "sitemap": "https://soundraw.io/sitemap.xml",
+  "category": "AI音乐",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "sourcegraph.com",
+  "domain": "sourcegraph.com",
+  "sitemap": "https://sourcegraph.com/sitemap.xml",
+  "category": "代码",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "spacely.ai",
+  "domain": "spacely.ai",
+  "sitemap": "https://spacely.ai/sitemap.xml",
+  "category": "AI室内",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Spline",
+  "domain": "spline.design",
+  "sitemap": "https://spline.design/sitemap.xml",
+  "category": "3d",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Squarespace (AI建站)",
+  "domain": "squarespace.com",
+  "sitemap": "https://www.squarespace.com/sitemap.xml",
+  "category": "design",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "squibler.io",
+  "domain": "squibler.io",
+  "sitemap": "https://www.squibler.io/sitemap.xml",
+  "category": "AI脚本",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "stablediffusionweb.com",
+  "domain": "stablediffusionweb.com",
+  "sitemap": "https://stablediffusionweb.com/sitemap.xml",
+  "category": "AI图像",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "stackblitz.com",
+  "domain": "stackblitz.com",
+  "sitemap": "https://stackblitz.com/sitemap.xml",
+  "category": "AI代码",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "StarryAI",
+  "domain": "starryai.com",
+  "sitemap": "https://starryai.com/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Steve.ai",
+  "domain": "steve.ai",
+  "sitemap": "https://www.steve.ai/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "StockIMG AI",
+  "domain": "stockimg.ai",
+  "sitemap": "https://stockimg.ai/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Sudowrite",
+  "domain": "sudowrite.com",
+  "sitemap": "https://sudowrite.com/sitemap.xml",
+  "category": "AI写作",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Suno AI",
+  "domain": "suno.ai",
+  "sitemap": "https://suno.ai/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "sweep.dev",
+  "domain": "sweep.dev",
+  "sitemap": "https://sweep.dev/sitemap.xml",
+  "category": "代码",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Synthesys",
+  "domain": "synthesys.io",
+  "sitemap": "https://synthesys.io/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Tabnine",
+  "domain": "tabnine.com",
+  "sitemap": "https://www.tabnine.com/sitemap_index.xml",
+  "category": "AI代码",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "tactiq.io",
+  "domain": "tactiq.io",
+  "sitemap": "https://tactiq.io/sitemap.xml",
+  "category": "AI转录",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "tailorbrands.com",
+  "domain": "tailorbrands.com",
+  "sitemap": "https://tailorbrands.com/sitemap.xml",
+  "category": "AI品牌",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "TensorArt",
+  "domain": "tensor.art",
+  "sitemap": "https://tensor.art/sitemap.xml",
+  "category": "AI生图模型",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "ThinkAny",
+  "domain": "thinkany.ai",
+  "sitemap": "https://thinkany.ai/sitemap.xml",
+  "category": "general",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Tidio",
+  "domain": "tidio.com",
+  "sitemap": "https://www.tidio.com/sitemap.xml",
+  "category": "AI客服",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "tiles.ai",
+  "domain": "tiles.ai",
+  "sitemap": "https://tiles.ai/sitemap.xml",
+  "category": "AI游戏素材",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "tome.app",
+  "domain": "tome.app",
+  "sitemap": "https://tome.app/sitemap.xml",
+  "category": "AI演示",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "通义万相",
+  "domain": "tongyi.aliyun.com",
+  "sitemap": "https://tongyi.aliyun.com/sitemap.xml",
+  "category": "AI绘画/视频(中国)",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "topazlabs.com",
+  "domain": "topazlabs.com",
+  "sitemap": "https://www.topazlabs.com/sitemap.xml",
+  "category": "AI修图",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "TryItOnAI",
+  "domain": "tryitonai.com",
+  "sitemap": "https://tryitonai.com/sitemap.xml",
+  "category": "image",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "typeform.com",
+  "domain": "typeform.com",
+  "sitemap": "https://www.typeform.com/sitemap.xml",
+  "category": "AI表单",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "udio.com",
+  "domain": "udio.com",
+  "sitemap": "https://www.udio.com/sitemap.xml",
+  "category": "AI音乐",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Uizard",
+  "domain": "uizard.io",
+  "sitemap": "https://uizard.io/sitemap.xml",
+  "category": "design",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Unbabel",
+  "domain": "unbabel.com",
+  "sitemap": "https://unbabel.com/sitemap.xml",
+  "category": "AI翻译",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Unstable Diffusion",
+  "domain": "unstability.ai",
+  "sitemap": "https://www.unstability.ai/sitemap.xml",
+  "category": "AI生图",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "V0 by Vercel",
+  "domain": "v0.dev",
+  "sitemap": "https://v0.dev/sitemap.xml",
+  "category": "code",
+  "priority": 2,
+  "source": "personal-md+dev"
+ },
+ {
+  "name": "Vidnoz",
+  "domain": "vidnoz.com",
+  "sitemap": "https://www.vidnoz.com/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "visme.co",
+  "domain": "visme.co",
+  "sitemap": "https://www.visme.co/sitemap.xml",
+  "category": "AI演示/动画",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "VoiceMaker",
+  "domain": "voicemaker.in",
+  "sitemap": "https://voicemaker.in/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Voicemod",
+  "domain": "voicemod.net",
+  "sitemap": "https://www.voicemod.net/sitemap.xml",
+  "category": "audio",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "Vyond",
+  "domain": "vyond.com",
+  "sitemap": "https://www.vyond.com/sitemap.xml",
+  "category": "video",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "waifu2x.net",
+  "domain": "waifu2x.net",
+  "sitemap": "https://waifu2x.net/sitemap.xml",
+  "category": "AI放大",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "Weglot",
+  "domain": "weglot.com",
+  "sitemap": "https://www.weglot.com/sitemap.xml",
+  "category": "AI翻译",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "wellsaidlabs.com",
+  "domain": "wellsaidlabs.com",
+  "sitemap": "https://wellsaidlabs.com/sitemap.xml",
+  "category": "AI语音",
+  "priority": 2,
+  "source": "dev+work-v4"
+ },
+ {
+  "name": "Windsurf",
+  "domain": "windsurf.com",
+  "sitemap": "https://windsurf.com/sitemap.xml",
+  "category": "AI代码",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "Wordtune",
+  "domain": "wordtune.com",
+  "sitemap": "https://www.wordtune.com/sitemap.xml",
+  "category": "text",
+  "priority": 2,
+  "source": "personal-md"
+ },
+ {
+  "name": "writer.com",
+  "domain": "writer.com",
+  "sitemap": "https://writer.com/sitemap_index.xml",
+  "category": "文本",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "writesonic.com",
+  "domain": "writesonic.com",
+  "sitemap": "https://writesonic.com/sitemap_index.xml",
+  "category": "文本",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "文心一格",
+  "domain": "yige.baidu.com",
+  "sitemap": "https://yige.baidu.com/sitemap.xml",
+  "category": "AI绘画(中国)",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "You.com",
+  "domain": "you.com",
+  "sitemap": "https://you.com/sitemap.xml",
+  "category": "general",
+  "priority": 2,
+  "source": "personal-md+dev+work-v4"
+ },
+ {
+  "name": "Zarla",
+  "domain": "zarla.com",
+  "sitemap": "https://www.zarla.com/sitemap.xml",
+  "category": "AI Logo",
+  "priority": 2,
+  "source": "work-v4"
+ },
+ {
+  "name": "zmo.ai",
+  "domain": "zmo.ai",
+  "sitemap": "https://zmo.ai/sitemap.xml",
+  "category": "AI电商",
+  "priority": 2,
+  "source": "dev"
+ },
+ {
+  "name": "zyro.com",
+  "domain": "zyro.com",
+  "sitemap": "https://zyro.com/sitemap.xml",
+  "category": "AI建站/Logo",
+  "priority": 2,
+  "source": "dev"
+ }
+]

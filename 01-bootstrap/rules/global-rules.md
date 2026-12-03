@@ -1,11 +1,17 @@
+---
+title: 全局规则与站长配置（脱敏版）
+created: 2026-12-03
+updated: 2026-12-03
+category: 新 Agent 初始化 / 规则
+tags: [全局规则, 站长配置, 脱敏]
+---
+
 # 全局规则与站长配置（脱敏版）
 
-> 同步自本地 `~/.gemini/config/GEMINI.md`（2026-12-03），敏感邮箱已脱敏为占位符。
-
 ## 站长常用配置
-- **站长收件邮箱**：`<OWNER_EMAIL>`（在本地 `GEMINI.md` 中配置真实邮箱）
-  - 为 GeFeiSites 站点配置 `email_routing`（如 `contact@<域名>` 转发）、填写联系/收件邮箱或需要用到站长邮箱时，直接读取本地配置使用，无需重复询问。
+- **站长收件邮箱**：`<OWNER_EMAIL>`（在本地 `GEMINI.md` 配置真实值）
+  - 为 GeFeiSites 配置 `email_routing`（如 `contact@<域名>`）、填写联系邮箱时直接读取本地配置使用。
 
-## 跨 Agent 资产沉淀约定
-- 当会话中产出**可复用的方案、方法论、调研报告、成稿、工具选型、或新增/修改了 Skill 与 MCP** 时，主动通过 Orca 协作消息（`orca orchestration send --to bot:沉淀 --type handoff`）将摘要与文件路径投递给「沉淀」，由其自动分类、脱敏并更新至 `baiqwe/Bai`。
-- 拿不准分类的内容由「沉淀」暂存至 `99-inbox-triage/`，定期提醒主人确认。
+## 跨 Agent 自动沉淀约定
+- 会话中产出具有长期复用价值的成果（报告、方法论、成稿、前端/建站经验、爬虫/搜词脚本、新 Skill/MCP、新偏好）时，主动投递给 `沉淀` 或直接调用 `bai-knowledge-curator` Skill 按 LLM-Wiki 流程查重融合、脱敏并推送至 `baiqwe/Bai`。
+- **绝不重复累加**：已有同主题页面时原地融合更新，无增量则跳过。

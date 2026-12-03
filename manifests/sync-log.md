@@ -1,10 +1,10 @@
 # 资产沉淀与同步日志
 
-## 2026-12-03 — 首次全量建库与体系初始化
-- 建立 8 大一级目录 + 逐层细分的个人资产记录树（`TREE.md`）与新 Agent 启动入口（`01-bootstrap/AGENT_BOOTSTRAP.md`）。
-- 归档并按 5 大业务场景精细分类本机全部 **34 个 Skills**（自动剔除嵌套 `.git`、缓存与超大演示媒体）。
-- 沉淀 **2 个 MCP**（`gefeisites`、`scrapling`）脱敏配置模板与接入说明。
-- 脱敏归档 **3 个 Orca Agent**（`Hermes`、`找数据`、`沉淀`）的人设与记忆快照。
-- 沉淀存量建站、外链审计、公众号、调研与生活偏好文档。
-- 示范归档主人发送的 **「官方 Pro 模板 + AI 设计 Skill 姿势」** 至 `03-site-building/03-frontend-and-ui/pro-templates-and-ai-design-skills.md`（联动 `02-ai-craft/playbooks/ui-design-with-ai.md`，并核对标出 4 个待补装设计 Skill）。
-- 初始化 `99-inbox-triage/` 待确定区与分诊清单。
+## 2026-12-03 — v2 架构升级：[CREATE/UPGRADE] 可迁移 Skill + 建站 6 阶段细分 + 爬虫/雷达同步 + LLM-Wiki 引擎
+- `[CREATE]` 封装可迁移核心 Skill `bai-knowledge-curator`（`01-bootstrap/skills/bai-knowledge-curator/` 及 `02-ai-craft/skills/agents-and-ops/bai-knowledge-curator/`），内置 `wiki_dedup_check.py` 与 `sanitize_check.py`，并在 `README.md` 提供给任意新 Agent 的一键启动指令。
+- `[UPGRADE]` 将 `03-site-building/` 从 4 个粗目录重构为 **6 大阶段 × 15 个精细子目录**（找词挖掘 / 立项域名 / 建站前端 / SEO与外链 / 运营变现 / 爬虫与运维）。
+- `[CREATE]` 完整脱敏同步爬虫与搜词雷达核心代码：`keyword_radar`、`new-term-radar`、`easystarter`、`gt_fetch`/Trends、303站 `sitemap-monitor`、`keyword-lab`、605+ `master_directory_pool.csv`、Cubox 外链合集、Playwright 自动外链脚本、`sync_google_sheet.py`。
+- `[CREATE]` 建立 `WIKI_INDEX.md`（45 篇权威页）与 LLM-Wiki 5 步入库闸门（价值准入 + 查重 `SKIP/MERGE/CREATE/TRIAGE`，杜绝重复累加）。
+
+## 2026-12-03 — v1 首次全量建库
+- 初始化 8 大一级目录、34 个 Skills、2 个 MCP 脱敏模板、3 个 Agent 快照、待确定区与示范归档 UI 指南。

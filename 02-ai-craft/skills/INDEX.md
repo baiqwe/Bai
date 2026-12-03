@@ -1,6 +1,6 @@
-# AI Skills 能力总清单（共 34 个）
+# AI Skills 能力总清单（共 35 个）
 
-> 更新日期：2026-12-03｜按业务场景精细分组，已去除嵌套 `.git`、缓存与超大演示媒体，可直接复制到任意新 Agent 的 skills 目录使用。
+> 更新日期：2026-12-03｜按 5 大业务场景精细分类，已去除嵌套 `.git`、缓存与超大演示媒体。包含本仓库自带的初始化与 LLM-Wiki 沉淀技能 [`bai-knowledge-curator`](./agents-and-ops/bai-knowledge-curator/)。
 
 ## 建站与 SEO 增长 (`site-and-seo/`, 7 个)
 
@@ -48,11 +48,12 @@
 | `last30days` | `global` | Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitH | [`last30days`](./research-and-scraping/last30days/) |
 | `scrapling-official` | `bot-data` | Scrape web pages using Scrapling with HTTP requests, stealth browsers, JavaScript rendering, browser actions, API response capture, concurrent spiders, and adap | [`scrapling-official`](./research-and-scraping/scrapling-official/) |
 
-## Agent 编排与系统运维 (`agents-and-ops/`, 8 个)
+## Agent 编排与系统运维 (`agents-and-ops/`, 9 个)
 
 | Skill | 原来源 | 能力简介 | 仓库路径 |
 |---|---|---|---|
 | `autonomous-ai-agents` | `hermes` | Delegate coding tasks to autonomous AI coding agents — Claude Code, OpenAI Codex CLI, OpenCode, and Google Antigravity CLI — via print mode, interactive TUI, or | [`autonomous-ai-agents`](./agents-and-ops/autonomous-ai-agents/) |
+| `bai-knowledge-curator` | `curator` | 全局规则、Skills/MCP 能力与知识树时触发；也用于在会话产出新文档、富文本、方法论、建站/爬虫/搜词能力时， 自动执行价值准入、LLM-Wiki 查重融合（拒绝重复累加）、精细分类、待确定区分诊、严格脱敏并推送 GitHub。 | [`bai-knowledge-curator`](./agents-and-ops/bai-knowledge-curator/) |
 | `claude-to-im` | `global` | user can chat with Claude from their phone. Use for: setting up, starting, stopping, or diagnosing the claude-to-im bridge daemon; forwarding Claude replies to  | [`claude-to-im`](./agents-and-ops/claude-to-im/) |
 | `github` | `hermes` | Complete GitHub operations: authentication, code review, issues, PRs, repo management, releases, CI/CD. | [`github`](./agents-and-ops/github/) |
 | `hermes-multi-profile` | `hermes` | Set up, configure, and manage multiple independent Hermes profiles — isolated sessions, memory, skills, Telegram bots, cross-profile cron, and shared global ski | [`hermes-multi-profile`](./agents-and-ops/hermes-multi-profile/) |

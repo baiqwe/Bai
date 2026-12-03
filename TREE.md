@@ -1,75 +1,82 @@
 # 个人 AI 资产与知识记录树（TREE）
 
-> 更新日期：2026-12-03｜由「沉淀」自动维护，每次新增或移动沉淀内容时同步刷新。
+> 更新日期：2026-12-03｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
 
 ```text
 Bai/
-├── README.md                                              # 资产库总入口与快速使用说明
-├── TREE.md                                                # 本文件：全库精细记录树
+├── README.md                                                     # 资产库总览 + 给任意新 Agent 的一键初始化指令
+├── TREE.md                                                       # 全库精细记录树（本文件）
+├── WIKI_INDEX.md                                                 # LLM-Wiki 权威主题总索引（防重复累加入口）
 │
-├── 00-profile/                                            # 【个人资料与偏好】
-│   ├── owner-profile.md                                   # 主人画像、业务矩阵与交付偏好
-│   └── workflows-overview.md                              # 日常核心工作流全景图
+├── 00-profile/                                                   # 【个人资料与偏好】
+│   ├── owner-profile.md                                          # 主人画像、业务矩阵与交付偏好
+│   └── workflows-overview.md                                     # 日常核心工作流全景图
 │
-├── 01-bootstrap/                                          # 【新 Agent 一键初始化包】
-│   ├── AGENT_BOOTSTRAP.md                                 # 切换 Agent 必读总纲
+├── 01-bootstrap/                                                 # 【新 Agent 一键初始化包】
+│   ├── AGENT_BOOTSTRAP.md                                        # 切换 Agent 启动总纲
+│   ├── skills/
+│   │   └── bai-knowledge-curator/                                # ★ 可迁移核心 Skill（初始化 + LLM-Wiki 去重融合 + 脱敏脚本）
+│   │       ├── SKILL.md
+│   │       ├── references/taxonomy-guide.md
+│   │       └── scripts/{wiki_dedup_check.py, sanitize_check.py}
 │   ├── rules/
-│   │   ├── global-rules.md                                # 全局协作与站长规范（脱敏）
-│   │   └── cross-agent-curation-protocol.md               # 多 Agent 顺手投递沉淀协议
-│   └── agents/                                            # 现有多 Agent 人设与记忆快照（脱敏）
-│       ├── hermes/                                        # 总控助手 Hermes（SOUL + MEMORY）
-│       ├── data-finder/                                   # 数据抓取助手「找数据」（SOUL + MEMORY）
-│       └── curator/                                       # 资产沉淀助手「沉淀」（SOUL + MEMORY）
+│   │   ├── global-rules.md                                       # 全局站长与协作规范（脱敏）
+│   │   └── cross-agent-curation-protocol.md                      # 多 Agent 协作投递协议
+│   └── agents/{hermes, data-finder, curator}/                  # 现有 3 套 Bot 的 SOUL / MEMORY 快照（脱敏）
 │
-├── 02-ai-craft/                                           # 【AI 使用姿势与能力资产】
-│   ├── playbooks/                                         # AI 实战心法与使用姿势
-│   │   ├── multi-agent-collaboration.md                   # 多 Agent 分工与协作姿势
-│   │   └── ui-design-with-ai.md                           # AI 做前端与 UI 设计姿势（交叉索引）
-│   ├── skills/                                            # 全部 34 个 Skills（按场景精细分层）
-│   │   ├── INDEX.md                                       # 全量 34 Skills 能力索引总表
-│   │   ├── site-and-seo/                                  # 建站与 SEO 增长（7 个）
-│   │   ├── frontend-and-design/                           # 前端架构与视觉设计（4 个）
-│   │   ├── content-and-media/                             # 内容创作与自媒体（10 个）
-│   │   ├── research-and-scraping/                         # 深度调研与数据采集（5 个）
-│   │   └── agents-and-ops/                                # Agent 编排与系统运维（8 个）
-│   └── mcp/                                               # MCP 能力清单与脱敏模板
-│       ├── README.md                                      # gefeisites / scrapling 接入指南
-│       └── mcp_config.template.json                       # 脱敏配置模板（不含密钥）
+├── 02-ai-craft/                                                  # 【AI 使用姿势与能力资产】
+│   ├── playbooks/                                                # 多 Agent 协作姿势 + AI 前端设计索引
+│   ├── skills/                                                   # 全部 35 个 Skills（5 大场景精细分组 + INDEX.md）
+│   │   ├── INDEX.md
+│   │   ├── site-and-seo/ (7)
+│   │   ├── frontend-and-design/ (4)
+│   │   ├── content-and-media/ (10)
+│   │   ├── research-and-scraping/ (5)
+│   │   └── agents-and-ops/ (9，含 bai-knowledge-curator)
+│   └── mcp/                                                      # MCP 清单与脱敏模板（gefeisites / scrapling）
 │
-├── 03-site-building/                                      # 【出海独立站 / 建站全链路】
-│   ├── 01-keyword-research/                               # 选词与需求验证
-│   │   ├── keyword-lab-methodology.md                     # 找词工具与评估方法论
-│   │   └── keyword-lab-verification-2026-11-30.md         # 生产输入与合成样例验证记录
-│   ├── 02-seo-and-backlinks/                              # SEO、外链建设与站点审计
-│   │   ├── seo-and-backlinks-overview.md                  # 站群与外链基础设施总览（脱敏）
-│   │   └── reports/                                       # 外链与站点审计报告 + 7 份 CSV 报表
-│   ├── 03-frontend-and-ui/                                # 前端架构与视觉规范
-│   │   └── pro-templates-and-ai-design-skills.md          # ★ 官方 Pro 模板 + AI 设计 Skill 指南（含待补装核对）
-│   └── 04-deployment-and-ops/                             # 部署、站群与运维经验
-│       └── infra-notes.md                                 # VPS/Orca/GeFeiSites 运维避坑备忘（脱敏）
+├── 03-site-building/                                             # 【出海独立站 / 建站全链路（6 大阶段 × 15 子目录）】
+│   ├── README.md
+│   ├── 01-keyword-discovery/                                     # 一、找词与需求挖掘
+│   │   ├── radar-and-sources/                                    # 搜词雷达三件套：keyword-radar-engine / new-term-radar / easystarter+trends
+│   │   ├── root-words-and-expansion/                             # 51 词根库（seeds-51-roots.json）与拓词规则
+│   │   └── auditing-and-scoring/                                 # 26维评分卡 CSV + keyword-lab 全套代码 + 验证记录
+│   ├── 02-site-planning-and-architecture/                        # 二、立项规划与域名架构
+│   │   ├── niche-and-validation/                                 # 立项决策标准与避坑规范
+│   │   └── domains-and-rdap/                                     # 域名筛选与 RDAP 域龄去伪策略
+│   ├── 03-product-and-frontend/                                  # 三、建站开发与前端视觉
+│   │   ├── templates-and-frameworks/                             # 官方 Pro 模板选型清单（AntD Pro / shadcn/ui / Arco / TDesign）
+│   │   ├── ai-ui-design/                                         # AI 设计 Skill 姿势与本机待补装核对
+│   │   └── core-features-and-tools/                              # 工具站通用功能组件与性能优化区
+│   ├── 04-seo-and-backlinks/                                     # 四、SEO 优化与外链建设
+│   │   ├── on-page-and-technical-seo/                            # 站内与技术 SEO 规范
+│   │   ├── backlink-pools/                                       # 605+ 外链目录总池 CSV + Cubox 外链原文合集
+│   │   ├── backlink-automation/                                  # Playwright 自动外链机概览与守护脚本
+│   │   └── audit-reports/                                        # 3 份审计报告 + 7 份 CSV 报表
+│   ├── 05-operations-and-monetization/                           # 五、站点运营与商业变现
+│   │   ├── analytics-and-gsc/                                    # GSC / GA4 数据与反馈闭环
+│   │   ├── adsense-and-compliance/                               # AdSense 审核合规
+│   │   └── payment-and-saas/                                     # Stripe 支付订阅与站长邮件转发
+│   └── 06-infrastructure-and-scraping/                           # 六、基础设施与爬虫采集
+│       ├── scraping-and-crawlers/                                # Scrapling 爬虫架构 + 303站 Sitemap 监控源码 + Sheets 同步脚本
+│       └── vps-deploy-and-ops/                                   # VPS / Orca / Cloudflare Tunnel / GeFeiSites 运维避坑
 │
-├── 04-content-creation/                                   # 【内容创作与自媒体】
-│   ├── publishing-sop/
-│   │   └── wechat-publishing-sop.md                       # 公众号写作风格、排版与发布 SOP
-│   └── wechat-articles/                                   # 公众号成稿归档（按日期）
-│       ├── 2026-11-30/apple-harbor-ai.md
-│       ├── 2026-12-02/baidu-unlimited-svg.md
-│       └── 2026-12-03/ai-design-system-guide.md
+├── 04-content-creation/                                          # 【内容创作与自媒体】
+│   ├── publishing-sop/wechat-publishing-sop.md
+│   └── wechat-articles/{2026-11-30, 2026-12-02, 2026-12-03}/
 │
-├── 05-research/                                           # 【行业调研与信息情报】
-│   ├── ai-industry/
-│   │   └── 2026-12-03-ai-models-and-ai-news-raw-v3.md     # 近 30 天 AI 模型与行业动态
-│   └── deep-dives/                                        # 深度横纵分析与竞品拆解（待扩展）
+├── 05-research/                                                  # 【行业调研与信息情报】
+│   ├── ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md
+│   └── deep-dives/
 │
-├── 06-life-and-personal/                                  # 【生活实用与个人专项】
-│   └── renovation/
-│       └── preferences-and-standards.md                   # 房屋装修选材、一线国产品牌与国标规范
+├── 06-life-and-personal/                                         # 【生活实用专项】
+│   └── renovation/preferences-and-standards.md
 │
-├── 99-inbox-triage/                                       # 【待确定区：分诊缓冲池】
-│   ├── README.md                                          # 分诊与提醒规则
-│   └── PENDING.md                                         # 待主人确认分类的条目清单（定时巡检）
+├── 99-inbox-triage/                                              # 【待确定区：分诊缓冲池】
+│   ├── README.md
+│   └── PENDING.md
 │
-└── manifests/                                             # 【机器可读台账与同步日志】
-    ├── inventory.json                                     # 全库资产 JSON 索引
-    └── sync-log.md                                        # 增量沉淀与推送日志
+└── manifests/                                                    # 【机器可读台账与同步日志】
+    ├── inventory.json
+    └── sync-log.md
 ```

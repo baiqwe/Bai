@@ -1,19 +1,22 @@
 {
-  "updated_at": "2026-12-03T13:51:50Z",
+  "updated_at": "2026-12-03T14:21:07Z",
   "repo": "https://github.com/baiqwe/Bai",
   "owner": "bai blanc / 小白",
+  "portable_skill": "01-bootstrap/skills/bai-knowledge-curator/SKILL.md",
   "summary": {
-    "skills_total": 34,
+    "skills_total": 35,
     "skills_by_category": {
       "site-and-seo": 7,
       "frontend-and-design": 4,
       "content-and-media": 10,
       "research-and-scraping": 5,
-      "agents-and-ops": 8
+      "agents-and-ops": 9
     },
     "mcps_total": 2,
     "agents_total": 3,
-    "curated_markdown_docs": 33,
+    "wiki_pages_total": 45,
+    "site_building_stages": 6,
+    "site_building_subfolders": 15,
     "pending_triage_count": 0
   },
   "skills": [
@@ -26,6 +29,16 @@
       "files_copied": 11,
       "files_skipped": 0,
       "description": "Delegate coding tasks to autonomous AI coding agents — Claude Code, OpenAI Codex CLI, OpenCode, and Google Antigravity CLI — via print mode, interactive TUI, or"
+    },
+    {
+      "name": "bai-knowledge-curator",
+      "category": "agents-and-ops",
+      "category_label": "Agent 编排与系统运维",
+      "source": "curator",
+      "repo_path": "02-ai-craft/skills/agents-and-ops/bai-knowledge-curator",
+      "files_copied": 4,
+      "files_skipped": 0,
+      "description": "全局规则、Skills/MCP 能力与知识树时触发；也用于在会话产出新文档、富文本、方法论、建站/爬虫/搜词能力时， 自动执行价值准入、LLM-Wiki 查重融合（拒绝重复累加）、精细分类、待确定区分诊、严格脱敏并推送 GitHub。"
     },
     {
       "name": "claude-to-im",
@@ -367,7 +380,7 @@
     "data-finder",
     "curator"
   ],
-  "documents": [
+  "wiki_pages": [
     "00-profile/owner-profile.md",
     "00-profile/workflows-overview.md",
     "01-bootstrap/AGENT_BOOTSTRAP.md",
@@ -382,24 +395,36 @@
     "02-ai-craft/mcp/README.md",
     "02-ai-craft/playbooks/multi-agent-collaboration.md",
     "02-ai-craft/playbooks/ui-design-with-ai.md",
-    "03-site-building/01-keyword-research/keyword-lab-methodology.md",
-    "03-site-building/01-keyword-research/keyword-lab-verification-2026-11-30.md",
-    "03-site-building/02-seo-and-backlinks/reports/adventwithfriends_domains_2026-12-02.md",
-    "03-site-building/02-seo-and-backlinks/reports/backlink_report_2026-12-01.md",
-    "03-site-building/02-seo-and-backlinks/reports/sites_7d_table_2026-12-01.md",
-    "03-site-building/02-seo-and-backlinks/seo-and-backlinks-overview.md",
-    "03-site-building/03-frontend-and-ui/pro-templates-and-ai-design-skills.md",
-    "03-site-building/04-deployment-and-ops/infra-notes.md",
+    "03-site-building/01-keyword-discovery/auditing-and-scoring/README.md",
+    "03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab/README.md",
+    "03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab-verification-2026-11-30.md",
+    "03-site-building/01-keyword-discovery/radar-and-sources/README.md",
+    "03-site-building/01-keyword-discovery/radar-and-sources/keyword-radar-engine/README.md",
+    "03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar/README.zh-CN.md",
+    "03-site-building/01-keyword-discovery/root-words-and-expansion/README.md",
+    "03-site-building/02-site-planning-and-architecture/domains-and-rdap/rdap-domain-strategy.md",
+    "03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md",
+    "03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md",
+    "03-site-building/03-product-and-frontend/core-features-and-tools/README.md",
+    "03-site-building/03-product-and-frontend/templates-and-frameworks/pro-templates-selection.md",
+    "03-site-building/04-seo-and-backlinks/audit-reports/adventwithfriends_domains_2026-12-02.md",
+    "03-site-building/04-seo-and-backlinks/audit-reports/backlink_report_2026-12-01.md",
+    "03-site-building/04-seo-and-backlinks/audit-reports/sites_7d_table_2026-12-01.md",
+    "03-site-building/04-seo-and-backlinks/backlink-automation/backlink-automation-overview.md",
+    "03-site-building/04-seo-and-backlinks/backlink-pools/README.md",
+    "03-site-building/04-seo-and-backlinks/backlink-pools/cubox-backlink-articles-collection.md",
+    "03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/README.md",
+    "03-site-building/05-operations-and-monetization/adsense-and-compliance/README.md",
+    "03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md",
+    "03-site-building/05-operations-and-monetization/payment-and-saas/README.md",
+    "03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md",
+    "03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md",
     "04-content-creation/publishing-sop/wechat-publishing-sop.md",
     "04-content-creation/wechat-articles/2026-11-30/apple-harbor-ai.md",
     "04-content-creation/wechat-articles/2026-12-02/baidu-unlimited-svg.md",
     "04-content-creation/wechat-articles/2026-12-03/ai-design-system-guide.md",
     "05-research/ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md",
     "05-research/deep-dives/README.md",
-    "06-life-and-personal/renovation/preferences-and-standards.md",
-    "99-inbox-triage/PENDING.md",
-    "99-inbox-triage/README.md",
-    "README.md",
-    "TREE.md"
+    "06-life-and-personal/renovation/preferences-and-standards.md"
   ]
 }

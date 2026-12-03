@@ -1,0 +1,615 @@
+﻿domain,url,submit_or_raw_url,name,source_count,sources
+betalist.com,https://betalist.com/,http://betalist.com/,BetaList,7,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+launched.io,https://launched.io/,https://launched.io/,Launched!,7,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+saashub.com,https://saashub.com/,https://www.saashub.com/,SaaSHub,7,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+saasworthy.com,https://saasworthy.com/,https://www.saasworthy.com/,SaaSworthy,7,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+dang.ai,https://dang.ai/,https://dang.ai/,Dang.ai,6,01-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv | existing_ai_directories
+futuretools.io,https://futuretools.io/,https://www.futuretools.io/,Future Tools,6,03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv | existing_ai_directories
+producthunt.com,https://producthunt.com/,https://www.producthunt.com/,Product Hunt,6,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+sideprojectors.com,https://sideprojectors.com/,https://www.sideprojectors.com/,SideProjectors,6,01-startup-directories.csv | 03-new-startup-directories.csv | 05-backlinks.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+startupbuffer.com,https://startupbuffer.com/,https://startupbuffer.com/,Startup Buffer,6,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+10words.io,https://10words.io/,https://10words.io/,10Words,5,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv
+aitoolnet.com,https://aitoolnet.com/,https://www.aitoolnet.com/,0,5,02-ai-tools-directory.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+aitoolsdirectory.com,https://aitoolsdirectory.com/,https://aitoolsdirectory.com/,0,5,02-ai-tools-directory.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+aitoptools.com,https://aitoptools.com/,https://aitoptools.com/,0,5,02-ai-tools-directory.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+f6s.com,https://f6s.com/,https://www.f6s.com/,F6S,5,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+g2.com,https://g2.com/,https://www.g2.com/,G2,5,01-startup-directories.csv | 03-new-startup-directories.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+insidr.ai,https://insidr.ai/,https://www.insidr.ai/,0,5,02-ai-tools-directory.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+joinly.xyz,https://joinly.xyz/,https://www.joinly.xyz/,Joinly,5,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+launchingnext.com,https://launchingnext.com/,https://www.launchingnext.com/,Launching next,5,03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+library.phygital.plus,https://library.phygital.plus/,https://library.phygital.plus,Phygital,5,03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+postmake.io,https://postmake.io/,https://postmake.io/,Postmake,5,01-startup-directories.csv | 04-launch-websites.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+saasaitools.com,https://saasaitools.com/,https://saasaitools.com/,SaaS Tools,5,03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+startupstash.com,https://startupstash.com/,https://startupstash.com,Startup Stash,5,03-new-startup-directories.csv | 04-launch-websites.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+supertools.therundown.ai,https://supertools.therundown.ai/,https://supertools.therundown.ai/,0,5,02-ai-tools-directory.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+theresanaiforthat.com,https://theresanaiforthat.com/,https://theresanaiforthat.com/,74,5,02-ai-tools-directory.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+toolify.ai,https://toolify.ai/,https://www.toolify.ai/,64,5,02-ai-tools-directory.csv | 04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv | existing_ai_directories
+toolpilot.ai,https://toolpilot.ai/,https://www.toolpilot.ai/,ToolPilot,5,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv | existing_ai_directories
+tools.robingood.com,https://tools.robingood.com/,https://tools.robingood.com/,Top Tools by Robin Good,5,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+topapps.ai,https://topapps.ai/,https://topapps.ai/,0,5,02-ai-tools-directory.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv
+victrays.com,https://victrays.com/,https://victrays.com/,Vic Trays,5,03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+affordhunt.com,https://affordhunt.com/,https://www.affordhunt.com/,AffordHunt,4,01-startup-directories.csv | 02-ai-tools-directory.csv | 04-launch-websites.csv | 09-general-directories.csv
+ai-hunter.io,https://ai-hunter.io/,https://ai-hunter.io/,0,4,02-ai-tools-directory.csv | 04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+aidepot.co,https://aidepot.co/,https://aidepot.co/,AI Depot,4,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+aitoolguru.com,https://aitoolguru.com/,https://aitoolguru.com/,AIToolGuru,4,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+aitools.fyi,https://aitools.fyi/,https://aitools.fyi/,AI Tools,4,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv | existing_ai_directories
+aivalley.ai,https://aivalley.ai/,https://aivalley.ai/,0,4,02-ai-tools-directory.csv | 04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+alltopstartups.com,https://alltopstartups.com/,https://Alltopstartups.com,Alltopstartups.com,4,03-new-startup-directories.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+alternativeto.net,https://alternativeto.net/,https://alternativeto.net/,Alternative To,4,03-new-startup-directories.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+apprater.net,https://apprater.net/,https://apprater.net/,AppRater,4,01-startup-directories.csv | 03-new-startup-directories.csv | 05-backlinks.csv | 09-general-directories.csv
+chatgptdemo.com,https://chatgptdemo.com/,https://chatgptdemo.com/,ChatGPTDemo,4,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+crunchbase.com,https://crunchbase.com/,https://www.crunchbase.com/,Crunchbase,4,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+devhunt.org,https://devhunt.org/,https://devhunt.org/,Dev Hunt,4,01-startup-directories.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+devpages.io,https://devpages.io/,https://www.devpages.io/,Dev Pages,4,01-startup-directories.csv | 04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+domore.ai,https://domore.ai/,https://domore.ai/,Do More,4,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+favird.com,https://favird.com/,https://favird.com/l/ai-tools-and-applications,Favird,4,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+futurepedia.io,https://futurepedia.io/,https://www.futurepedia.io/,Futurepedia,4,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv | existing_ai_directories
+gptacademy.co,https://gptacademy.co/,https://www.gptacademy.co/,GPT Academy,4,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+gptforge.net,https://gptforge.net/,https://gptforge.net/,GPT Forge,4,03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+indiehackers.com,https://indiehackers.com/,https://www.indiehackers.com/,Indie Hackers,4,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv
+marsx.dev,https://marsx.dev/,https://www.marsx.dev/ai-startups,MarsX,4,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+microlaunch.net,https://microlaunch.net/,https://microlaunch.net/,Micro Launch,4,03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+openfuture.ai,https://openfuture.ai/,https://openfuture.ai/,OpenFuture,4,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+promoteproject.com,https://promoteproject.com/,https://promoteproject.com,Promote Project,4,03-new-startup-directories.csv | 05-backlinks.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+sidebar.io,https://sidebar.io/,https://sidebar.io/,Sidebar.io,4,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv
+softwareworld.co,https://softwareworld.co/,https://www.softwareworld.co/,SoftwareWorld,4,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv | 09-general-directories.csv
+startupbase.io,https://startupbase.io/,https://startupbase.io/,Startup Base,4,03-new-startup-directories.csv | 04-launch-websites.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+startuptracker.io,https://startuptracker.io/,https://startuptracker.io/,Startup Tracker,4,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+techpluto.com,https://techpluto.com/,https://www.techpluto.com/,TechPluto,4,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+theaigeneration.com,https://theaigeneration.com/,https://www.theaigeneration.com/,TheAIGeneration,4,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+toolspedia.io,https://toolspedia.io/,https://www.toolspedia.io/,ToolsPedia,4,01-startup-directories.csv | 04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+webwiki.com,https://webwiki.com/,https://www.webwiki.com/,Webwiki,4,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+ai-search.io,https://ai-search.io/,https://ai-search.io/,AI Search,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+aicenter.ai,https://aicenter.ai/,https://aicenter.ai/,AI Center,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+ailib.ru,https://ailib.ru/,https://ailib.ru/,AILib,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+aimarketing.directory,https://aimarketing.directory/,https://aimarketing.directory/,AIMarketing,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+aioftheday.com,https://aioftheday.com/,https://aioftheday.com/,AI of the Day,3,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv
+airadar.getinference.com,https://airadar.getinference.com/,https://airadar.getinference.com/,AIRadar,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+aiscout.net,https://aiscout.net/,https://aiscout.net/,AI Scout,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+aitogrow.com,https://aitogrow.com/,https://aitogrow.com/,AI to Grow,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+aitoolboard.com,https://aitoolboard.com/,https://aitoolboard.com/,AI ToolBoard,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+aitoolhunt.com,https://aitoolhunt.com/,https://www.aitoolhunt.com/,AI Tool Hunt,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+aitoolkit.org,https://aitoolkit.org/,https://www.aitoolkit.org/,AI Toolkit,3,03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv
+aitoolmall.com,https://aitoolmall.com/,https://aitoolmall.com/,0,3,02-ai-tools-directory.csv | 04-launch-websites.csv | 07-ai-creators-directory.csv
+aitoolsup.com,https://aitoolsup.com/,https://aitoolsup.com/,0,3,02-ai-tools-directory.csv | 04-launch-websites.csv | 09-general-directories.csv
+aitoppicks.com,https://aitoppicks.com/,https://www.aitoppicks.com/,AI Top Picks,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+aitoprank.com,https://aitoprank.com/,https://www.aitoprank.com/,AITopRank,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+aiwizard.ai,https://aiwizard.ai/,https://www.aiwizard.ai/,AI Wizard,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+allstartups.info,https://allstartups.info/,http://www.allstartups.info/,All Startups Info,3,01-startup-directories.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+allthingsai.com,https://allthingsai.com/,https://allthingsai.com/,https://allthingsai.com/,3,05-backlinks.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+alternative.me,https://alternative.me/,https://alternative.me/,Alternative Me,3,03-new-startup-directories.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+appsandwebsites.com,https://appsandwebsites.com/,https://appsandwebsites.com/,AI & SaaS Tools Directory,3,01-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv
+appsthunder.com,https://appsthunder.com/,https://appsthunder.com,Apps Thunder,3,03-new-startup-directories.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+awesomeindie.com,https://awesomeindie.com/,https://awesomeindie.com/,Awesome Indie,3,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv
+chataiapps.com,https://chataiapps.com/,https://www.chataiapps.com/,Chat AI Apps,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+crozdesk.com,https://crozdesk.com/,https://crozdesk.com/,Crozdesk,3,01-startup-directories.csv | 03-new-startup-directories.csv | 09-general-directories.csv
+devpost.com,https://devpost.com/,https://devpost.com/,Devpost,3,01-startup-directories.csv | 04-launch-websites.csv | 07-ai-creators-directory.csv
+devresourc.es,https://devresourc.es/,https://devresourc.es/,Dev Resources,3,01-startup-directories.csv | 04-launch-websites.csv | 09-general-directories.csv
+digitalsamaritan.co,https://digitalsamaritan.co/,https://www.digitalsamaritan.co/all-ai-tools,Digital Samaritan,3,04-launch-websites.csv | 05-backlinks.csv | 07-ai-creators-directory.csv
+docs.google.com,https://docs.google.com/,https://docs.google.com/forms/d/e/1FAIpQLSdttwE4QP8PqoDzh36Q5NUok3BdUe33thDCQ5dT_RNY2goWvQ/viewform,GPTForge,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+easywithai.com,https://easywithai.com/,https://easywithai.com/,EasyWithAI,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+ebool.com,https://ebool.com/,https://www.ebool.com/submit,Ebool,3,06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+fazier.com,https://fazier.com/,https://fazier.com/,Fazier.com,3,03-new-startup-directories.csv | 09-general-directories.csv | adventwithfriends反查(2026-12-03)
+financesonline.com,https://financesonline.com/,https://financesonline.com/,Finances Online,3,03-new-startup-directories.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+findcool.tools,https://findcool.tools/,https://www.findcool.tools/,Findcool.tools,3,01-startup-directories.csv | 04-launch-websites.csv | 09-general-directories.csv
+forms.gle,https://forms.gle/,https://forms.gle/Ze6pdWzmweCfKWnLA,AI Infinity,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+free-ai-tools-directory.com,https://free-ai-tools-directory.com/,https://free-ai-tools-directory.com/submit-request/,Free AI Tools Directory,3,03-new-startup-directories.csv | 04-launch-websites.csv | 05-backlinks.csv
+gartner.com,https://gartner.com/,https://www.gartner.com/,Gartner,3,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv
+geekwire.com,https://geekwire.com/,https://Geekwire.com,Geekwire,3,03-new-startup-directories.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv
+getapp.com,https://getapp.com/,http://getapp.com/,GetApp,3,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv
+getbyte.tech,https://getbyte.tech/,https://www.getbyte.tech/,GetByte,3,01-startup-directories.csv | 04-launch-websites.csv | 07-ai-creators-directory.csv
+getworm.com,https://getworm.com/,https://getworm.com/,Getworm,3,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv
+gptdemo.net,https://gptdemo.net/,https://www.gptdemo.net/,GPT Demo,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+gpte.ai,https://gpte.ai/,https://gpte.ai/,GPTe,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+gptshunter.com,https://gptshunter.com/,https://www.gptshunter.com/,GPTs Hunter,3,01-startup-directories.csv | 04-launch-websites.csv | 09-general-directories.csv
+land-book.com,https://land-book.com/,https://land-book.com/,Land-book,3,01-startup-directories.csv | 03-new-startup-directories.csv | 07-ai-creators-directory.csv
+liveapps.ai,https://liveapps.ai/,https://liveapps.ai/,Live Apps,3,03-new-startup-directories.csv | 04-launch-websites.csv | 09-general-directories.csv
+madgenius.co,https://madgenius.co/,https://madgenius.co/,MadGenius,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+mailchi.mp,https://mailchi.mp/,https://mailchi.mp/caea48b0c7ac/saasworthy-product-listing,SaaSWorthy,3,04-launch-websites.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv
+news.bensbites.com,https://news.bensbites.com/,https://news.bensbites.com/,BensBites,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+news.ycombinator.com,https://news.ycombinator.com/,https://news.ycombinator.com,Hacker News,3,03-new-startup-directories.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv
+nextbigwhat.com,https://nextbigwhat.com/,http://nextbigwhat.com/,NextBigWhat,3,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv
+nextgentool.io,https://nextgentool.io/,https://nextgentool.io/,NextGenTool,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+nocodedevs.com,https://nocodedevs.com/,https://www.nocodedevs.com/,NoCodeDevs,3,01-startup-directories.csv | 03-new-startup-directories.csv | 07-ai-creators-directory.csv
+nocodelist.co,https://nocodelist.co/,https://nocodelist.co/,NoCodeList,3,01-startup-directories.csv | 03-new-startup-directories.csv | 04-launch-websites.csv
+paggu.com,https://paggu.com/,https://paggu.com,Paggu,3,03-new-startup-directories.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+poweredbyai.app,https://poweredbyai.app/,https://poweredbyai.app/,0,3,02-ai-tools-directory.csv | 03-new-startup-directories.csv | 04-launch-websites.csv
+saasbaba.com,https://saasbaba.com/,https://saasbaba.com/,0,3,02-ai-tools-directory.csv | 04-launch-websites.csv | 09-general-directories.csv
+serchen.com,https://serchen.com/,https://www.serchen.com/,Serchen,3,01-startup-directories.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+sourceforge.net,https://sourceforge.net/,https://sourceforge.net/,SourceForge,3,01-startup-directories.csv | 03-new-startup-directories.csv | 09-general-directories.csv
+springwise.com,https://springwise.com/,https://www.springwise.com/,Springwise,3,01-startup-directories.csv | 03-new-startup-directories.csv | 06-startup-launch-ways.csv
+starterstory.com,https://starterstory.com/,https://starterstory.com,Starter story,3,03-new-startup-directories.csv | 06-startup-launch-ways.csv | 07-ai-creators-directory.csv
+startup88.typeform.com,https://startup88.typeform.com/,https://startup88.typeform.com/to/CRjWqM,Startup88,3,03-new-startup-directories.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+startupaitools.com,https://startupaitools.com/,https://www.startupaitools.com/,Startup AI Tools,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+startupranking.com,https://startupranking.com/,https://www.startupranking.com/,Startup Ranking,3,06-startup-launch-ways.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+startups.fyi,https://startups.fyi/,https://www.startups.fyi/,Startups.fyi,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+startupstage.app,https://startupstage.app/,https://startupstage.app/,StartupStage,3,01-startup-directories.csv | 04-launch-websites.csv | 09-general-directories.csv
+tally.so,https://tally.so/,https://tally.so/r/mYaR6N,MicroLaunch,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+thestartuppitch.com,https://thestartuppitch.com/,https://thestartuppitch.com,The Startup Pitch,3,03-new-startup-directories.csv | 06-startup-launch-ways.csv | 09-general-directories.csv
+thewarehouse.ai,https://thewarehouse.ai/,https://www.thewarehouse.ai/,The Warehouse,3,03-new-startup-directories.csv | 04-launch-websites.csv | 09-general-directories.csv
+toolscout.ai,https://toolscout.ai/,https://toolscout.ai/,ToolScout,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+topai.tools,https://topai.tools/,https://topai.tools/,Top AI Tools,3,04-launch-websites.csv | 07-ai-creators-directory.csv | 09-general-directories.csv
+uneed.best,https://uneed.best/,https://www.uneed.best/,Uneed.best,3,01-startup-directories.csv | 05-backlinks.csv | 09-general-directories.csv
+whattheai.tech,https://whattheai.tech/,https://whattheai.tech/,WhatTheAI,3,04-launch-websites.csv | 05-backlinks.csv | 09-general-directories.csv
+1000.tools,https://1000.tools/,https://1000.tools/,1000 Tools,2,07-ai-creators-directory.csv | 09-general-directories.csv
+aiai.tools,https://aiai.tools/,https://aiai.tools/submit-ai-tool,https://aiai.tools/submit-ai-tool,2,05-backlinks.csv | 07-ai-creators-directory.csv
+aidirectory.org,https://aidirectory.org/,https://www.aidirectory.org/,AIDirectory,2,04-launch-websites.csv | 09-general-directories.csv
+aiinfinity-meetpatel.notion.site,https://aiinfinity-meetpatel.notion.site/,https://aiinfinity-meetpatel.notion.site/AI-Infinity-AI-Tools-Directory-0da673c487124ea2b6f8ebe59b75a231,AI Infinity,2,04-launch-websites.csv | 07-ai-creators-directory.csv
+airegisters.com,https://airegisters.com/,https://airegisters.com,AI Registers,2,03-new-startup-directories.csv | 04-launch-websites.csv
+aistash.co,https://aistash.co/,https://www.aistash.co/,AI Stash,2,07-ai-creators-directory.csv | 09-general-directories.csv
+aitools.neilpatel.com,https://aitools.neilpatel.com/,https://aitools.neilpatel.com/,0,2,02-ai-tools-directory.csv | 09-general-directories.csv
+aitoolsguide.com,https://aitoolsguide.com/,https://aitoolsguide.com/,AI Tools Guide,2,04-launch-websites.csv | 05-backlinks.csv
+aitrendz.xyz,https://aitrendz.xyz/,https://aitrendz.xyz/,AI Trendz,2,04-launch-websites.csv | 09-general-directories.csv
+aiwikitools.com,https://aiwikitools.com/,https://aiwikitools.com/,0,2,02-ai-tools-directory.csv | 04-launch-websites.csv
+aiwith.me,https://aiwith.me/,https://aiwith.me/submit,https://aiwith.me/submit,2,05-backlinks.csv | existing_ai_directories
+aixploria.com,https://aixploria.com/,https://www.aixploria.com/en/add-ai/,AIxploria,2,03-new-startup-directories.csv | 09-general-directories.csv
+americanstartups.com,https://americanstartups.com/,https://americanstartups.com,American Startups,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+app.10words.io,https://app.10words.io/,https://app.10words.io,10 words,2,03-new-startup-directories.csv | 04-launch-websites.csv
+appagg.com,https://appagg.com/,https://appagg.com/,AppAgg,2,01-startup-directories.csv | 07-ai-creators-directory.csv
+apps400.com,https://apps400.com/,https://apps400.com,Apps 400,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+appscribed.com,https://appscribed.com/,https://appscribed.com/,Appscribed,2,04-launch-websites.csv | 09-general-directories.csv
+appsumo.com,https://appsumo.com/,https://appsumo.com/,AppSumo,2,01-startup-directories.csv | 09-general-directories.csv
+basedtools.ai,https://basedtools.ai/,https://www.basedtools.ai/,BasedTools,2,04-launch-websites.csv | 09-general-directories.csv
+bestofai.com,https://bestofai.com/,https://bestofai.com/,Best of AI,2,07-ai-creators-directory.csv | 09-general-directories.csv
+betapage.co,https://betapage.co/,https://betapage.co,Beta Page,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+brandfetch.com,https://brandfetch.com/,https://brandfetch.com/,Brandfetch,2,01-startup-directories.csv | 05-backlinks.csv
+bufferapps.com,https://bufferapps.com/,https://www.bufferapps.com/,BufferApps,2,01-startup-directories.csv | 09-general-directories.csv
+business-software.com,https://business-software.com/,https://www.business-software.com/,Business-Software.com,2,01-startup-directories.csv | 09-general-directories.csv
+buy.stripe.com,https://buy.stripe.com/,https://buy.stripe.com/bIY28ZcyDaTqbw4aEU,AI Tools,2,04-launch-websites.csv | 09-general-directories.csv
+buymeacoffee.com,https://buymeacoffee.com/,https://www.buymeacoffee.com/,Buy Me a Coffee,2,01-startup-directories.csv | 03-new-startup-directories.csv
+cabinetm.com,https://cabinetm.com/,https://www.cabinetm.com/,CabinetM,2,01-startup-directories.csv | 03-new-startup-directories.csv
+capterra.com,https://capterra.com/,https://Capterra.com,Capterra,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+clutch.co,https://clutch.co/,https://clutch.co/,Clutch,2,01-startup-directories.csv | 03-new-startup-directories.csv
+crazyaboutstartups.com,https://crazyaboutstartups.com/,https://crazyaboutstartups.com/,Crazy About Startups,2,01-startup-directories.csv | 09-general-directories.csv
+ctrlalt.cc,https://ctrlalt.cc/,https://ctrlalt.cc/,Ctrl Alt,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+cuspera.com,https://cuspera.com/,https://www.cuspera.com/,Cuspera,2,01-startup-directories.csv | 03-new-startup-directories.csv
+digg.com,https://digg.com/,https://digg.com,Digg,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+digiprotoolz.com,https://digiprotoolz.com/,https://digiprotoolz.com/,DigiProToolz,2,07-ai-creators-directory.csv | 09-general-directories.csv
+e27.co,https://e27.co/,https://e27.co/,E27,2,01-startup-directories.csv | 03-new-startup-directories.csv
+engadget.com,https://engadget.com/,https://engadget.com,Engadget,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+eu-startups.com,https://eu-startups.com/,https://eu-startups.com,EU startups,2,03-new-startup-directories.csv | 09-general-directories.csv
+every-ai.com,https://every-ai.com/,https://every-ai.com/,Every AI,2,04-launch-websites.csv | 09-general-directories.csv
+faind.ai,https://faind.ai/,https://faind.ai/,Faind,2,04-launch-websites.csv | 09-general-directories.csv
+featuredcustomers.com,https://featuredcustomers.com/,https://www.featuredcustomers.com/,Featured Customers,2,01-startup-directories.csv | 07-ai-creators-directory.csv
+feedmystartup.com,https://feedmystartup.com/,https://feedmystartup.com,Feedmystartup,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+feedough.com,https://feedough.com/,https://www.feedough.com/submit-your-startup/,Feedough,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+findaitools.co,https://findaitools.co/,https://findaitools.co/,FindAITools,2,04-launch-websites.csv | 07-ai-creators-directory.csv
+findmyaitool.com,https://findmyaitool.com/,https://findmyaitool.com/,Find My AI Tool,2,07-ai-creators-directory.csv | 09-general-directories.csv
+foundr.ai,https://foundr.ai/,https://foundr.ai/,https://foundr.ai/,2,05-backlinks.csv | 07-ai-creators-directory.csv
+fullstackai.co,https://fullstackai.co/,https://fullstackai.co/,0,2,02-ai-tools-directory.csv | 05-backlinks.csv
+futureagitools.com,https://futureagitools.com/,https://www.futureagitools.com/,Future Agi Tools,2,04-launch-websites.csv | 09-general-directories.csv
+gptnocode.com,https://gptnocode.com/,https://gptnocode.com/,GPT Nocode,2,04-launch-websites.csv | 05-backlinks.csv
+haroonchoudery499974.typeform.com,https://haroonchoudery499974.typeform.com/,https://haroonchoudery499974.typeform.com/to/FpdvtLml,Igniter,2,04-launch-websites.csv | 09-general-directories.csv
+igniter.ai,https://igniter.ai/,https://www.igniter.ai/tools,Igniter,2,04-launch-websites.csv | 09-general-directories.csv
+ilib.com,https://ilib.com/,https://www.ilib.com/,iLib,2,01-startup-directories.csv | 04-launch-websites.csv
+inc42.com,https://inc42.com/,https://inc42.com,Inc42,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+indieai.co,https://indieai.co/,https://www.indieai.co/,IndieAI,2,04-launch-websites.csv | 05-backlinks.csv
+insanelycooltools.com,https://insanelycooltools.com/,https://www.insanelycooltools.com/,InsanelyCoolTools,2,04-launch-websites.csv | 07-ai-creators-directory.csv
+inside.thewarehouse.ai,https://inside.thewarehouse.ai/,https://inside.thewarehouse.ai/submissions,The Warehouse,2,04-launch-websites.csv | 09-general-directories.csv
+inventlist.com,https://inventlist.com/,https://inventlist.com/,InventList,2,01-startup-directories.csv | 09-general-directories.csv
+killerstartups.com,https://killerstartups.com/,https://killerstartups.com,Killerstartups,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+landing.mycloudmedia.co.uk,https://landing.mycloudmedia.co.uk/,https://landing.mycloudmedia.co.uk/apps-and-websites-submit-ai-or-saas-tool/new-submission.html,AppsAndWebsites,2,04-launch-websites.csv | 09-general-directories.csv
+lookaitools.com,https://lookaitools.com/,https://lookaitools.com/,LookAITools,2,04-launch-websites.csv | 09-general-directories.csv
+makermove.com,https://makermove.com/,https://makermove.com,Makermove,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+makeuseof.com,https://makeuseof.com/,https://makeuseof.com,Makeuseof,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+microstartups.co,https://microstartups.co/,https://www.microstartups.co/,MicroStartups.co,2,01-startup-directories.csv | 09-general-directories.csv
+mystartuptool.com,https://mystartuptool.com/,https://mystartuptool.com,My Startup Tool,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+nanai.tools,https://nanai.tools/,https://nanai.tools/,NaNAI,2,04-launch-websites.csv | 05-backlinks.csv
+netted.net,https://netted.net/,https://netted.net,Netted,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+nextgentools.me,https://nextgentools.me/,https://nextgentools.me/,NextGenTools,2,04-launch-websites.csv | 09-general-directories.csv
+nextpedia.io,https://nextpedia.io/,https://nextpedia.io,Nextpedia,2,03-new-startup-directories.csv | 09-general-directories.csv
+opentools.ai,https://opentools.ai/,https://opentools.ai/?ref=aidirectories,Open Tools,2,09-general-directories.csv | existing_ai_directories
+pinterest.com,https://pinterest.com/,https://www.pinterest.com/,Pinterest,2,01-startup-directories.csv | 03-new-startup-directories.csv
+pitchwall.co,https://pitchwall.co/,https://pitchwall.co/,Pitchwall,2,07-ai-creators-directory.csv | 09-general-directories.csv
+portal.10words.io,https://portal.10words.io/,https://portal.10words.io/submissions/submit,https://portal.10words.io/submissions/submit,2,05-backlinks.csv | 07-ai-creators-directory.csv
+readwrite.com,https://readwrite.com/,https://readwrite.com,Read Write,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+resource.fyi,https://resource.fyi/,https://resource.fyi/,Resource.fyi,2,01-startup-directories.csv | 09-general-directories.csv
+saasgenius.com,https://saasgenius.com/,https://www.saasgenius.com/,SaaSGenius,2,01-startup-directories.csv | 06-startup-launch-ways.csv
+saaspo.com,https://saaspo.com/,https://www.saaspo.com/,SAASpo,2,07-ai-creators-directory.csv | 09-general-directories.csv
+saassurf.com,https://saassurf.com/,https://saassurf.com/,SaaS Surf,2,01-startup-directories.csv | 09-general-directories.csv
+sitelike.org,https://sitelike.org/,https://www.sitelike.org/add-site,SiteLike,2,04-launch-websites.csv | 09-general-directories.csv
+slant.co,https://slant.co/,https://www.slant.co/,Slant.co,2,01-startup-directories.csv | 03-new-startup-directories.csv
+slideshare.net,https://slideshare.net/,https://www.slideshare.net/,SlideShare,2,01-startup-directories.csv | 03-new-startup-directories.csv
+softwaresuggest.com,https://softwaresuggest.com/,https://www.softwaresuggest.com/,Software Suggest,2,03-new-startup-directories.csv | 09-general-directories.csv
+stackshare.io,https://stackshare.io/,https://stackshare.io,Stackshare,2,03-new-startup-directories.csv | 09-general-directories.csv
+startupdope.com,https://startupdope.com/,https://startupdope.com/,Startup Dope,2,01-startup-directories.csv | 06-startup-launch-ways.csv
+startupinspire.com,https://startupinspire.com/,https://www.startupinspire.com/,Startup inspiration,2,01-startup-directories.csv | 03-new-startup-directories.csv
+startuplister.com,https://startuplister.com/,https://startuplister.com/,startup lister,2,03-new-startup-directories.csv | 09-general-directories.csv
+startupresources.io,https://startupresources.io/,https://startupresources.io/,Startup Resources,2,01-startup-directories.csv | 06-startup-launch-ways.csv
+startuproulette.com,https://startuproulette.com/,https://startuproulette.com/,Startup Roulette,2,01-startup-directories.csv | 09-general-directories.csv
+startups.snapmunk.com,https://startups.snapmunk.com/,https://startups.snapmunk.com/,SnapMunk,2,06-startup-launch-ways.csv | 07-ai-creators-directory.csv
+tap4.ai,https://tap4.ai/,https://tap4.ai/submit,https://tap4.ai/submit,2,05-backlinks.csv | existing_ai_directories
+tech.eu,https://tech.eu/,https://tech.eu,tech EU,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+techboard.com.au,https://techboard.com.au/,https://techboard.com.au,techboard,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+techcrunch.com,https://techcrunch.com/,https://techcrunch.com,Tech Crunch,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+theailibrary.co,https://theailibrary.co/,https://www.theailibrary.co/,0,2,02-ai-tools-directory.csv | 09-general-directories.csv
+thestartupinc.com,https://thestartupinc.com/,https://www.thestartupinc.com/,The startup inc,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+tipseason.com,https://tipseason.com/,https://tipseason.com/ai-tools,TipSeason,2,04-launch-websites.csv | 09-general-directories.csv
+tooldirectory.ai,https://tooldirectory.ai/,https://tooldirectory.ai/,ToolDirectory,2,04-launch-websites.csv | 09-general-directories.csv
+tools-ai.online,https://tools-ai.online/,https://www.tools-ai.online/,0,2,02-ai-tools-directory.csv | 09-general-directories.csv
+tools.so,https://tools.so/,https://tools.so/,Tools.so,2,04-launch-websites.csv | 09-general-directories.csv
+toolsfine.com,https://toolsfine.com/,https://toolsfine.com/,0,2,02-ai-tools-directory.csv | 05-backlinks.csv
+twelve.tools,https://twelve.tools/,https://twelve.tools/,twelve.tools,2,01-startup-directories.csv | adventwithfriends反查(2026-12-03)
+under1000mrr.tools,https://under1000mrr.tools/,https://under1000mrr.tools/,Under1000MRR.tools,2,01-startup-directories.csv | 09-general-directories.csv
+vendor.softwareselect.com,https://vendor.softwareselect.com/,https://vendor.softwareselect.com/,Software Select,2,06-startup-launch-ways.csv | 09-general-directories.csv
+venturebeat.com,https://venturebeat.com/,https://venturebeat.com,Venture Beat,2,03-new-startup-directories.csv | 06-startup-launch-ways.csv
+waildworld.com,https://waildworld.com/,https://waildworld.com/,Waild World,2,03-new-startup-directories.csv | 09-general-directories.csv
+whatisaitools.com,https://whatisaitools.com/,https://whatisaitools.com/,https://whatisaitools.com/,2,05-backlinks.csv | 07-ai-creators-directory.csv
+wip.co,https://wip.co/,https://wip.co/,WIP,2,01-startup-directories.csv | 06-startup-launch-ways.csv
+1000gpt.shop,https://1000gpt.shop/,http://1000gpt.shop/,http://1000gpt.shop/,1,09-general-directories.csv
+10015.io,https://10015.io/,https://10015.io/product-finder/submit,100L5,1,09-general-directories.csv
+100apps.org,https://100apps.org/,https://100apps.org/,100 AI Apps,1,09-general-directories.csv
+1payment.tools,https://1payment.tools/,https://1payment.tools/login,1payment Tools,1,09-general-directories.csv
+ababtools.com,https://ababtools.com/,https://ababtools.com/,https://ababtools.com/,1,05-backlinks.csv
+activesearchresults.com,https://activesearchresults.com/,https://www.activesearchresults.com/,ActiveSearch,1,03-new-startup-directories.csv
+addictivetips.com,https://addictivetips.com/,https://addictivetips.com,Addictive Tips,1,03-new-startup-directories.csv
+addonbiz.com,https://addonbiz.com/,https://www.addonbiz.com/,Addonbiz,1,01-startup-directories.csv
+addyp.com,https://addyp.com/,https://addyp.com/,addYP.com,1,01-startup-directories.csv
+ads.digitalmarketinghints.com,https://ads.digitalmarketinghints.com/,https://ads.digitalmarketinghints.com/,Digital Marketing Hints,1,03-new-startup-directories.csv
+advanced-innovation.io,https://advanced-innovation.io/,https://www.advanced-innovation.io/ki-tool-einreichen?ref=aidirectories,Advanced Innovation,1,09-general-directories.csv
+ai-bot.cn,https://ai-bot.cn/,https://ai-bot.cn/the-latest-ai-projects/,AI工具集,1,existing_ai_directories
+ai-finder.net,https://ai-finder.net/,https://ai-finder.net/,AIFinder,1,04-launch-websites.csv
+ai-list.de,https://ai-list.de/,https://ai-list.de/,https://ai-list.de/,1,05-backlinks.csv
+aibusinesstool.com,https://aibusinesstool.com/,https://aibusinesstool.com/,https://aibusinesstool.com/,1,05-backlinks.csv
+aicyclopedia.com,https://aicyclopedia.com/,https://www.aicyclopedia.com/,Aicyclopedia,1,07-ai-creators-directory.csv
+aidude.info,https://aidude.info/,https://aidude.info/submit-your-tool?ref=aidirectories,AI Dude Info,1,09-general-directories.csv
+aifindy.com,https://aifindy.com/,https://aifindy.com/,0,1,02-ai-tools-directory.csv
+aiforums.co,https://aiforums.co/,https://aiforums.co/,https://aiforums.co/,1,05-backlinks.csv
+aigclist.com,https://aigclist.com/,https://aigclist.com/,AIGC,1,04-launch-websites.csv
+aigems.net,https://aigems.net/,https://aigems.net/,AI Gems,1,07-ai-creators-directory.csv
+aihabr.com,https://aihabr.com/,https://aihabr.com/,AiHabr,1,07-ai-creators-directory.csv
+aiheron.com,https://aiheron.com/,https://www.aiheron.com/promote,https://www.aiheron.com/promote,1,05-backlinks.csv
+aihunt.app,https://aihunt.app/,https://aihunt.app/,AI Hunt,1,04-launch-websites.csv
+ailibri.com,https://ailibri.com/,https://ailibri.com/,0,1,02-ai-tools-directory.csv
+aimojo.io,https://aimojo.io/,https://aimojo.io/submit/,AI Mojo,1,09-general-directories.csv
+aimojo.pro,https://aimojo.pro/,https://aimojo.pro/,AI Mojo,1,03-new-startup-directories.csv
+aimonstr.com,https://aimonstr.com/,https://www.aimonstr.com/,https://www.aimonstr.com/,1,05-backlinks.csv
+ainavpro.com,https://ainavpro.com/,https://ainavpro.com,ainavpro.com,1,05-backlinks.csv
+aipediahub.com,https://aipediahub.com/,https://aipediahub.com/,AIPediaHub,1,04-launch-websites.csv
+aispotter.io,https://aispotter.io/,https://aispotter.io/,AI Spotter,1,04-launch-websites.csv
+aitach.com,https://aitach.com/,https://aitach.com/,AI Tach,1,07-ai-creators-directory.csv
+aitoolmate.com,https://aitoolmate.com/,https://www.aitoolmate.com/,AI Tool Mate,1,07-ai-creators-directory.csv
+aitools.directory,https://aitools.directory/,https://www.aitools.directory/,AI Tools Directory,1,04-launch-websites.csv
+aitools.inc,https://aitools.inc/,https://aitools.inc/submit,AITOOLS,1,09-general-directories.csv
+aitoolsarena.com,https://aitoolsarena.com/,https://aitoolsarena.com/,AI Tools Arena,1,09-general-directories.csv
+aitoolslink.com,https://aitoolslink.com/,http://aitoolslink.com/,Aitoolslink,1,01-startup-directories.csv
+aitoolslist.io,https://aitoolslist.io/,https://aitoolslist.io/,0,1,02-ai-tools-directory.csv
+aitoolsmasters.com,https://aitoolsmasters.com/,https://aitoolsmasters.com/,0,1,02-ai-tools-directory.csv
+aitooltrek.com,https://aitooltrek.com/,https://aitooltrek.com,https://aitooltrek.com,1,05-backlinks.csv
+aiutor.com,https://aiutor.com/,https://www.aiutor.com/panel/,AIutor,1,03-new-startup-directories.csv
+aiworthy.org,https://aiworthy.org/,https://aiworthy.org/,0,1,02-ai-tools-directory.csv
+aiyoubucuo.com,https://aiyoubucuo.com/,https://aiyoubucuo.com/comment.html,https://aiyoubucuo.com/comment.html,1,05-backlinks.csv
+akama.com,https://akama.com/,https://akama.com/,Akama,1,01-startup-directories.csv
+allhrsoftware.com,https://allhrsoftware.com/,https://allhrsoftware.com/,HR Software List,1,01-startup-directories.csv
+altern.ai,https://altern.ai/,https://altern.ai/dash/submit?ref=aidirectori.es,Altern AI,1,09-general-directories.csv
+alternate.tools,https://alternate.tools/,https://www.alternate.tools/,Alternate.tools,1,04-launch-websites.csv
+alternatives.co,https://alternatives.co/,http://alternatives.co/,http://alternatives.co/,1,09-general-directories.csv
+alteropen.com,https://alteropen.com/,https://alteropen.com/submit/pack?ref=aidirectori.es,AlterOpen,1,09-general-directories.csv
+americaninno.com,https://americaninno.com/,http://americaninno.com/,American Inno,1,07-ai-creators-directory.csv
+ankore.io,https://ankore.io/,https://ankore.io/submit/?ref=aidirectori.es,Ankore,1,09-general-directories.csv
+anyfp.com,https://anyfp.com/,https://anyfp.com/contact/?ref=aidirectori.es,Anyfp,1,09-general-directories.csv
+appadvice.com,https://appadvice.com/,https://appadvice.com/,AppAdvice,1,01-startup-directories.csv
+apppicker.com,https://apppicker.com/,https://www.apppicker.com/site/contact,App Picker,1,06-startup-launch-ways.csv
+appslisto.com,https://appslisto.com/,https://appslisto.com,AppsListo,1,03-new-startup-directories.csv
+appsmirror.com,https://appsmirror.com/,https://appsmirror.com,Apps Mirror,1,03-new-startup-directories.csv
+appstimes.in,https://appstimes.in/,https://appstimes.in/,AppsTimes |,1,01-startup-directories.csv
+appvita.com,https://appvita.com/,http://www.appvita.com/,AppVita,1,01-startup-directories.csv
+appvizer.com,https://appvizer.com/,https://www.appvizer.com/,Appvizer,1,01-startup-directories.csv
+apsense.com,https://apsense.com/,https://www.apsense.com/,Aapsense,1,03-new-startup-directories.csv
+arcticstartup.com,https://arcticstartup.com/,https://arcticstartup.com,Arctic Startup,1,03-new-startup-directories.csv
+arstechnica.com,https://arstechnica.com/,https://arstechnica.com,ArsTechnica,1,03-new-startup-directories.csv
+autoais.com,https://autoais.com/,https://autoais.com/,https://autoais.com/,1,05-backlinks.csv
+awesomemarketingwebsites.com,https://awesomemarketingwebsites.com/,https://awesomemarketingwebsites.com/,Awesome Marketing Websites,1,01-startup-directories.csv
+awwwards.com,https://awwwards.com/,https://www.awwwards.com/,Awwwards,1,01-startup-directories.csv
+b2bco.com,https://b2bco.com/,https://www.b2bco.com/,B2BCO,1,01-startup-directories.csv
+bai.tools,https://bai.tools/,https://bai.tools/,https://bai.tools/,1,05-backlinks.csv
+beingguru.com,https://beingguru.com/,https://www.beingguru.com/,Being Guru,1,07-ai-creators-directory.csv
+bestwebsites.info,https://bestwebsites.info/,https://bestwebsites.info/en/submit,Bestwebsites,1,09-general-directories.csv
+betabound.com,https://betabound.com/,https://betabound.com,Beta bound,1,03-new-startup-directories.csv
+betacandy.com,https://betacandy.com/,https://betacandy.com,beta candy,1,03-new-startup-directories.csv
+betafy.co,https://betafy.co/,https://betafy.co/,Betafy,1,01-startup-directories.csv
+betakit.com,https://betakit.com/,https://betakit.com,Beta Kit,1,03-new-startup-directories.csv
+bharathlisting.com,https://bharathlisting.com/,https://bharathlisting.com/,BharathListing.com,1,01-startup-directories.csv
+bizbangboom.com,https://bizbangboom.com/,https://www.bizbangboom.com/,BizBangBoom,1,01-startup-directories.csv
+biztobiz.org,https://biztobiz.org/,https://www.biztobiz.org/,BizToBiz.org,1,01-startup-directories.csv
+blog.owwly.com,https://blog.owwly.com/,https://blog.owwly.com/,Owwly,1,06-startup-launch-ways.csv
+blpdirectory.info,https://blpdirectory.info/,https://blpdirectory.info/submit.php?LINK_TYPE=2,BPLDIRECTORY.info,1,09-general-directories.csv
+boingboing.net,https://boingboing.net/,https://boingboing.net,Boing Boing,1,03-new-startup-directories.csv
+bookface.ycombinator.com,https://bookface.ycombinator.com/,https://bookface.ycombinator.com/,BookFace,1,06-startup-launch-ways.csv
+bot.to,https://bot.to/,https://bot.to/add-ai-tool/,https://bot.to/add-ai-tool/,1,05-backlinks.csv
+broadwise.org,https://broadwise.org/,https://broadwise.org/,BroadWise Org,1,06-startup-launch-ways.csv
+brouseai.com,https://brouseai.com/,https://www.brouseai.com/submission/ai,BroUseAI,1,09-general-directories.csv
+bsky.app,https://bsky.app/,https://bsky.app/,Bluesky,1,01-startup-directories.csv
+bubblelife.com,https://bubblelife.com/,https://www.bubblelife.com/,BubbleLife,1,01-startup-directories.csv
+buildinpublic.page,https://buildinpublic.page/,https://buildinpublic.page/,Build in Public,1,01-startup-directories.csv
+bunity.com,https://bunity.com/,https://www.bunity.com/,Bunity,1,03-new-startup-directories.csv
+business.google.com,https://business.google.com/,https://business.google.com/,Google Business Profile,1,03-new-startup-directories.csv
+business.trustpilot.com,https://business.trustpilot.com/,https://business.trustpilot.com/,Trustpilot Business,1,01-startup-directories.csv
+businessinsider.com,https://businessinsider.com/,https://businessinsider.com,Business Insider,1,03-new-startup-directories.csv
+businesstoolvault.com,https://businesstoolvault.com/,https://businesstoolvault.com/,Business ToolVault,1,01-startup-directories.csv
+buzzfeed.com,https://buzzfeed.com/,https://buzzfeed.com/news,Buzzfeed News,1,03-new-startup-directories.csv
+callupcontact.com,https://callupcontact.com/,https://www.callupcontact.com/,Callupcontact,1,01-startup-directories.csv
+canopydirectory.com,https://canopydirectory.com/,https://www.canopydirectory.com/directory,CanopyDirectory,1,04-launch-websites.csv
+carrd.co,https://carrd.co/,https://carrd.co,carrd.co,1,05-backlinks.csv
+chamberofcommerce.com,https://chamberofcommerce.com/,https://www.chamberofcommerce.com/,ChamberofCommerce.com,1,01-startup-directories.csv
+changelog.com,https://changelog.com/,https://changelog.com/,Changelog,1,01-startup-directories.csv
+chatgate.ai,https://chatgate.ai/,https://chatgate.ai/submit-your-tool/,ChatGate AI,1,09-general-directories.csv
+cipinet.com,https://cipinet.com/,https://www.cipinet.com/,Cipinet,1,07-ai-creators-directory.csv
+citymapia.com,https://citymapia.com/,https://www.citymapia.com/,Citymapia,1,01-startup-directories.csv
+citypages.pro,https://citypages.pro/,https://citypages.pro/,CityPages.Pro,1,01-startup-directories.csv
+cloudfindr.co,https://cloudfindr.co/,https://www.cloudfindr.co/,Cloud Findr,1,03-new-startup-directories.csv
+cnet.com,https://cnet.com/,https://cnet.com,Cnet,1,03-new-startup-directories.csv
+code.market,https://code.market/,https://code.market/,https://code.market/,1,05-backlinks.csv
+coindrop.to,https://coindrop.to/,https://coindrop.to/,Coindrop,1,01-startup-directories.csv
+companylistingnyc.com,https://companylistingnyc.com/,https://companylistingnyc.com/,companylistingnyc.com,1,01-startup-directories.csv
+console.dev,https://console.dev/,https://console.dev/tools,Console Dev Tools,1,07-ai-creators-directory.csv
+coolmompicks.com,https://coolmompicks.com/,https://coolmompicks.com,Cool mom picks,1,03-new-startup-directories.csv
+creatortools.co,https://creatortools.co/,https://creatortools.co/,Creatortools,1,07-ai-creators-directory.csv
+critiqs.ai,https://critiqs.ai/,https://critiqs.ai/submit-new-ai-tool/?ref=aidirectori.es,Critiqs AI,1,09-general-directories.csv
+crowdcube.com,https://crowdcube.com/,https://www.crowdcube.com/,CrowdCube,1,06-startup-launch-ways.csv
+crowdreviews.com,https://crowdreviews.com/,http://crowdreviews.com/,Crowd Reviews,1,03-new-startup-directories.csv
+csslight.com,https://csslight.com/,https://www.csslight.com/,CSS Light,1,01-startup-directories.csv
+curated.design,https://curated.design/,https://www.curated.design/,Curated Design,1,01-startup-directories.csv
+dacdh.top,https://dacdh.top/,https://dacdh.top/submit/,https://dacdh.top/submit/,1,05-backlinks.csv
+dailytech.ai,https://dailytech.ai/,https://www.dailytech.ai/,DailyTech,1,04-launch-websites.csv
+designernews.co,https://designernews.co/,https://designernews.co,Designer News,1,03-new-startup-directories.csv
+dev.to,https://dev.to/,https://dev.to/,DEV Community,1,01-startup-directories.csv
+digitalagencynetwork.com,https://digitalagencynetwork.com/,https://digitalagencynetwork.com/join-free-listing-tools/,Digital Agency Network,1,09-general-directories.csv
+digitalmarketingdeal.com,https://digitalmarketingdeal.com/,https://digitalmarketingdeal.com/,Digital Marketing Deal,1,01-startup-directories.csv
+digitaltrends.com,https://digitaltrends.com/,https://digitaltrends.com,Digital Trends,1,03-new-startup-directories.csv
+discovercloud.com,https://discovercloud.com/,https://www.discovercloud.com/,Discover Cloud,1,07-ai-creators-directory.csv
+disrupt500.com,https://disrupt500.com/,https://www.disrupt500.com/submit-your-tool/,Disrupt 500,1,09-general-directories.csv
+dizkaz.com,https://dizkaz.com/,https://dizkaz.com/,https://dizkaz.com/,1,05-backlinks.csv
+docker.com,https://docker.com/,https://docker.com,docker.com,1,05-backlinks.csv
+dokeyai.com,https://dokeyai.com/,https://dokeyai.com/submit?ref=aidirecotri.es,Dockey AI,1,09-general-directories.csv
+dropyourai.com,https://dropyourai.com/,https://www.dropyourai.com/submit-tool/?ref=aidirectori.es,Drop Your AI,1,09-general-directories.csv
+early.tools,https://early.tools/,https://www.early.tools/submit,Early Tools,1,09-general-directories.csv
+easysaveai.com,https://easysaveai.com/,https://easysaveai.com/submit-your-ai-tool/,Easy Save AI,1,09-general-directories.csv
+ebusinesspages.com,https://ebusinesspages.com/,https://ebusinesspages.com/,eBusinessPages,1,01-startup-directories.csv
+ecommerce-stack.com,https://ecommerce-stack.com/,https://ecommerce-stack.com/,Ecommerce Stack,1,01-startup-directories.csv
+enests.co,https://enests.co/,https://enests.co/,Enests.co,1,01-startup-directories.csv
+enrollbusiness.com,https://enrollbusiness.com/,https://enrollbusiness.com/,EnrollBusiness,1,01-startup-directories.csv
+eu.frms.link,https://eu.frms.link/,https://eu.frms.link/g4juley/?ref=aidirecori.es,Your Story,1,09-general-directories.csv
+exactseek.com,https://exactseek.com/,https://www.exactseek.com/,Exact Seek,1,07-ai-creators-directory.csv
+ezwebdirectory.com,https://ezwebdirectory.com/,http://ezwebdirectory.com/item/new,EZWeb Directory,1,09-general-directories.csv
+fastpedia.io,https://fastpedia.io/,https://fastpedia.io/,0,1,02-ai-tools-directory.csv
+findgift.com,https://findgift.com/,https://www.findgift.com/,Find Gift,1,03-new-startup-directories.csv
+first100users.com,https://first100users.com/,https://www.first100users.com/,First100Users,1,04-launch-websites.csv
+fivetaco.com,https://fivetaco.com/,https://fivetaco.com/submit,FiveTaco,1,09-general-directories.csv
+flickr.com,https://flickr.com/,https://www.flickr.com/,Flickr,1,01-startup-directories.csv
+flipbytes.com,https://flipbytes.com/,https://www.flipbytes.com/?ref=aidirectori.es,Flip Bytes,1,09-general-directories.csv
+forbes.com,https://forbes.com/,https://www.forbes.com/contact,Forbes,1,06-startup-launch-ways.csv
+forit.ai,https://forit.ai/,https://forit.ai/,https://forit.ai/,1,05-backlinks.csv
+freeaitools.fyi,https://freeaitools.fyi/,https://www.freeaitools.fyi/,FreeAITools,1,04-launch-websites.csv
+freeappsai.com,https://freeappsai.com/,https://freeappsai.com/add/?ref=aidirectories,Free AI Apps,1,09-general-directories.csv
+freelistingindia.in,https://freelistingindia.in/,https://www.freelistingindia.in/,FreeListingIndia,1,01-startup-directories.csv
+freelistingusa.com,https://freelistingusa.com/,https://www.freelistingusa.com/,FreeListingUSA,1,01-startup-directories.csv
+fundable.com,https://fundable.com/,https://www.fundable.com/raise-capital,Fundable,1,06-startup-launch-ways.csv
+funfun.tools,https://funfun.tools/,https://www.funfun.tools/submit-tool,FunFun Tools,1,09-general-directories.csv
+futureaitoolbox.com,https://futureaitoolbox.com/,https://futureaitoolbox.com/,https://futureaitoolbox.com/,1,05-backlinks.csv
+g2crowd.com,https://g2crowd.com/,https://G2crowd.com,G2crowd.com,1,03-new-startup-directories.csv
+gate2ai.com,https://gate2ai.com/,https://www.gate2ai.com/submit-tool?ref=aidirectories,Gate2AI,1,09-general-directories.csv
+getlatka.com,https://getlatka.com/,https://getlatka.com/saas-companies?ref=aidirectories,Getlatka,1,09-general-directories.csv
+getlisteduae.com,https://getlisteduae.com/,https://www.getlisteduae.com/,GetListedUAE,1,01-startup-directories.csv
+getmakerlog.com,https://getmakerlog.com/,https://getmakerlog.com/,Makerlog,1,01-startup-directories.csv
+gifyu.com,https://gifyu.com/,https://gifyu.com/,Gifyu,1,01-startup-directories.csv
+gitlab.com,https://gitlab.com/,https://gitlab.com/,GitLab,1,01-startup-directories.csv
+goodreads.com,https://goodreads.com/,https://www.goodreads.com/,Goodreads,1,01-startup-directories.csv
+google.com,https://google.com/,https://www.google.com/business/,Google Business,1,01-startup-directories.csv
+gpt3demo.com,https://gpt3demo.com/,https://gpt3demo.com/,GPT3 Demo,1,07-ai-creators-directory.csv
+grabon.in,https://grabon.in/,https://www.grabon.in/,grabon.in,1,04-launch-websites.csv
+grizzlyads.com,https://grizzlyads.com/,https://grizzlyads.com/store/1695719389368x383317792461422600?nav=selection&product=1696259866973x298536478714101760,BensBites,1,04-launch-websites.csv
+growthhackers.com,https://growthhackers.com/,https://growthhackers.com,Growth Hackers,1,03-new-startup-directories.csv
+growthjunkie.com,https://growthjunkie.com/,https://growthjunkie.com,Growth Junkie,1,03-new-startup-directories.csv
+guides.wefunder.com,https://guides.wefunder.com/,https://guides.wefunder.com/,Wefunder,1,06-startup-launch-ways.csv
+gumroad.com,https://gumroad.com/,https://gumroad.com/,Gumroad,1,01-startup-directories.csv
+hackernews.com,https://hackernews.com/,https://hackernews.com/,Hacker News,1,09-general-directories.csv
+hackernoon.com,https://hackernoon.com/,https://hackernoon.com/,HackerNoon,1,01-startup-directories.csv
+hackerspad.net,https://hackerspad.net/,https://hackerspad.net/,Hackers Pad,1,01-startup-directories.csv
+handpickedtools.com,https://handpickedtools.com/,https://handpickedtools.com/,Hand Picked Tools,1,01-startup-directories.csv
+hao.logosc.cn,https://hao.logosc.cn/,https://hao.logosc.cn,hao.logosc.cn,1,05-backlinks.csv
+help.betapage.co,https://help.betapage.co/,https://help.betapage.co/post/how-do-i-get-started,BetaPage,1,06-startup-launch-ways.csv
+help.fundable.com,https://help.fundable.com/,https://help.fundable.com/support/home,Fundable,1,06-startup-launch-ways.csv
+help.sideprojectors.com,https://help.sideprojectors.com/,https://help.sideprojectors.com/,Side Projectors,1,06-startup-launch-ways.csv
+help.startengine.com,https://help.startengine.com/,https://help.startengine.com/categories/creating-your-campaign-SJUV6u0MF,StartEngine,1,06-startup-launch-ways.csv
+heylink.me,https://heylink.me/,https://heylink.me,heylink.me,1,05-backlinks.csv
+hlw.ai,https://hlw.ai/,https://hlw.ai/submitwebsite,https://hlw.ai/submitwebsite,1,05-backlinks.csv
+hotfrog.com,https://hotfrog.com/,https://www.hotfrog.com/,Hotfrog,1,01-startup-directories.csv
+hubpages.com,https://hubpages.com/,https://hubpages.com/,HubPages,1,01-startup-directories.csv
+humanalternative.com,https://humanalternative.com/,https://www.humanalternative.com/,HumanAlternative,1,04-launch-websites.csv
+humanornot.ai,https://humanornot.ai/,https://www.humanornot.ai/,0,1,02-ai-tools-directory.csv
+humanornot.co,https://humanornot.co/,https://www.humanornot.co/,Hhttps://www.humanornot.co/,1,09-general-directories.csv
+inc42.typeform.com,https://inc42.typeform.com/,https://inc42.typeform.com/to/HkAo0D?typeform-source=inc42.com,Inc 42,1,06-startup-launch-ways.csv
+indiegogo.com,https://indiegogo.com/,https://www.indiegogo.com/,Indiegogo,1,06-startup-launch-ways.csv
+indielineup.com,https://indielineup.com/,https://indielineup.com/,IndieLineup,1,adventwithfriends反查(2026-12-03)
+indielogs.com,https://indielogs.com/,https://www.indielogs.com/,IndieLogs,1,01-startup-directories.csv
+indiemaker.space,https://indiemaker.space/,https://indiemaker.space/,IndieMaker,1,01-startup-directories.csv
+info.techcrunch.com,https://info.techcrunch.com/,https://info.techcrunch.com/SponsorshipsInterest.html,Tech Crunch,1,06-startup-launch-ways.csv
+info.venturebeat.com,https://info.venturebeat.com/,https://info.venturebeat.com/Contact-Us-Page.html,Venture Beat,1,06-startup-launch-ways.csv
+instantai.io,https://instantai.io/,https://instantai.io/submit-listing/,Instant,1,09-general-directories.csv
+instapaper.com,https://instapaper.com/,https://www.instapaper.com,InstaPaper,1,03-new-startup-directories.csv
+internetisbeautiful.com,https://internetisbeautiful.com/,https://www.internetisbeautiful.com/,Internet Is Beautiful,1,01-startup-directories.csv
+intersys.ai,https://intersys.ai/,https://intersys.ai/submit,Ihttps://intersys.ai/submit,1,09-general-directories.csv
+ismailblogger.com,https://ismailblogger.com/,https://ismailblogger.com/submit-tools/?ref=aidirectori.es,Ismailblogger,1,09-general-directories.csv
+issuu.com,https://issuu.com/,https://issuu.com/,Issuu,1,01-startup-directories.csv
+itworldcanada.com,https://itworldcanada.com/,https://www.itworldcanada.com/ai/,AI Directory,1,07-ai-creators-directory.csv
+iui.su,https://iui.su/,https://iui.su/,https://iui.su/,1,05-backlinks.csv
+iuu.ai,https://iuu.ai/,https://iuu.ai/,https://iuu.ai/,1,05-backlinks.csv
+joinsecret.com,https://joinsecret.com/,https://joinsecret.com/,Join Secret,1,04-launch-websites.csv
+kickstarter.com,https://kickstarter.com/,https://www.kickstarter.com/,KickStarter,1,06-startup-launch-ways.csv
+kitploit.com,https://kitploit.com/,https://www.kitploit.com/p/submit-tool.html?ref=aidirectories,KitPloit,1,09-general-directories.csv
+ko-fi.com,https://ko-fi.com/,https://ko-fi.com/,Ko-fi,1,01-startup-directories.csv
+landingfolio.com,https://landingfolio.com/,https://www.landingfolio.com,Landing Folio,1,03-new-startup-directories.csv
+landings.dev,https://landings.dev/,https://landings.dev/,Landings,1,07-ai-creators-directory.csv
+launchigniter.com,https://launchigniter.com/,https://launchigniter.com/,LaunchIgniter,1,adventwithfriends反查(2026-12-03)
+launchin.co,https://launchin.co/,https://launchin.co/unavailable,HumanAlternative,1,04-launch-websites.csv
+launchlister.com,https://launchlister.com/,https://www.launchlister.com/,Launch Lister,1,06-startup-launch-ways.csv
+launchpaddock.com,https://launchpaddock.com/,https://launchpaddock.com/,LaunchPaddock,1,adventwithfriends反查(2026-12-03)
+lettergrowth.com,https://lettergrowth.com/,https://lettergrowth.com/,Lettergrowth,1,01-startup-directories.csv
+libhunt.com,https://libhunt.com/,https://www.libhunt.com/,Libhunt,1,03-new-startup-directories.csv
+lifehacker.com,https://lifehacker.com/,https://lifehacker.com,LifeHacker,1,03-new-startup-directories.csv
+linktre.cc,https://linktre.cc/,https://linktre.cc,linktre.cc,1,05-backlinks.csv
+list.ly,https://list.ly/,https://list.ly/,Listly,1,01-startup-directories.csv
+locable.com,https://locable.com/,https://www.locable.com/,Locable,1,01-startup-directories.csv
+localmote.com,https://localmote.com/,https://www.localmote.com/,Localmote,1,01-startup-directories.csv
+make.rs,https://make.rs/,https://make.rs/,Make.rs,1,01-startup-directories.csv
+manta.com,https://manta.com/,https://www.manta.com/,Manta,1,01-startup-directories.csv
+manytools.ai,https://manytools.ai/,https://manytools.ai/submit-tool/,https://manytools.ai/submit-tool/,1,05-backlinks.csv
+marketinginternetdirectory.com,https://marketinginternetdirectory.com/,https://www.marketinginternetdirectory.com/submit.php,Marketing Internet Directory,1,09-general-directories.csv
+mashable.com,https://mashable.com/,https://mashable.com/about/contact-us,Mashable,1,06-startup-launch-ways.csv
+media-index.kochava.com,https://media-index.kochava.com/,https://media-index.kochava.com/,Media Index Kochava,1,03-new-startup-directories.csv
+meoai.net,https://meoai.net/,https://www.meoai.net/,14,1,02-ai-tools-directory.csv
+merchantcircle.com,https://merchantcircle.com/,https://www.merchantcircle.com/,Merchant Circle,1,01-startup-directories.csv
+microventures.com,https://microventures.com/,https://microventures.com/startups,MicroVentures,1,06-startup-launch-ways.csv
+monkeyaitools.com,https://monkeyaitools.com/,https://www.monkeyaitools.com/,Monkey AI,1,07-ai-creators-directory.csv
+mssg.me,https://mssg.me/,https://mssg.me,mssg.me,1,05-backlinks.csv
+my.ai.se,https://my.ai.se/,https://my.ai.se/projects,https://my.ai.se/projects,1,05-backlinks.csv
+myminifactory.com,https://myminifactory.com/,https://myminifactory.com,myminifactory.com,1,05-backlinks.csv
+myopportunity.com,https://myopportunity.com/,https://www.myopportunity.com/,MyOpportunity,1,01-startup-directories.csv
+neeed.directory,https://neeed.directory/,https://neeed.directory/,Neeed Directory,1,adventwithfriends反查(2026-12-03)
+news.bensbites.co,https://news.bensbites.co/,https://news.bensbites.co/,Ben’s Bites News,1,09-general-directories.csv
+nextgentools.eu,https://nextgentools.eu/,https://www.nextgentools.eu/,0,1,02-ai-tools-directory.csv
+nextool.ai,https://nextool.ai/,https://www.nextool.ai/,0,1,02-ai-tools-directory.csv
+nocodefamily.com,https://nocodefamily.com/,https://nocodefamily.com/tools,Nocodefamily,1,07-ai-creators-directory.csv
+nocodefounders.com,https://nocodefounders.com/,https://nocodefounders.com/,NoCodeFounders,1,03-new-startup-directories.csv
+noisedh.link,https://noisedh.link/,https://www.noisedh.link/tougao/,https://www.noisedh.link/tougao/,1,05-backlinks.csv
+notion.so,https://notion.so/,https://www.notion.so/8c482533894a47eabf4e095ac1e7a0bd?pvs=21,https://www.notion.so/8c482533894a47eabf4e095ac1e7a0bd?pvs=21,1,09-general-directories.csv
+once.tools,https://once.tools/,https://once.tools/,once.tools,1,01-startup-directories.csv
+onehubai.com,https://onehubai.com/,https://www.onehubai.com/,One Hub AI,1,09-general-directories.csv
+onepagelove.com,https://onepagelove.com/,https://onepagelove.com/,One Page Love,1,01-startup-directories.csv
+orbic.ai,https://orbic.ai/,https://orbic.ai/login?callbackUrl=https%3A%2F%2Forbic.ai%2Fsubmit%2Ftools,Orbic AI,1,09-general-directories.csv
+owwly.com,https://owwly.com/,https://owwly.com/products/all,Owwly,1,06-startup-launch-ways.csv
+partneroptimizer.com,https://partneroptimizer.com/,https://partneroptimizer.com/,Partner Optimizer,1,01-startup-directories.csv
+partnershare.cn,https://partnershare.cn/,https://www.partnershare.cn/aigc/?source=bgrdh,https://www.partnershare.cn/aigc/?source=bgrdh,1,05-backlinks.csv
+patreon.com,https://patreon.com/,https://www.patreon.com/,Patreon,1,01-startup-directories.csv
+payoncealternatives.com,https://payoncealternatives.com/,https://payoncealternatives.com/submit,Pay Once Alternatives,1,09-general-directories.csv
+payonceapps.com,https://payonceapps.com/,https://payonceapps.com/add-your-app/,PayOnceApps,1,09-general-directories.csv
+pcmag.com,https://pcmag.com/,https://pcmag.com,PCMag,1,03-new-startup-directories.csv
+peerlist.io,https://peerlist.io/,https://peerlist.io/,https://peerlist.io/,1,05-backlinks.csv
+peerspot.com,https://peerspot.com/,https://www.peerspot.com/,PeerSpot,1,01-startup-directories.csv
+place123.net,https://place123.net/,http://www.place123.net/,Place123.net,1,01-startup-directories.csv
+porch.com,https://porch.com/,https://porch.com/,Porch,1,01-startup-directories.csv
+primeindies.com,https://primeindies.com/,https://primeindies.com/,Prime Indies,1,01-startup-directories.csv
+profithunt.co,https://profithunt.co/,https://profithunt.co,profit hunt,1,03-new-startup-directories.csv
+promptzone.com,https://promptzone.com/,https://www.promptzone.com/new,Promptzone,1,09-general-directories.csv
+provider.softwarereviews.com,https://provider.softwarereviews.com/,https://provider.softwarereviews.com/,Software Review,1,03-new-startup-directories.csv
+raiday.ai,https://raiday.ai/,https://raiday.ai/submit-ai-tool/,RayDay,1,09-general-directories.csv
+redmondpie.com,https://redmondpie.com/,https://www.redmondpie.com/about/,Redmond Pie,1,06-startup-launch-ways.csv
+remote.tools,https://remote.tools/,https://www.remote.tools/,Remote Tools,1,06-startup-launch-ways.csv
+reviano.com,https://reviano.com/,https://www.reviano.com/,Reviano,1,06-startup-launch-ways.csv
+roastortoast.io,https://roastortoast.io/,https://roastortoast.io/,Roast Or Toast,1,06-startup-launch-ways.csv
+saasboilerplates.com,https://saasboilerplates.com/,https://saasboilerplates.com/,https://saasboilerplates.com/,1,05-backlinks.csv
+saaschatbots.com,https://saaschatbots.com/,https://saaschatbots.com/,https://saaschatbots.com/,1,05-backlinks.csv
+saaslineup.com,https://saaslineup.com/,https://saaslineup.com/,SaaSLineup,1,adventwithfriends反查(2026-12-03)
+saasplace.io,https://saasplace.io/,https://saasplace.io,Saas Place,1,03-new-startup-directories.csv
+saasprojects.com,https://saasprojects.com/,https://www.saasprojects.com/,SaasProjects,1,01-startup-directories.csv
+saasrefs.com,https://saasrefs.com/,https://www.saasrefs.com/,SaaSRefs,1,07-ai-creators-directory.csv
+saastr.com,https://saastr.com/,https://www.saastr.com/,SaaStr,1,01-startup-directories.csv
+seedrs.com,https://seedrs.com/,https://www.seedrs.com/,Seedrs,1,06-startup-launch-ways.csv
+selecthub.com,https://selecthub.com/,https://www.selecthub.com/,SelectHub,1,01-startup-directories.csv
+sell.appsumo.com,https://sell.appsumo.com/,https://sell.appsumo.com/,AppSumo,1,06-startup-launch-ways.csv
+sell.g2.com,https://sell.g2.com/,https://sell.g2.com/create-a-profile,G2,1,06-startup-launch-ways.csv
+seos.ai,https://seos.ai/,https://seos.ai/,SEOs,1,04-launch-websites.csv
+sick.tools,https://sick.tools/,https://www.sick.tools/,Sick Tools,1,09-general-directories.csv
+siliconangle.com,https://siliconangle.com/,https://siliconangle.com,Silicon Angle,1,03-new-startup-directories.csv
+simplelister.com,https://simplelister.com/,https://simplelister.com/submit,Simple Lister,1,09-general-directories.csv
+sitejabber.com,https://sitejabber.com/,https://sitejabber.com,Site Jabber,1,03-new-startup-directories.csv
+sites-plus.com,https://sites-plus.com/,https://www.sites-plus.com/submit?c=96&LINK_TYPE=9,Site-Plus,1,09-general-directories.csv
+smartmoneymatch.com,https://smartmoneymatch.com/,https://www.smartmoneymatch.com/,SmartMoneyMatch,1,01-startup-directories.csv
+snapmunk.com,https://snapmunk.com/,https://www.snapmunk.com/,SnapMunk,1,01-startup-directories.csv
+softgist.com,https://softgist.com/,https://softgist.com/,Soft Gist,1,07-ai-creators-directory.csv
+softwareadvice.com,https://softwareadvice.com/,https://www.softwareadvice.com/,Software Advice,1,01-startup-directories.csv
+softwaresupp.com,https://softwaresupp.com/,https://softwaresupp.com/,SoftwareSupp,1,01-startup-directories.csv
+solo.to,https://solo.to/,https://solo.to/,Solo.to,1,01-startup-directories.csv
+somuch.com,https://somuch.com/,https://somuch.com/submit-links/,SoMuch,1,09-general-directories.csv
+sortlist.com,https://sortlist.com/,https://www.sortlist.com/,Sortlist,1,01-startup-directories.csv
+spaceleads.pro,https://spaceleads.pro/,https://www.spaceleads.pro/,Spaceleads,1,01-startup-directories.csv
+spectacle.is,https://spectacle.is/,https://spectacle.is/submit,Spectacle,1,03-new-startup-directories.csv
+startengine.com,https://startengine.com/,https://www.startengine.com/raise-capital,StartEngine,1,06-startup-launch-ways.csv
+startup88.com,https://startup88.com/,https://startup88.com/,Startup88,1,06-startup-launch-ways.csv
+startupbeat.com,https://startupbeat.com/,https://startupbeat.com/startup-beat-featured-startup-pitch-guidelines/,Startup Beat,1,06-startup-launch-ways.csv
+startupcollections.com,https://startupcollections.com/,https://startupcollections.com/submit-product/?ref=aidirectories,Startup Collections,1,09-general-directories.csv
+startupfa.me,https://startupfa.me/,https://startupfa.me/,Startup Fame,1,adventwithfriends反查(2026-12-03)
+startupguys.net,https://startupguys.net/,https://www.startupguys.net/,Startupguys.net,1,01-startup-directories.csv
+startupmatcher.com,https://startupmatcher.com/,https://startupmatcher.com/,The Hub,1,01-startup-directories.csv
+startups-list.com,https://startups-list.com/,https://www.startups-list.com/,Startups List,1,01-startup-directories.csv
+startups.co.uk,https://startups.co.uk/,https://startups.co.uk,Startups UK,1,03-new-startup-directories.csv
+startups.watch,https://startups.watch/,https://startups.watch/,Startups.watch,1,01-startup-directories.csv
+startuptile.com,https://startuptile.com/,https://startuptile.com/,StartupTile,1,01-startup-directories.csv
+startupvalley.news,https://startupvalley.news/,https://startupvalley.news,Startup Valley,1,03-new-startup-directories.csv
+startupxplore.com,https://startupxplore.com/,https://startupxplore.com/,Invest in startups,1,01-startup-directories.csv
+startus.cc,https://startus.cc/,https://www.startus.cc/,StartUs,1,01-startup-directories.csv
+steemit.com,https://steemit.com/,https://steemit.com/,Steemit,1,01-startup-directories.csv
+stork.ai,https://stork.ai/,https://www.stork.ai/submit-ai-tool,https://www.stork.ai/submit-ai-tool,1,05-backlinks.csv
+stratup.ai,https://stratup.ai/,https://stratup.ai/,0,1,02-ai-tools-directory.csv
+submissionwebdirectory.com,https://submissionwebdirectory.com/,https://www.submissionwebdirectory.com/submit.php,Submission Web Directory,1,09-general-directories.csv
+submitjuice.com,https://submitjuice.com/,https://www.submitjuice.com/,Submit Juice,1,06-startup-launch-ways.csv
+sumodir.com,https://sumodir.com/,https://sumodir.com/,SumoDir,1,adventwithfriends反查(2026-12-03)
+superpages.com.au,https://superpages.com.au/,https://www.superpages.com.au/,SuperPages,1,01-startup-directories.csv
+support.qq.com,https://support.qq.com/,https://support.qq.com/products/411748/post/165467025870740782,https://support.qq.com/products/411748/post/165467025870740782,1,05-backlinks.csv
+switbai.com,https://switbai.com/,https://switbai.com/,Switbai,1,04-launch-websites.csv
+taplink.cc,https://taplink.cc/,https://taplink.cc,taplink.cc,1,05-backlinks.csv
+techbehemoths.com,https://techbehemoths.com/,https://techbehemoths.com/,TechBehemoths,1,01-startup-directories.csv
+techlomedia.in,https://techlomedia.in/,https://techlomedia.in/,Techlomedia,1,07-ai-creators-directory.csv
+techradar.com,https://techradar.com/,https://www.techradar.com/news/about-us#section-contact-us,Tech Radar,1,06-startup-launch-ways.csv
+tekpon.com,https://tekpon.com/,https://tekpon.com/get-listed/,Tekpon,1,09-general-directories.csv
+tenereteam.com,https://tenereteam.com/,https://www.tenereteam.com/ai-tool,TenereTeam,1,07-ai-creators-directory.csv
+thataicollection.com,https://thataicollection.com/,https://www.thataicollection.com/submit/,That AI Collection,1,09-general-directories.csv
+the-dots.com,https://the-dots.com/,https://the-dots.com/,The Dots,1,01-startup-directories.csv
+theainavigator.com,https://theainavigator.com/,https://www.theainavigator.com/,0,1,02-ai-tools-directory.csv
+thehackstack.com,https://thehackstack.com/,https://thehackstack.com/,The Hack Stack,1,09-general-directories.csv
+themicrosaasdir.com,https://themicrosaasdir.com/,https://themicrosaasdir.com/,TheMicroSaaSDir,1,adventwithfriends反查(2026-12-03)
+thenextaitool.com,https://thenextaitool.com/,https://thenextaitool.com/,THE NEXT AI TOOL,1,09-general-directories.csv
+thenextweb.com,https://thenextweb.com/,https://Thenextweb.com,The Next Web,1,03-new-startup-directories.csv
+theorg.com,https://theorg.com/,https://theorg.com/,The Org,1,01-startup-directories.csv
+theregister.com,https://theregister.com/,https://www.theregister.com/,The Register,1,06-startup-launch-ways.csv
+thesaasdir.com,https://thesaasdir.com/,https://thesaasdir.com/,TheSaaSDir,1,adventwithfriends反查(2026-12-03)
+theverge.com,https://theverge.com/,https://theverge.com,The Verge,1,03-new-startup-directories.csv
+tinyalternatives.com,https://tinyalternatives.com/,https://tinyalternatives.com/,Tiny Alternatives,1,07-ai-creators-directory.csv
+tinystartups.co,https://tinystartups.co/,https://www.tinystartups.co/?ref=aidirectori.es,Tiny Startups,1,09-general-directories.csv
+tinystartups.com,https://tinystartups.com/,https://www.tinystartups.com/,TinyStartups,1,04-launch-websites.csv
+today.tools,https://today.tools/,https://today.tools/,https://today.tools/,1,05-backlinks.csv
+toolai.io,https://toolai.io/,https://toolai.io/Login?ReturnUrl=%2Fen%2Fsubmit%3Fref%3Daidirectories,Tool AI,1,09-general-directories.csv
+toolbattles.com,https://toolbattles.com/,https://toolbattles.com/submit-product/,Tool Battles,1,09-general-directories.csv
+toolerific.ai,https://toolerific.ai/,https://toolerific.ai/submit-a-tool,https://toolerific.ai/submit-a-tool,1,05-backlinks.csv
+toolfinder.co,https://toolfinder.co/,https://toolfinder.co/,Tool Finder,1,01-startup-directories.csv
+toolhunter.ai,https://toolhunter.ai/,https://www.toolhunter.ai/,0,1,02-ai-tools-directory.csv
+toolio.ai,https://toolio.ai/,https://toolio.ai/submit-a-tool?ref=aidirectories,Toolio AI,1,09-general-directories.csv
+toolsai.net,https://toolsai.net/,https://toolsai.net/,Tools AI,1,07-ai-creators-directory.csv
+toolsalad.com,https://toolsalad.com/,https://toolsalad.com/submit/,Toolsalad,1,03-new-startup-directories.csv
+toolscout.com,https://toolscout.com/,https://toolscout.com/,0,1,02-ai-tools-directory.csv
+toolsnocode.com,https://toolsnocode.com/,https://www.toolsnocode.com/ai#form1,Tools Nocode,1,09-general-directories.csv
+toolsummary.com,https://toolsummary.com/,https://toolsummary.com/submit-ai-tool/?ref=aidirectori.es,Tool Summary,1,09-general-directories.csv
+toools.design,https://toools.design/,https://www.toools.design/,Toools.design,1,01-startup-directories.csv
+toptools.ai,https://toptools.ai/,https://www.toptools.ai/,TopTools.ai,1,07-ai-creators-directory.csv
+trackbes.com,https://trackbes.com/,https://trackbes.com/,Thttps://trackbes.com/,1,09-general-directories.csv
+travelful.net,https://travelful.net/,http://www.travelful.net/,Travelful.net,1,01-startup-directories.csv
+trendystartups.com,https://trendystartups.com/,https://trendystartups.com/,Trendy Startups,1,01-startup-directories.csv
+trickyenough.com,https://trickyenough.com/,https://www.trickyenough.com/,Tricky Enough,1,03-new-startup-directories.csv
+trustpilot.com,https://trustpilot.com/,https://www.trustpilot.com/,https://www.trustpilot.com/,1,05-backlinks.csv
+trustradius.com,https://trustradius.com/,https://www.trustradius.com/,TrustRadius,1,01-startup-directories.csv
+twitch.tv,https://twitch.tv/,https://twitch.tv,twitch.tv,1,05-backlinks.csv
+uneedbest.com,https://uneedbest.com/,https://uneedbest.com/,UNeedBest,1,04-launch-websites.csv
+uniquethis.com,https://uniquethis.com/,https://uniquethis.com/,UniqueThis,1,01-startup-directories.csv
+unloc.tools,https://unloc.tools/,https://www.unloc.tools/submit-tool,Unloc.tools,1,09-general-directories.csv
+uplabs.com,https://uplabs.com/,https://www.uplabs.com/submit,Uplabs,1,03-new-startup-directories.csv
+webapprater.com,https://webapprater.com/,https://webapprater.com,Webapprater,1,03-new-startup-directories.csv
+webdesign-inspiration.com,https://webdesign-inspiration.com/,https://webdesign-inspiration.com,Web Design Inspiration,1,03-new-startup-directories.csv
+webdesignernews.com,https://webdesignernews.com/,https://www.webdesignernews.com/,Webdesigner News,1,01-startup-directories.csv
+webofai.com,https://webofai.com/,https://webofai.com/submit-a-tool/,Web of AI,1,03-new-startup-directories.csv
+wefunder.com,https://wefunder.com/,https://wefunder.com/raise,Wefunder,1,06-startup-launch-ways.csv
+wellfound.com,https://wellfound.com/,https://wellfound.com/,Wellfound,1,01-startup-directories.csv
+wewaat.com,https://wewaat.com/,https://www.wewaat.com/,Wewaat,1,01-startup-directories.csv
+whatsthebigdata.com,https://whatsthebigdata.com/,https://whatsthebigdata.com/submit-new-ai-tool/,Whatsthebigdata,1,09-general-directories.csv
+whatsyourhours.com,https://whatsyourhours.com/,https://www.whatsyourhours.com/,WhatsYourHours.com Directory,1,01-startup-directories.csv
+whodoyou.com,https://whodoyou.com/,https://www.whodoyou.com/,WhoDoYou,1,01-startup-directories.csv
+workspaces.xyz,https://workspaces.xyz/,https://www.workspaces.xyz/,Workspaces,1,01-startup-directories.csv
+woy.ai,https://woy.ai/,https://woy.ai/,https://woy.ai/,1,05-backlinks.csv
+yellow.place,https://yellow.place/,https://yellow.place/,Yellow Place,1,01-startup-directories.csv
+yo.directory,https://yo.directory/,https://yo.directory/,Yo.directory,1,04-launch-websites.csv
+yourstory.com,https://yourstory.com/,https://yourstory.com/companies,YourStory,1,01-startup-directories.csv
+ypforai.com,https://ypforai.com/,https://ypforai.com/submit/,https://ypforai.com/submit/,1,05-backlinks.csv
+zdnet.com,https://zdnet.com/,https://zdnet.com,Zdnet,1,03-new-startup-directories.csv
+zipleaf.us,https://zipleaf.us/,https://www.zipleaf.us/,Zipleaf.us,1,01-startup-directories.csv
+zumvu.com,https://zumvu.com/,https://zumvu.com/,Zumvu,1,01-startup-directories.csv
+zzo.ai,https://zzo.ai/,https://zzo.ai/,https://zzo.ai/,1,05-backlinks.csv

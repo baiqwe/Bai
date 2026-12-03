@@ -1,12 +1,19 @@
+---
+title: 日常核心工作流全景图
+created: 2026-12-03
+updated: 2026-12-03
+category: 个人资料与偏好
+tags: [工作流, 全景图, 资产映射]
+---
+
 # 日常核心工作流全景图
 
-> 更新日期：2026-12-03
-
-| 领域 | 核心环节 | 关键工具 / Skills / Agents | 产物去向 |
+| 领域 | 核心环节 | 关键工具 / Skills / 代码 | 仓库归属 |
 |---|---|---|---|
-| **出海建站找词** | Sitemap 监控 / EasyStarter / 新词雷达 / Trends → 26维审核 | `Hermes` + `keyword-discovery` + `keyword-auditor` + `keyword-lab` | `03-site-building/01-keyword-research/` |
-| **外链与站点审计** | 605+ 外链目录池 + 博客评论池 + 网页抓取清洗 | `找数据` + `scrapling` MCP + `seo-audit` + `adsense-site-auditor` | `03-site-building/02-seo-and-backlinks/` |
-| **前端与 UI 落地** | Pro 模板框架 + AI 设计 Skill 调优 | `frontend-design` + `awesome-design-md` + 待补装设计 Skill | `03-site-building/03-frontend-and-ui/` |
-| **公众号创作** | 选题核实 → 四段式写作 → 去 AI 味 → 生成封面 → API 推草稿 | `Hermes` + `khazix-writer` + `humanizer-zh` + `baoyu-post-to-wechat` | `04-content-creation/wechat-articles/` |
-| **热点与深度研究** | 30 天全网舆情 + 横纵深度研究 + Cubox 个人阅读记忆 | `last30days` + `hv-analysis` + `cubox` | `05-research/` |
-| **资产沉淀** | 会话按需触发 + 跨 Bot 顺手投递 → 自动分类/脱敏 → 推 GitHub | `沉淀` + `99-inbox-triage/` 分诊缓冲池 | 本仓库 `baiqwe/Bai` |
+| **搜词与需求验证** | PubSpy / Sitemap 303站 / EasyStarter / New-Term-Radar / Trends → 51词根 → 26维审核 | `keyword-discovery` + `keyword-auditor` + `keyword_radar` + `keyword-lab` | `03-site-building/01-keyword-discovery/` |
+| **建站与前端视觉** | 官方 Pro 模板 / shadcn/ui / GeFeiSites + AI 设计 Skill 去 AI 感打磨 | `frontend-design` + `awesome-design-md` + `gefeisites` MCP | `03-site-building/03-product-and-frontend/` |
+| **SEO 与外链建设** | 605+ 外链目录池 + 博客评论池 + Playwright 自动外链机 + 站点审计 | `seo-audit` + `scrapling` + `wl` 外链脚本 | `03-site-building/04-seo-and-backlinks/` |
+| **运营与商业变现** | GSC / GA4 反馈闭环 + AdSense 合规审计 + Stripe 订阅/积分 | `google-site-analytics` + `adsense-site-auditor` + `gefeisites` | `03-site-building/05-operations-and-monetization/` |
+| **爬虫与数据采集** | Scrapling（`--ai-targeted`）+ Playwright + `browser-act` + Sitemap 监控 + Sheets 同步 | `找数据` + `scrapling` MCP + `scrapling-official` | `03-site-building/06-infrastructure-and-scraping/` |
+| **公众号创作** | 选题核实 → 四段式写作 → 去 AI 味 → 生成封面 → API 推草稿箱 | `khazix-writer` + `humanizer-zh` + `baoyu-post-to-wechat` | `04-content-creation/` |
+| **资产智能沉淀** | LLM-Wiki 价值准入 + 语义查重融合 + 脱敏扫描 + 待确定区定时提醒 | `沉淀` + [`bai-knowledge-curator`](../01-bootstrap/skills/bai-knowledge-curator/SKILL.md) | 全库 `baiqwe/Bai` |

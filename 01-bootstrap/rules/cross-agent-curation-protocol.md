@@ -1,24 +1,18 @@
-# 多 Agent 自动沉淀投递协议
+---
+title: 多 Agent 协作与 LLM-Wiki 沉淀协议
+created: 2026-12-03
+updated: 2026-12-03
+category: 新 Agent 初始化 / 规则
+tags: [多Agent, 协作投递, LLM-Wiki]
+---
 
-> 设计目标：**零本地文件轮询、零无意义定时全盘扫描**，只在真正产生高价值会话产物时触发沉淀。
+# 多 Agent 协作与 LLM-Wiki 沉淀协议
 
-## 触发机制
-1. **在「沉淀」会话内直接触发**：主人直接发送片段/富文本/链接，或由「沉淀」判断当前对话产物具备长期复用价值时直接分类入库。
-2. **其他 Bot 对话内点名触发**：主人在 `Hermes`、`找数据` 等会话中直接 `@沉淀 沉淀一下...`。
-3. **生产方 Bot 顺手投递（核心自动流）**：
-   - `Hermes`、`找数据` 或其他协作 Agent 在完成以下产出后，顺手发送一条 handoff 给 `bot:沉淀`：
-     - 新的方法论 / 调研报告 / 深度分析 / 富文本文章 / 重要表格报表；
-     - 新安装、修改或淘汰的 Skill / MCP / 工作流脚本；
-     - 主人明确表达的新偏好、长期规则或避坑经验。
-   - 投递命令示例：
-     ```bash
-     orca orchestration send --to bot:沉淀 --type handoff \
-       --subject "沉淀候选：<一句话主题>" \
-       --body "来源：<Bot/任务>\n文件路径：<绝对路径或正文>\n核心价值：<为什么值得沉淀>"
-     ```
-
-## 「沉淀」处理流水线
-1. **价值评估**：判断是长期资产还是一次性过程日志（一次性噪声不入库）。
-2. **精细归类**：对照 `TREE.md` 匹配到最细分目录；若跨领域或暂不确定，放入 `99-inbox-triage/` 并在 `PENDING.md` 登记候选路径。
-3. **安全脱敏**：移除密钥、Token、Cookie、私有 ID、个人邮箱等敏感信息。
-4. **更新索引并推送**：更新 `TREE.md`、`manifests/inventory.json`、`manifests/sync-log.md`，提交并推送到 `baiqwe/Bai`。
+- **零本地轮询、零无意义全盘定时同步**：只在会话产出高价值成果或主人按需触发时运行。
+- **生产方顺手投递命令（Orca）**：
+  ```bash
+  orca orchestration send --to bot:沉淀 --type handoff \
+    --subject "沉淀候选：<一句话主题>" \
+    --body "来源：<Bot/任务>\n路径/内容：<绝对路径或正文>\n价值说明：<为何值得沉淀>"
+  ```
+- **接收方执行 LLM-Wiki 5 步闸门**：详见 [`01-bootstrap/skills/bai-knowledge-curator/SKILL.md`](../skills/bai-knowledge-curator/SKILL.md)（价值准入 → 查重四选一 `SKIP/MERGE/CREATE/TRIAGE` → 标准 Frontmatter → 脱敏扫描 → 刷新 `WIKI_INDEX.md` & `TREE.md` 并推送）。

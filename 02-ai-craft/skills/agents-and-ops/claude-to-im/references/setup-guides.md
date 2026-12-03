@@ -12,7 +12,7 @@ Detailed step-by-step guides for each IM platform. Referenced by the `setup` and
 1. Open Telegram and search for `@BotFather`
 2. Send `/newbot` to create a new bot
 3. Follow the prompts: choose a display name and a username (must end in `bot`)
-4. BotFather will reply with a token like `7823456789:AAF-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
+4. BotFather will reply with a token like `<REDACTED_TELEGRAM_BOT_TOKEN>`
 5. Copy the full token and paste it here
 
 **Recommended bot settings** (send these commands to @BotFather):
