@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "gefeisites": {
+      "serverUrl": "https://engine.stepsnip.com/mcp",
+      "headers": {
+        "Authorization": "<GEFEISITES_AUTH_HEADER>"
+      }
+    },
+    "scrapling": {
+      "command": "scrapling",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "PLAYWRIGHT_BROWSERS_PATH": "<LOCAL_PLAYWRIGHT_BROWSERS_PATH>"
+      }
+    }
+  }
+}

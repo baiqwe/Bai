@@ -1,0 +1,19 @@
+# Secrets & credentials — NEVER commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+*token*.json
+*credential*.json
+*auth*.json
+
+# Runtime & caches
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+.venv/
+*.sqlite
+*.db
