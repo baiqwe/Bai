@@ -1,0 +1,14 @@
+[
+  {
+    "site": "example-tool.com",
+    "slug": "example-home",
+    "path": "/",
+    "url": "https://example-tool.com/"
+  },
+  {
+    "site": "example-tool.com",
+    "slug": "example-pricing",
+    "path": "/pricing",
+    "url": "https://example-tool.com/pricing"
+  }
+]

@@ -47,7 +47,7 @@ Bai/
 │   │   └── domains-and-rdap/                                     # 域名筛选与 RDAP 域龄去伪策略
 │   ├── 03-product-and-frontend/                                  # 三、建站开发与前端视觉
 │   │   ├── templates-and-frameworks/                             # 官方 Pro 模板选型清单（AntD Pro / shadcn/ui / Arco / TDesign）
-│   │   ├── ai-ui-design/                                         # AI 设计 Skill 姿势与本机待补装核对
+│   │   ├── ai-ui-design/                                         # AI 设计 Skill 姿势 + 零伤SEO实机UI/UX体检指南与 Playwright 脚本
 │   │   └── core-features-and-tools/                              # 工具站通用功能组件与性能优化区
 │   ├── 04-seo-and-backlinks/                                     # 四、SEO 优化与外链建设
 │   │   ├── on-page-and-technical-seo/                            # 站内与技术 SEO 规范 + 已起量工具站零干扰拓词指南

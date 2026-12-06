@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:40:10Z",
+  "updated_at": "2026-12-06T09:09:17Z",
   "repo": "https://github.com/baiqwe/Bai",
   "owner": "bai blanc / 小白",
   "portable_skill": "01-bootstrap/skills/bai-knowledge-curator/SKILL.md",
@@ -14,7 +14,7 @@
     },
     "mcps_total": 2,
     "agents_total": 3,
-    "wiki_pages_total": 49,
+    "wiki_pages_total": 50,
     "site_building_stages": 6,
     "site_building_subfolders": 15,
     "pending_triage_count": 0
@@ -406,6 +406,7 @@
     "03-site-building/02-site-planning-and-architecture/domains-and-rdap/rdap-domain-strategy.md",
     "03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md",
     "03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md",
+    "03-site-building/03-product-and-frontend/ai-ui-design/ui-ux-live-audit/README.md",
     "03-site-building/03-product-and-frontend/core-features-and-tools/README.md",
     "03-site-building/03-product-and-frontend/templates-and-frameworks/pro-templates-selection.md",
     "03-site-building/04-seo-and-backlinks/audit-reports/adventwithfriends_domains_2026-12-02.md",

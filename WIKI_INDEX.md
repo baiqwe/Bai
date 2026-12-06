@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-06｜共收录 **49** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-06｜共收录 **50** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -28,7 +28,8 @@
 | [`03-site-building/01-keyword-discovery/root-words-and-expansion/README.md`](./03-site-building/01-keyword-discovery/root-words-and-expansion/README.md) | 51 词根拓词与对标站出词规范 | `51词根`, `拓词`, `keyword-discovery`, `对标站` | 2026-12-03 |
 | [`03-site-building/02-site-planning-and-architecture/domains-and-rdap/rdap-domain-strategy.md`](./03-site-building/02-site-planning-and-architecture/domains-and-rdap/rdap-domain-strategy.md) | 域名筛选与 RDAP 域龄去伪策略 | `RDAP`, `域龄去伪`, `域名策略` | 2026-12-03 |
 | [`03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md`](./03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md) | 独立站立项决策与交付标准 | `立项决策`, `避坑清单`, `优先级排序` | 2026-12-03 |
-| [`03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md`](./03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md) | AI 做页面防错位与去 AI 感指南：官方 Pro 模板 + AI 设计 Skill 姿势 | `前端UI`, `Pro模板`, `AI设计Skill`, `去AI感` | 2026-12-03 |
+| [`03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md`](./03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md) | AI 做页面防错位与去 AI 感指南：官方 Pro 模板 + AI 设计 Skill 姿势 | `前端UI`, `Pro模板`, `AI设计Skill`, `去AI感` | 2026-12-06 |
+| [`03-site-building/03-product-and-frontend/ai-ui-design/ui-ux-live-audit/README.md`](./03-site-building/03-product-and-frontend/ai-ui-design/ui-ux-live-audit/README.md) | GeFeiSites 站群零伤 SEO 文案 UI/UX 实机体检方法论与 7 站共性避坑指南 | `UI/UX体检`, `零伤SEO`, `Playwright审计`, `AppleHIG` | 2026-12-06 |
 | [`03-site-building/03-product-and-frontend/core-features-and-tools/README.md`](./03-site-building/03-product-and-frontend/core-features-and-tools/README.md) | 工具站通用功能组件与性能优化沉淀区 | `工具站组件`, `性能优化`, `前端复用` | 2026-12-03 |
 | [`03-site-building/03-product-and-frontend/templates-and-frameworks/pro-templates-selection.md`](./03-site-building/03-product-and-frontend/templates-and-frameworks/pro-templates-selection.md) | 成熟 UI 体系官方 Pro 模板选型清单 | `Pro模板`, `AntDesignPro`, `shadcn-ui`, `Arco` | 2026-12-03 |
 | [`03-site-building/04-seo-and-backlinks/audit-reports/adventwithfriends_domains_2026-12-02.md`](./03-site-building/04-seo-and-backlinks/audit-reports/adventwithfriends_domains_2026-12-02.md) | Advent With Friends 近期注册及近似域名全量清单（139 个） | - | 2026-12-06 |

@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-06 — 跨 Bot 投递沉淀：[CREATE/MERGE] 零伤 SEO 文案 UI/UX 实机体检方法论、7 站共性避坑与 Playwright 巡检脚本
+- `[CREATE]` `03-site-building/03-product-and-frontend/ai-ui-design/ui-ux-live-audit/` — 归档「四不动、四可改」零伤 SEO 契约、四维体检闭环、7 站 6 大高跳出率共性病灶清单、分批施工策略，以及脱敏参数化重构后的 Playwright 双端扫描脚本 `scripts/ui_ux_audit.mjs`（已移除所有临时签名 preview URL 与本地绝对路径）+ `scripts/targets.example.json`。
+- `[MERGE]` 原地升级 `03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md`：补充 4 个社区设计 Skill 的上游 GitHub 仓库来源，并与 `ui-ux-live-audit/README.md` 建立双向交叉链接；刷新 `WIKI_INDEX.md`、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-06 — 跨 Bot 投递沉淀：[CREATE] GeFeiSites 全站 Git 主仓库双向同步脚本与标准目录规范（WebHub）
 - `[CREATE]` `03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/` — 归档 `baiqwe/webhub@0dad4db` 标准化同步方案与 3 个纯 Python 标准库脚本（`gfs_client.py`、`pull_sites.py`、`push_site.py` + `.env.example`），涵盖单页 JSON+Markdown 格式、迁移站签名 preview URL 静态资源兜底、`.sync_snapshot.json` 防覆盖锁与自动 `preview+check` 默认不发布机制。
 - `[MERGE]` 在 `gefeisites-legacy-migration-playbook.md` 与 `infra-notes.md` 补全双向交叉链接，并刷新 `WIKI_INDEX.md`、`TREE.md` 与 `manifests/inventory.json`。
