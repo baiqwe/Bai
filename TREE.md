@@ -1,6 +1,6 @@
 # 个人 AI 资产与知识记录树（TREE）
 
-> 更新日期：2026-12-03｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
+> 更新日期：2026-12-06｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
 
 ```text
 Bai/
@@ -50,7 +50,7 @@ Bai/
 │   │   ├── ai-ui-design/                                         # AI 设计 Skill 姿势与本机待补装核对
 │   │   └── core-features-and-tools/                              # 工具站通用功能组件与性能优化区
 │   ├── 04-seo-and-backlinks/                                     # 四、SEO 优化与外链建设
-│   │   ├── on-page-and-technical-seo/                            # 站内与技术 SEO 规范
+│   │   ├── on-page-and-technical-seo/                            # 站内与技术 SEO 规范 + 已起量工具站零干扰拓词指南
 │   │   ├── backlink-pools/                                       # 605+ 外链目录总池 CSV + Cubox 外链原文合集
 │   │   ├── backlink-automation/                                  # Playwright 自动外链机概览与守护脚本
 │   │   └── audit-reports/                                        # 3 份审计报告 + 7 份 CSV 报表
@@ -60,7 +60,7 @@ Bai/
 │   │   └── payment-and-saas/                                     # Stripe 支付订阅与站长邮件转发
 │   └── 06-infrastructure-and-scraping/                           # 六、基础设施与爬虫采集
 │       ├── scraping-and-crawlers/                                # Scrapling 爬虫架构 + 303站 Sitemap 监控源码 + Sheets 同步脚本
-│       └── vps-deploy-and-ops/                                   # VPS / Orca / Cloudflare Tunnel / GeFeiSites 运维避坑
+│       └── vps-deploy-and-ops/                                   # VPS / Orca 运维避坑 + GeFeiSites 老站迁入与零风险验收指南
 │
 ├── 04-content-creation/                                          # 【内容创作与自媒体】
 │   ├── publishing-sop/wechat-publishing-sop.md

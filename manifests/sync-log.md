@@ -1,5 +1,10 @@
 # 资产沉淀与同步日志
 
+## 2026-12-06 — 跨 Bot 投递沉淀：[CREATE] GeFeiSites 老站零风险迁移指南 & 已起量工具站长尾拓词实践
+- `[CREATE]` `03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md` — 融合 Hermes 投递（`baiqwe/webs@7ff7d13`：`esbuild+preact` 组件复用、`sync.py` 回写与 `build_static.py` 静态站导出）与 langostino 投递（切流前全量 `sitemap.xml` + `redirect_check` 零缺失验收、不叠加改 TDH/H1、`kind=legal` 消 `legal_missing`、修复 Next.js 暗色变量黑底黑字）。
+- `[CREATE]` `03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/safe-longtail-expansion-for-ranking-sites.md` — 已起量工具站零干扰长尾拓词与内链扩页实践（不动既有排名页 URL/TDH/H1，围绕平台兼容/彩蛋场景/字符盲区建独立页，页脚工具栏 + `/blog` 导流，并关联 `01-bootstrap/rules/website-change-rules.md`）。
+- `[MERGE]` 在 `infra-notes.md` 与 `on-page-and-technical-seo/README.md` 补充双向交叉链接，刷新 `WIKI_INDEX.md`、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-03 — Codex 规则归档
 - `[CREATE]` `01-bootstrap/rules/website-change-rules.md`：归档存量保护与网站改动审批规范，补充首页导航及索引。
 
