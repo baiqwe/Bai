@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-06 — 跨 Bot 投递沉淀：[CREATE] GeFeiSites 全站 Git 主仓库双向同步脚本与标准目录规范（WebHub）
+- `[CREATE]` `03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/` — 归档 `baiqwe/webhub@0dad4db` 标准化同步方案与 3 个纯 Python 标准库脚本（`gfs_client.py`、`pull_sites.py`、`push_site.py` + `.env.example`），涵盖单页 JSON+Markdown 格式、迁移站签名 preview URL 静态资源兜底、`.sync_snapshot.json` 防覆盖锁与自动 `preview+check` 默认不发布机制。
+- `[MERGE]` 在 `gefeisites-legacy-migration-playbook.md` 与 `infra-notes.md` 补全双向交叉链接，并刷新 `WIKI_INDEX.md`、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-06 — 跨 Bot 投递沉淀：[CREATE] GeFeiSites 老站零风险迁移指南 & 已起量工具站长尾拓词实践
 - `[CREATE]` `03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md` — 融合 Hermes 投递（`baiqwe/webs@7ff7d13`：`esbuild+preact` 组件复用、`sync.py` 回写与 `build_static.py` 静态站导出）与 langostino 投递（切流前全量 `sitemap.xml` + `redirect_check` 零缺失验收、不叠加改 TDH/H1、`kind=legal` 消 `legal_missing`、修复 Next.js 暗色变量黑底黑字）。
 - `[CREATE]` `03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/safe-longtail-expansion-for-ranking-sites.md` — 已起量工具站零干扰长尾拓词与内链扩页实践（不动既有排名页 URL/TDH/H1，围绕平台兼容/彩蛋场景/字符盲区建独立页，页脚工具栏 + `/blog` 导流，并关联 `01-bootstrap/rules/website-change-rules.md`）。

@@ -60,7 +60,7 @@ Bai/
 │   │   └── payment-and-saas/                                     # Stripe 支付订阅与站长邮件转发
 │   └── 06-infrastructure-and-scraping/                           # 六、基础设施与爬虫采集
 │       ├── scraping-and-crawlers/                                # Scrapling 爬虫架构 + 303站 Sitemap 监控源码 + Sheets 同步脚本
-│       └── vps-deploy-and-ops/                                   # VPS / Orca 运维避坑 + GeFeiSites 老站迁入与零风险验收指南
+│       └── vps-deploy-and-ops/                                   # VPS / Orca 运维避坑 + GeFeiSites 老站迁移指南 + WebHub 全站 Git 双向同步脚本
 │
 ├── 04-content-creation/                                          # 【内容创作与自媒体】
 │   ├── publishing-sop/wechat-publishing-sop.md

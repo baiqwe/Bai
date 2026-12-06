@@ -6,6 +6,7 @@ last_verified: 2026-12-06
 category: 独立站与建站 / 基础设施与爬虫 / 运维部署
 tags: [GeFeiSites, 老站迁移, Next.js, TanStack, esbuild, Preact, 静态导出, SEO零风险]
 cross_refs:
+  - 03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md
   - 03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md
   - 03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/safe-longtail-expansion-for-ranking-sites.md
 source: Hermes 迁移 arf/object/gridmaker 任务 (baiqwe/webs@7ff7d13) + langostino 多站迁移验收实践

@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-06｜共收录 **48** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-06｜共收录 **49** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -43,6 +43,7 @@
 | [`03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md`](./03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md) | GSC / GA4 数据运营与反馈闭环 | `GSC`, `GA4`, `反馈闭环`, `数据运营` | 2026-12-03 |
 | [`03-site-building/05-operations-and-monetization/payment-and-saas/README.md`](./03-site-building/05-operations-and-monetization/payment-and-saas/README.md) | 支付、订阅积分与站长商业化配置 | `Stripe`, `SaaS`, `邮件转发`, `GeFeiSites` | 2026-12-03 |
 | [`03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md`](./03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md) | 爬虫与全网数据采集能力架构（Scrapling / Playwright / Sitemap 监控） | `Scrapling`, `Playwright`, `Sitemap监控`, `爬虫` | 2026-12-03 |
+| [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md) | GeFeiSites 全站 Git 主仓库双向同步脚本与标准目录规范（WebHub） | `GeFeiSites`, `WebHub`, `Git双向同步`, `防覆盖` | 2026-12-06 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md) | GeFeiSites 老站迁入与零 SEO 风险验收指南（Next.js / TanStack / 静态回写） | `GeFeiSites`, `老站迁移`, `Next.js`, `TanStack` | 2026-12-06 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md) | VPS / Orca / GeFeiSites 运维与避坑备忘（脱敏版） | `VPS`, `Orca`, `CloudflareTunnel`, `运维避坑` | 2026-12-06 |
 | [`04-content-creation/publishing-sop/wechat-publishing-sop.md`](./04-content-creation/publishing-sop/wechat-publishing-sop.md) | 微信公众号写稿与推送工作流 | - | 2026-12-06 |
