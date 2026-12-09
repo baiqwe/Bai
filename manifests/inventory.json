@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:09:17Z",
+  "updated_at": "2026-12-09T04:06:09Z",
   "repo": "https://github.com/baiqwe/Bai",
   "owner": "bai blanc / 小白",
   "portable_skill": "01-bootstrap/skills/bai-knowledge-curator/SKILL.md",
@@ -14,7 +14,7 @@
     },
     "mcps_total": 2,
     "agents_total": 3,
-    "wiki_pages_total": 50,
+    "wiki_pages_total": 51,
     "site_building_stages": 6,
     "site_building_subfolders": 15,
     "pending_triage_count": 0
@@ -428,6 +428,7 @@
     "04-content-creation/wechat-articles/2026-11-30/apple-harbor-ai.md",
     "04-content-creation/wechat-articles/2026-12-02/baidu-unlimited-svg.md",
     "04-content-creation/wechat-articles/2026-12-03/ai-design-system-guide.md",
+    "04-content-creation/wechat-articles/2026-12-09/nano-banana-3.md",
     "05-research/ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md",
     "05-research/deep-dives/README.md",
     "06-life-and-personal/renovation/preferences-and-standards.md"

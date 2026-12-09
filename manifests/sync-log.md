@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-09 — 跨 Bot 投递沉淀：[CREATE] 公众号成稿《Google正式发布Nano Banana 3》
+- `[CREATE]` `04-content-creation/wechat-articles/2026-12-09/nano-banana-3.md`（含 `imgs/` 下 1 张封面 + 3 张信息图：`cover.png`、`fig1-timeline.png`、`fig2-features.png`、`fig3-pricing.png`）— 基于 2026-12-08 Google 官方发布、DeepMind 模型卡、Fello AI 首日实测与 HN 讨论的公众号深度成稿。
+- 同步刷新 `WIKI_INDEX.md`、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-06 — 跨 Bot 投递沉淀：[CREATE/MERGE] 零伤 SEO 文案 UI/UX 实机体检方法论、7 站共性避坑与 Playwright 巡检脚本
 - `[CREATE]` `03-site-building/03-product-and-frontend/ai-ui-design/ui-ux-live-audit/` — 归档「四不动、四可改」零伤 SEO 契约、四维体检闭环、7 站 6 大高跳出率共性病灶清单、分批施工策略，以及脱敏参数化重构后的 Playwright 双端扫描脚本 `scripts/ui_ux_audit.mjs`（已移除所有临时签名 preview URL 与本地绝对路径）+ `scripts/targets.example.json`。
 - `[MERGE]` 原地升级 `03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md`：补充 4 个社区设计 Skill 的上游 GitHub 仓库来源，并与 `ui-ux-live-audit/README.md` 建立双向交叉链接；刷新 `WIKI_INDEX.md`、`TREE.md` 与 `manifests/inventory.json`。

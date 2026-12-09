@@ -1,6 +1,6 @@
 # 个人 AI 资产与知识记录树（TREE）
 
-> 更新日期：2026-12-06｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
+> 更新日期：2026-12-09｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
 
 ```text
 Bai/
@@ -64,7 +64,7 @@ Bai/
 │
 ├── 04-content-creation/                                          # 【内容创作与自媒体】
 │   ├── publishing-sop/wechat-publishing-sop.md
-│   └── wechat-articles/{2026-11-30, 2026-12-02, 2026-12-03}/
+│   └── wechat-articles/{2026-11-30, 2026-12-02, 2026-12-03, 2026-12-09}/
 │
 ├── 05-research/                                                  # 【行业调研与信息情报】
 │   ├── ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md
