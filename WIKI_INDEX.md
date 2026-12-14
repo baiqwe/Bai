@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-09｜共收录 **51** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-14｜共收录 **52** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -22,9 +22,10 @@
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/README.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/README.md) | 26 维建站可行性审核与 Keyword-Lab 工具包 | `26维评分卡`, `keyword-auditor`, `keyword-lab`, `一票否决` | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab/README.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab/README.md) | Hermes 独立找词工具 | - | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab-verification-2026-11-30.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab-verification-2026-11-30.md) | Hermes 找词工具验证记录 | - | 2026-11-30 |
-| [`03-site-building/01-keyword-discovery/radar-and-sources/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/README.md) | 搜词雷达与多源需求挖掘能力总览 | `搜词雷达`, `EasyStarter`, `GoogleTrends`, `NewTermRadar` | 2026-12-03 |
+| [`03-site-building/01-keyword-discovery/radar-and-sources/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/README.md) | 搜词雷达与多源需求挖掘能力总览 | `搜词雷达`, `EasyStarter`, `GoogleTrends`, `NewTermRadar` | 2026-12-14 |
 | [`03-site-building/01-keyword-discovery/radar-and-sources/keyword-radar-engine/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/keyword-radar-engine/README.md) | Keyword Radar & Audit Skills (`keyword-discovery` + `keyword-auditor`) | - | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar/README.zh-CN.md`](./03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar/README.zh-CN.md) | new-term-radar（新词雷达） | - | 2026-12-03 |
+| [`03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar-v2/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar-v2/README.md) | 新词监控雷达 V2（病毒特效 + 大模型 Day-0 + 外链池 + EMD 抢注快检） | `新词雷达V2`, `MakeViral`, `Day0情报`, `EMD抢注快检` | 2026-12-14 |
 | [`03-site-building/01-keyword-discovery/root-words-and-expansion/README.md`](./03-site-building/01-keyword-discovery/root-words-and-expansion/README.md) | 51 词根拓词与对标站出词规范 | `51词根`, `拓词`, `keyword-discovery`, `对标站` | 2026-12-03 |
 | [`03-site-building/02-site-planning-and-architecture/domains-and-rdap/rdap-domain-strategy.md`](./03-site-building/02-site-planning-and-architecture/domains-and-rdap/rdap-domain-strategy.md) | 域名筛选与 RDAP 域龄去伪策略 | `RDAP`, `域龄去伪`, `域名策略` | 2026-12-03 |
 | [`03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md`](./03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md) | 独立站立项决策与交付标准 | `立项决策`, `避坑清单`, `优先级排序` | 2026-12-03 |

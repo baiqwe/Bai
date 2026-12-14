@@ -1,5 +1,11 @@
 # 资产沉淀与同步日志
 
+## 2026-12-14 — 跨 Bot 投递沉淀：[CREATE/MERGE] 新词监控雷达 V2 + 4 项写作/图表 Skill + Nano Banana 3 二轮成稿升级
+- `[CREATE]` `02-ai-craft/skills/site-and-seo/new-term-radar-v2/` 与 `03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar-v2/`（`README.md` + `new_term_radar_v2.py`）— 归档找数据 Bot 投递的新词监控雷达 V2（TestingCatalog/fal.ai/OpenRouter Day-0 + MakeViral.ai 病毒特效 + 活跃博客外链池差集 + 6 后缀 EMD 抢注快检 + 首日/第 3 天复读决策），并原地更新 `radar-and-sources/README.md`。
+- `[CREATE]` `02-ai-craft/skills/content-and-media/{lieflat-charts,writing-dna-skill,lieflat-less-ai-tone,lieflat-gongwen}/` — 归档 Hermes 新装的 4 项写作/去 AI 味/数据图表/公文 Skill（剔除超大展示画廊图，保留完整可执行规范、模板与脚本）。
+- `[MERGE]` 原地升级 `04-content-creation/wechat-articles/2026-12-09/nano-banana-3.md`（去 AI 味二轮优化、植入 `nanoban3.com`、切换写实封面 `cover.jpg`、咖啡馆三联图 `fig2-cafe-triptych.jpg` 与 Lupi 费用图 `fig3-api-pricing-lupi.png`，清理 2 张废弃旧图）。
+- 同步刷新 `02-ai-craft/skills/INDEX.md`（40 项）、`WIKI_INDEX.md`（52 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-09 — 跨 Bot 投递沉淀：[CREATE] 公众号成稿《Google正式发布Nano Banana 3》
 - `[CREATE]` `04-content-creation/wechat-articles/2026-12-09/nano-banana-3.md`（含 `imgs/` 下 1 张封面 + 3 张信息图：`cover.png`、`fig1-timeline.png`、`fig2-features.png`、`fig3-pricing.png`）— 基于 2026-12-08 Google 官方发布、DeepMind 模型卡、Fello AI 首日实测与 HN 讨论的公众号深度成稿。
 - 同步刷新 `WIKI_INDEX.md`、`TREE.md` 与 `manifests/inventory.json`。
