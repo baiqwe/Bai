@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-14｜共收录 **52** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-14｜共收录 **53** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -53,6 +53,7 @@
 | [`04-content-creation/wechat-articles/2026-12-02/baidu-unlimited-svg.md`](./04-content-creation/wechat-articles/2026-12-02/baidu-unlimited-svg.md) | 只剩一张 PNG，还能改 Logo 吗？百度开源了一个新模型 | - | 2026-12-02 |
 | [`04-content-creation/wechat-articles/2026-12-03/ai-design-system-guide.md`](./04-content-creation/wechat-articles/2026-12-03/ai-design-system-guide.md) | AI写网页样式纯靠抽奖？你该掌握一套设计语言！ | - | 2026-12-03 |
 | [`04-content-creation/wechat-articles/2026-12-09/nano-banana-3.md`](./04-content-creation/wechat-articles/2026-12-09/nano-banana-3.md) | Google正式发布Nano Banana 3：一键拆图层、点选改像素，AI生图终于告别“抽卡”了？ | - | 2026-12-09 |
+| [`04-content-creation/wechat-articles/2026-12-14/gpt-6-3-astra.md`](./04-content-creation/wechat-articles/2026-12-14/gpt-6-3-astra.md) | GPT-6.3 Astra发布：性能追平Claude Fable 5.2，单任务成本却只要四分之一？ | - | 2026-12-14 |
 | [`05-research/ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md`](./05-research/ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md) | last30days v4.8.1: AI models and AI news | - | 2026-12-03 |
 | [`05-research/deep-dives/README.md`](./05-research/deep-dives/README.md) | 深度调研与横纵分析归档区 | `横纵分析`, `竞品调研`, `DeepResearch` | 2026-12-03 |
 | [`06-life-and-personal/renovation/preferences-and-standards.md`](./06-life-and-personal/renovation/preferences-and-standards.md) | Home Renovation Preferences | - | 2026-12-03 |

@@ -64,7 +64,7 @@ Bai/
 │
 ├── 04-content-creation/                                          # 【内容创作与自媒体】
 │   ├── publishing-sop/wechat-publishing-sop.md
-│   └── wechat-articles/{2026-11-30, 2026-12-02, 2026-12-03, 2026-12-09}/
+│   └── wechat-articles/{2026-11-30, 2026-12-02, 2026-12-03, 2026-12-09, 2026-12-14}/
 │
 ├── 05-research/                                                  # 【行业调研与信息情报】
 │   ├── ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md
