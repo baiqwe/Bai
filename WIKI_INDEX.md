@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-14｜共收录 **53** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-15｜共收录 **54** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -32,7 +32,8 @@
 | [`03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md`](./03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md) | AI 做页面防错位与去 AI 感指南：官方 Pro 模板 + AI 设计 Skill 姿势 | `前端UI`, `Pro模板`, `AI设计Skill`, `去AI感` | 2026-12-06 |
 | [`03-site-building/03-product-and-frontend/ai-ui-design/ui-ux-live-audit/README.md`](./03-site-building/03-product-and-frontend/ai-ui-design/ui-ux-live-audit/README.md) | GeFeiSites 站群零伤 SEO 文案 UI/UX 实机体检方法论与 7 站共性避坑指南 | `UI/UX体检`, `零伤SEO`, `Playwright审计`, `AppleHIG` | 2026-12-06 |
 | [`03-site-building/03-product-and-frontend/core-features-and-tools/README.md`](./03-site-building/03-product-and-frontend/core-features-and-tools/README.md) | 工具站通用功能组件与性能优化沉淀区 | `工具站组件`, `性能优化`, `前端复用` | 2026-12-03 |
-| [`03-site-building/03-product-and-frontend/templates-and-frameworks/pro-templates-selection.md`](./03-site-building/03-product-and-frontend/templates-and-frameworks/pro-templates-selection.md) | 成熟 UI 体系官方 Pro 模板选型清单 | `Pro模板`, `AntDesignPro`, `shadcn-ui`, `Arco` | 2026-12-03 |
+| [`03-site-building/03-product-and-frontend/templates-and-frameworks/a7s-builder-starter.md`](./03-site-building/03-product-and-frontend/templates-and-frameworks/a7s-builder-starter.md) | a7S Builder：Cloudflare 原生 AI 独立站开源建站基座调研与用法 | `a7S-Builder`, `Cloudflare`, `TanStack-Start`, `AI-SaaS基座` | 2026-12-15 |
+| [`03-site-building/03-product-and-frontend/templates-and-frameworks/pro-templates-selection.md`](./03-site-building/03-product-and-frontend/templates-and-frameworks/pro-templates-selection.md) | 成熟 UI 体系官方 Pro 模板选型清单 | `Pro模板`, `AntDesignPro`, `shadcn-ui`, `Arco` | 2026-12-15 |
 | [`03-site-building/04-seo-and-backlinks/audit-reports/adventwithfriends_domains_2026-12-02.md`](./03-site-building/04-seo-and-backlinks/audit-reports/adventwithfriends_domains_2026-12-02.md) | Advent With Friends 近期注册及近似域名全量清单（139 个） | - | 2026-12-02 |
 | [`03-site-building/04-seo-and-backlinks/audit-reports/backlink_report_2026-12-01.md`](./03-site-building/04-seo-and-backlinks/audit-reports/backlink_report_2026-12-01.md) | 外链资源池反查报告（近 30 天 & 近 7 天新留外链站点） | - | 2026-12-01 |
 | [`03-site-building/04-seo-and-backlinks/audit-reports/sites_7d_table_2026-12-01.md`](./03-site-building/04-seo-and-backlinks/audit-reports/sites_7d_table_2026-12-01.md) | 近 7 天活跃留链站点清单：上线时间与首页内容规则表（94 站全量） | - | 2026-12-01 |
@@ -43,7 +44,7 @@
 | [`03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/safe-longtail-expansion-for-ranking-sites.md`](./03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/safe-longtail-expansion-for-ranking-sites.md) | 已起量工具站零干扰长尾拓词与内链扩页实践 | `长尾拓词`, `存量站SEO`, `零干扰扩页`, `内链` | 2026-12-06 |
 | [`03-site-building/05-operations-and-monetization/adsense-and-compliance/README.md`](./03-site-building/05-operations-and-monetization/adsense-and-compliance/README.md) | Google AdSense 审核合规与整改清单 | `AdSense`, `合规审核`, `广告变现` | 2026-12-03 |
 | [`03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md`](./03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md) | GSC / GA4 数据运营与反馈闭环 | `GSC`, `GA4`, `反馈闭环`, `数据运营` | 2026-12-03 |
-| [`03-site-building/05-operations-and-monetization/payment-and-saas/README.md`](./03-site-building/05-operations-and-monetization/payment-and-saas/README.md) | 支付、订阅积分与站长商业化配置 | `Stripe`, `SaaS`, `邮件转发`, `GeFeiSites` | 2026-12-03 |
+| [`03-site-building/05-operations-and-monetization/payment-and-saas/README.md`](./03-site-building/05-operations-and-monetization/payment-and-saas/README.md) | 支付、订阅积分与站长商业化配置 | `Stripe`, `SaaS`, `邮件转发`, `GeFeiSites` | 2026-12-15 |
 | [`03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md`](./03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md) | 爬虫与全网数据采集能力架构（Scrapling / Playwright / Sitemap 监控） | `Scrapling`, `Playwright`, `Sitemap监控`, `爬虫` | 2026-12-03 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md) | GeFeiSites 全站 Git 主仓库双向同步脚本与标准目录规范（WebHub） | `GeFeiSites`, `WebHub`, `Git双向同步`, `防覆盖` | 2026-12-06 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md) | GeFeiSites 老站迁入与零 SEO 风险验收指南（Next.js / TanStack / 静态回写） | `GeFeiSites`, `老站迁移`, `Next.js`, `TanStack` | 2026-12-06 |

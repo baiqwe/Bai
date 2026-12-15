@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-15 — 跨 Bot 投递沉淀：[CREATE/MERGE] a7S Builder（Cloudflare 原生 AI 独立站开源建站基座）调研与用法
+- `[CREATE]` `03-site-building/03-product-and-frontend/templates-and-frameworks/a7s-builder-starter.md` — 归档 `A7s-AI/a7s-builder`（MIT，TanStack Start + React 19 + Cloudflare Workers/D1/R2 + `cf@1.0.0` CLI + BF16/EvoLink + D1 原子积分 + Stripe/Dodo/Waffo 三渠道 + 8 语国际化 + `/mcp` + `create:starter` 用法与选型对照）。
+- `[MERGE]` 在 `pro-templates-selection.md` 与 `05-operations-and-monetization/payment-and-saas/README.md` 补充双向交叉链接，并刷新 `WIKI_INDEX.md`（54 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-14 — 跨 Bot 投递沉淀：[CREATE] 公众号成稿《GPT-6.3 Astra发布》
 - `[CREATE]` `04-content-creation/wechat-articles/2026-12-14/gpt-6-3-astra.md` — 基于 2026-12-11 OpenAI 官方博客、Artificial Analysis 评测与 HN 1,200+ 条讨论完成的去 AI 味深度成稿；同步刷新 `WIKI_INDEX.md`（53 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
 

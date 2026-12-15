@@ -1,6 +1,6 @@
 # 个人 AI 资产与知识记录树（TREE）
 
-> 更新日期：2026-12-14｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
+> 更新日期：2026-12-15｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
 
 ```text
 Bai/
@@ -46,7 +46,7 @@ Bai/
 │   │   ├── niche-and-validation/                                 # 立项决策标准与避坑规范
 │   │   └── domains-and-rdap/                                     # 域名筛选与 RDAP 域龄去伪策略
 │   ├── 03-product-and-frontend/                                  # 三、建站开发与前端视觉
-│   │   ├── templates-and-frameworks/                             # 官方 Pro 模板选型清单（AntD Pro / shadcn/ui / Arco / TDesign）
+│   │   ├── templates-and-frameworks/                             # 官方 Pro 模板选型清单 + a7S Builder（Cloudflare 原生 AI SaaS 开源基座）
 │   │   ├── ai-ui-design/                                         # AI 设计 Skill 姿势 + 零伤SEO实机UI/UX体检指南与 Playwright 脚本
 │   │   └── core-features-and-tools/                              # 工具站通用功能组件与性能优化区
 │   ├── 04-seo-and-backlinks/                                     # 四、SEO 优化与外链建设
