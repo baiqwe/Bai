@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-15｜共收录 **54** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-17｜共收录 **54** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -43,7 +43,7 @@
 | [`03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/README.md`](./03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/README.md) | 站内 SEO 与技术审计规范 | `技术SEO`, `站内优化`, `seo-audit` | 2026-12-06 |
 | [`03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/safe-longtail-expansion-for-ranking-sites.md`](./03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/safe-longtail-expansion-for-ranking-sites.md) | 已起量工具站零干扰长尾拓词与内链扩页实践 | `长尾拓词`, `存量站SEO`, `零干扰扩页`, `内链` | 2026-12-06 |
 | [`03-site-building/05-operations-and-monetization/adsense-and-compliance/README.md`](./03-site-building/05-operations-and-monetization/adsense-and-compliance/README.md) | Google AdSense 审核合规与整改清单 | `AdSense`, `合规审核`, `广告变现` | 2026-12-03 |
-| [`03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md`](./03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md) | GSC / GA4 数据运营与反馈闭环 | `GSC`, `GA4`, `反馈闭环`, `数据运营` | 2026-12-03 |
+| [`03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md`](./03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md) | GSC / GA4 数据运营与反馈闭环及多站只读授权 | `GSC`, `GA4`, `OAuth`, `数据运营` | 2026-12-17 |
 | [`03-site-building/05-operations-and-monetization/payment-and-saas/README.md`](./03-site-building/05-operations-and-monetization/payment-and-saas/README.md) | 支付、订阅积分与站长商业化配置 | `Stripe`, `SaaS`, `邮件转发`, `GeFeiSites` | 2026-12-15 |
 | [`03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md`](./03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md) | 爬虫与全网数据采集能力架构（Scrapling / Playwright / Sitemap 监控） | `Scrapling`, `Playwright`, `Sitemap监控`, `爬虫` | 2026-12-03 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md) | GeFeiSites 全站 Git 主仓库双向同步脚本与标准目录规范（WebHub） | `GeFeiSites`, `WebHub`, `Git双向同步`, `防覆盖` | 2026-12-06 |

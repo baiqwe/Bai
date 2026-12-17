@@ -1,6 +1,6 @@
 # 个人 AI 资产与知识记录树（TREE）
 
-> 更新日期：2026-12-15｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
+> 更新日期：2026-12-17｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
 
 ```text
 Bai/
@@ -29,7 +29,7 @@ Bai/
 │   ├── playbooks/                                                # 多 Agent 协作姿势 + AI 前端设计索引
 │   ├── skills/                                                   # 全部 40 个 Skills（5 大场景精细分组 + INDEX.md）
 │   │   ├── INDEX.md
-│   │   ├── site-and-seo/ (8，含 new-term-radar-v2)
+│   │   ├── site-and-seo/ (8，含 new-term-radar-v2、google-site-analytics/scripts 与 tests)
 │   │   ├── frontend-and-design/ (4)
 │   │   ├── content-and-media/ (14，含 lieflat-charts / writing-dna-skill / lieflat-less-ai-tone / lieflat-gongwen)
 │   │   ├── research-and-scraping/ (5)

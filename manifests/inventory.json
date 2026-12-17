@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:40:53Z",
+  "updated_at": "2026-12-17T14:35:13Z",
   "repo": "https://github.com/baiqwe/Bai",
   "owner": "bai blanc / 小白",
   "portable_skill": "01-bootstrap/skills/bai-knowledge-curator/SKILL.md",
@@ -35,8 +35,8 @@
       "category_label": "建站与 SEO 增长",
       "source": "global",
       "repo_path": "02-ai-craft/skills/site-and-seo/google-site-analytics",
-      "files_copied": 1,
-      "description": "Google Analytics and Search Console data analysis — traffic reports, user behavior, SEO performance, and actionable insights"
+      "files_copied": 4,
+      "description": "Google Search Console 与 GA4 多站只读查询、OAuth 自动刷新、流量来源与事件分析"
     },
     {
       "name": "keyword-auditor",

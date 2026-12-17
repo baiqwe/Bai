@@ -7,7 +7,7 @@
 | Skill | 原来源 | 能力简介 | 仓库路径 |
 |---|---|---|---|
 | `adsense-site-auditor` | `global` | Audit websites for Google AdSense application readiness and ad-serving compliance. Use when checking whether a site is likely to satisfy AdSense eligibility, si | [`adsense-site-auditor`](./site-and-seo/adsense-site-auditor/) |
-| `google-site-analytics` | `global` | Google Analytics and Search Console data analysis — traffic reports, user behavior, SEO performance, and actionable insights | [`google-site-analytics`](./site-and-seo/google-site-analytics/) |
+| `google-site-analytics` | `global` | Google Search Console 与 GA4 多站只读查询、OAuth 自动刷新、流量来源与事件分析 | [`google-site-analytics`](./site-and-seo/google-site-analytics/) |
 | `keyword-auditor` | `workspace` | 独立站关键词审核 Agent（Keyword Auditor）。基于「5层 26维（0/3/5三档）+ 4条一票否决 + 固定四段交付物」评分卡对候选词做严格建站可行性审查。当用户要求“审核这批词、判断是否适合建站、跑26维评分卡、复核最弱占位者/可争席位/对手定价、迭代审核规则”时使用。 | [`keyword-auditor`](./site-and-seo/keyword-auditor/) |
 | `keyword-discovery` | `workspace` | 独立站找词雷达 Agent（Keyword Discovery）。负责多源新词挖掘、高产站长集群追踪、51词根拓词、对标站出词与粗筛去噪，产出干净候选词池交给审核 Agent（keyword-auditor）。当用户要求“找词、跑找词雷达、扩词根、挖新词、看今天有什么新站词、迭代找词数据源”时使用。 | [`keyword-discovery`](./site-and-seo/keyword-discovery/) |
 | `new-term-radar-v2` | `bot-data` | 全赛道新词监控雷达 V2（融合病毒视频特效热词 MakeViral.ai、大模型 Day-0 情报 TestingCatalog/fal.ai/OpenRouter、活跃博客评论外链池差集与 GoSailGlobal/new-term-radar 决策引擎），自动做 EMD 域名抢注快检并同步到 Google Shee | [`new-term-radar-v2`](./site-and-seo/new-term-radar-v2/) |
