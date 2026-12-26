@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:35:13Z",
+  "updated_at": "2026-12-26T15:39:49Z",
   "repo": "https://github.com/baiqwe/Bai",
   "owner": "bai blanc / 小白",
   "portable_skill": "01-bootstrap/skills/bai-knowledge-curator/SKILL.md",
@@ -36,7 +36,7 @@
       "source": "global",
       "repo_path": "02-ai-craft/skills/site-and-seo/google-site-analytics",
       "files_copied": 4,
-      "description": "Google Search Console 与 GA4 多站只读查询、OAuth 自动刷新、流量来源与事件分析"
+      "description": "Read live Google Search Console (GSC) and Google Analytics 4 (GA4) reports for authorized sites. Discover domains, GA4 properties, traffic, queries, indexing si"
     },
     {
       "name": "keyword-auditor",
@@ -63,7 +63,7 @@
       "source": "bot-data",
       "repo_path": "02-ai-craft/skills/site-and-seo/new-term-radar-v2",
       "files_copied": 1,
-      "description": "全赛道新词监控雷达 V2（融合病毒视频特效热词 MakeViral.ai、大模型 Day-0 情报 TestingCatalog/fal.ai/OpenRouter、活跃博客评论外链池差集与 GoSailGlobal/new-term-radar 决策引擎），自动做 EMD 域名抢注快检并同步到 Google Shee"
+      "description": "全渠道统一找词雷达 V2（9 大可插拔通道采集 → 粗筛+EMD 6后缀快检 → Google Ads 批量核量 → SerpAPI+Ahrefs DR 终审 → 多明细日报与 Google Sheets 同步）。"
     },
     {
       "name": "seo-audit",

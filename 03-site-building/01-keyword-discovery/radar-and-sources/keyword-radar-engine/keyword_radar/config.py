@@ -134,26 +134,37 @@ def load_config(
         raw = Path(settings.get(key) or default).expanduser()
         return raw if raw.is_absolute() else _ROOT / raw
 
+    config_dirs = [path.parent] if path.parent != (_ROOT / "config") else []
+    config_dirs.append(_ROOT / "config")
+
+    env_base_dirs = [path.parent.parent, path.parent, _ROOT] if env_path is not None else [_ROOT]
+
+    def _resolve_relative(raw_rel: str) -> Path | None:
+        cand = Path(raw_rel).expanduser()
+        if cand.is_absolute():
+            return cand if cand.exists() else None
+        return _find_first_existing([base / cand for base in env_base_dirs])
+
     raw_oauth = settings.get("GOOGLE_ADS_OAUTH_JSON", "").strip()
     if raw_oauth:
-        oauth_candidate = Path(raw_oauth).expanduser()
-        oauth_path: Path | None = oauth_candidate if oauth_candidate.is_absolute() else _ROOT / oauth_candidate
+        oauth_path: Path | None = _resolve_relative(raw_oauth) or (_ROOT / raw_oauth)
     else:
-        config_dir = _ROOT / "config"
-        oauth_candidates = [config_dir / "google_ads_oauth.json"]
-        if config_dir.exists():
-            oauth_candidates.extend(sorted(config_dir.glob("client_secret*.json")))
+        oauth_candidates: list[Path] = []
+        for cdir in config_dirs:
+            oauth_candidates.append(cdir / "google_ads_oauth.json")
+            if cdir.exists():
+                oauth_candidates.extend(sorted(cdir.glob("client_secret*.json")))
         oauth_path = _find_first_existing(oauth_candidates)
 
     raw_token_file = settings.get("GOOGLE_ADS_TOKEN_FILE", "").strip()
     if raw_token_file:
-        tok_candidate = Path(raw_token_file).expanduser()
-        token_path: Path | None = tok_candidate if tok_candidate.is_absolute() else _ROOT / tok_candidate
+        token_path: Path | None = _resolve_relative(raw_token_file) or (_ROOT / raw_token_file)
     else:
-        config_dir = _ROOT / "config"
-        tok_candidates = [config_dir / "google_ads.token", config_dir / "google_ads_token.json"]
-        if config_dir.exists():
-            tok_candidates.extend(sorted(config_dir.glob("*.token")))
+        tok_candidates: list[Path] = []
+        for cdir in config_dirs:
+            tok_candidates.extend([cdir / "google_ads.token", cdir / "google_ads_token.json"])
+            if cdir.exists():
+                tok_candidates.extend(sorted(cdir.glob("*.token")))
         token_path = _find_first_existing(tok_candidates)
 
     json_cid, json_csec = _read_oauth_web_credentials(oauth_path)

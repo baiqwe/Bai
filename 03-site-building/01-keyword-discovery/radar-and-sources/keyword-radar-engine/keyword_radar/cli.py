@@ -464,6 +464,26 @@ def build_parser() -> argparse.ArgumentParser:
     p_da.add_argument("--publishers-days", type=int, default=14, help="Lookback days for AdSense publisher clusters (default: 14).")
     p_da.add_argument("--no-sync-sheet", action="store_true", help="Skip syncing to Google Sheets.")
 
+    p_sys = sub.add_parser(
+        "system-run",
+        parents=[common_sub],
+        help="Run unified 3-stage funnel: 9 pluggable channels -> EMD + Ads batch -> SerpAPI+DR audit -> Scorecard & Sheets.",
+    )
+    p_sys.add_argument("--channels", nargs="*", default=None, help="Run only specified channel IDs (space or comma separated).")
+    p_sys.add_argument("--skip-channels", nargs="*", default=None, help="Skip specified channel IDs.")
+    p_sys.add_argument("--list-channels", action="store_true", help="List all registered discovery channels and exit.")
+    p_sys.add_argument("--serp-top", type=int, default=5, help="Top N candidates to send to SerpAPI + DR audit (default: 5).")
+    p_sys.add_argument("--emd-top", type=int, default=40, help="Top N candidates for 6-TLD EMD squat check (default: 40).")
+    p_sys.add_argument("--roots-limit", type=int, default=4, help="51-roots rotation count for trends_roots channel (default: 4).")
+    p_sys.add_argument("--backlink-max-pages", type=int, default=0, help="Max blog comment pages to crawl (0=all merged URLs).")
+    p_sys.add_argument("--output-dir", type=Path, default=None, help="Override output directory for MD/CSV/JSON artifacts.")
+    p_sys.add_argument("--db", type=Path, default=None, help="Override SQLite database path.")
+    p_sys.add_argument("--no-ads", action="store_true", help="Skip Google Ads batch volume check.")
+    p_sys.add_argument("--no-serp", action="store_true", help="Skip SerpAPI + DR final audit.")
+    p_sys.add_argument("--no-emd", action="store_true", help="Skip 6-TLD EMD squat check.")
+    p_sys.add_argument("--no-sync", action="store_true", help="Skip Google Sheets sync.")
+    p_sys.add_argument("--offline", action="store_true", help="Skip all network calls (dry run).")
+
     return parser
 
 
@@ -982,6 +1002,45 @@ def main(argv: Sequence[str] | None = None) -> int:
             roots_limit=args.roots_limit,
             publishers_days=args.publishers_days,
             sync_sheet=not args.no_sync_sheet,
+        )
+        _print_output(result, as_json=args.json)
+        return 0
+
+    if args.command == "system-run":
+        from .channels import build_default_registry
+        from .unified_runner import run_unified_system
+
+        if args.list_channels:
+            reg = build_default_registry()
+            specs = [
+                {"channel_id": s.channel_id, "name": s.display_name, "description": s.description}
+                for s in reg.list_specs()
+            ]
+            _print_output({"channels": specs}, as_json=args.json)
+            return 0
+
+        ch_list = _parse_keywords_arg(args.channels)
+        skip_list = _parse_keywords_arg(args.skip_channels)
+        ch_opts: dict[str, Any] = {"roots_limit": args.roots_limit}
+        if args.backlink_max_pages and args.backlink_max_pages > 0:
+            ch_opts["backlink_max_pages"] = args.backlink_max_pages
+
+        if args.db is not None:
+            config.db_path = args.db
+
+        result = run_unified_system(
+            config,
+            channels=ch_list,
+            skip_channels=skip_list,
+            serp_top=args.serp_top,
+            emd_top=args.emd_top,
+            no_ads=args.no_ads,
+            no_serp=args.no_serp,
+            no_emd=args.no_emd,
+            no_sync=args.no_sync,
+            offline=args.offline,
+            output_dir=args.output_dir,
+            channel_options=ch_opts,
         )
         _print_output(result, as_json=args.json)
         return 0

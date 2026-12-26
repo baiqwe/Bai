@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-17｜共收录 **54** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-26｜共收录 **54** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -14,18 +14,18 @@
 | [`01-bootstrap/agents/hermes/MEMORY.md`](./01-bootstrap/agents/hermes/MEMORY.md) | Memory | - | 2026-12-03 |
 | [`01-bootstrap/agents/hermes/SOUL.md`](./01-bootstrap/agents/hermes/SOUL.md) | Hermes | - | 2026-12-03 |
 | [`01-bootstrap/rules/cross-agent-curation-protocol.md`](./01-bootstrap/rules/cross-agent-curation-protocol.md) | 多 Agent 协作与 LLM-Wiki 沉淀协议 | `多Agent`, `协作投递`, `LLM-Wiki` | 2026-12-03 |
-| [`01-bootstrap/rules/global-rules.md`](./01-bootstrap/rules/global-rules.md) | 全局规则与站长配置（脱敏版） | `全局规则`, `站长配置`, `脱敏` | 2026-12-03 |
+| [`01-bootstrap/rules/global-rules.md`](./01-bootstrap/rules/global-rules.md) | 全局规则与站长配置（脱敏版） | `全局规则`, `站长配置`, `脱敏`, `分工边界` | 2026-12-26 |
 | [`01-bootstrap/rules/website-change-rules.md`](./01-bootstrap/rules/website-change-rules.md) | 网站改动规则：严格保护存量内容 | `网站改动`, `SEO`, `审批` | 2026-12-03 |
 | [`02-ai-craft/mcp/README.md`](./02-ai-craft/mcp/README.md) | MCP 能力清单与脱敏接入指南 | `MCP`, `gefeisites`, `scrapling`, `脱敏模板` | 2026-12-03 |
-| [`02-ai-craft/playbooks/multi-agent-collaboration.md`](./02-ai-craft/playbooks/multi-agent-collaboration.md) | 多 Agent 分工与协作姿势 | `多Agent`, `Orca`, `协作姿势` | 2026-12-03 |
+| [`02-ai-craft/playbooks/multi-agent-collaboration.md`](./02-ai-craft/playbooks/multi-agent-collaboration.md) | 多 Agent 分工与协作姿势 | `多Agent`, `Orca`, `协作姿势`, `分工边界` | 2026-12-26 |
 | [`02-ai-craft/playbooks/ui-design-with-ai.md`](./02-ai-craft/playbooks/ui-design-with-ai.md) | AI 做前端与 UI 设计的实战姿势（索引） | `AI使用姿势`, `前端UI`, `交叉索引` | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/README.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/README.md) | 26 维建站可行性审核与 Keyword-Lab 工具包 | `26维评分卡`, `keyword-auditor`, `keyword-lab`, `一票否决` | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab/README.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab/README.md) | Hermes 独立找词工具 | - | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab-verification-2026-11-30.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab-verification-2026-11-30.md) | Hermes 找词工具验证记录 | - | 2026-11-30 |
-| [`03-site-building/01-keyword-discovery/radar-and-sources/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/README.md) | 搜词雷达与多源需求挖掘能力总览 | `搜词雷达`, `EasyStarter`, `GoogleTrends`, `NewTermRadar` | 2026-12-14 |
+| [`03-site-building/01-keyword-discovery/radar-and-sources/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/README.md) | 搜词雷达与多源需求挖掘能力总览 | `搜词雷达`, `统一找词雷达`, `9通道`, `EasyStarter` | 2026-12-16 |
 | [`03-site-building/01-keyword-discovery/radar-and-sources/keyword-radar-engine/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/keyword-radar-engine/README.md) | Keyword Radar & Audit Skills (`keyword-discovery` + `keyword-auditor`) | - | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar/README.zh-CN.md`](./03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar/README.zh-CN.md) | new-term-radar（新词雷达） | - | 2026-12-03 |
-| [`03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar-v2/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar-v2/README.md) | 新词监控雷达 V2（病毒特效 + 大模型 Day-0 + 外链池 + EMD 抢注快检） | `新词雷达V2`, `MakeViral`, `Day0情报`, `EMD抢注快检` | 2026-12-14 |
+| [`03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar-v2/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar-v2/README.md) | 9 通道 3 段式统一找词雷达系统（New-Term-Radar V2 / system-run） | `统一找词雷达`, `9通道`, `三段式漏斗`, `EMD快检` | 2026-12-16 |
 | [`03-site-building/01-keyword-discovery/root-words-and-expansion/README.md`](./03-site-building/01-keyword-discovery/root-words-and-expansion/README.md) | 51 词根拓词与对标站出词规范 | `51词根`, `拓词`, `keyword-discovery`, `对标站` | 2026-12-03 |
 | [`03-site-building/02-site-planning-and-architecture/domains-and-rdap/rdap-domain-strategy.md`](./03-site-building/02-site-planning-and-architecture/domains-and-rdap/rdap-domain-strategy.md) | 域名筛选与 RDAP 域龄去伪策略 | `RDAP`, `域龄去伪`, `域名策略` | 2026-12-03 |
 | [`03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md`](./03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md) | 独立站立项决策与交付标准 | `立项决策`, `避坑清单`, `优先级排序` | 2026-12-03 |
@@ -43,7 +43,7 @@
 | [`03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/README.md`](./03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/README.md) | 站内 SEO 与技术审计规范 | `技术SEO`, `站内优化`, `seo-audit` | 2026-12-06 |
 | [`03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/safe-longtail-expansion-for-ranking-sites.md`](./03-site-building/04-seo-and-backlinks/on-page-and-technical-seo/safe-longtail-expansion-for-ranking-sites.md) | 已起量工具站零干扰长尾拓词与内链扩页实践 | `长尾拓词`, `存量站SEO`, `零干扰扩页`, `内链` | 2026-12-06 |
 | [`03-site-building/05-operations-and-monetization/adsense-and-compliance/README.md`](./03-site-building/05-operations-and-monetization/adsense-and-compliance/README.md) | Google AdSense 审核合规与整改清单 | `AdSense`, `合规审核`, `广告变现` | 2026-12-03 |
-| [`03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md`](./03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md) | GSC / GA4 数据运营与反馈闭环及多站只读授权 | `GSC`, `GA4`, `OAuth`, `数据运营` | 2026-12-17 |
+| [`03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md`](./03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md) | GSC / GA4 数据运营与反馈闭环及多站只读授权 | `GSC`, `GA4`, `反馈闭环`, `数据运营` | 2026-12-17 |
 | [`03-site-building/05-operations-and-monetization/payment-and-saas/README.md`](./03-site-building/05-operations-and-monetization/payment-and-saas/README.md) | 支付、订阅积分与站长商业化配置 | `Stripe`, `SaaS`, `邮件转发`, `GeFeiSites` | 2026-12-15 |
 | [`03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md`](./03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md) | 爬虫与全网数据采集能力架构（Scrapling / Playwright / Sitemap 监控） | `Scrapling`, `Playwright`, `Sitemap监控`, `爬虫` | 2026-12-03 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md) | GeFeiSites 全站 Git 主仓库双向同步脚本与标准目录规范（WebHub） | `GeFeiSites`, `WebHub`, `Git双向同步`, `防覆盖` | 2026-12-06 |

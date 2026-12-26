@@ -1,6 +1,6 @@
 # 个人 AI 资产与知识记录树（TREE）
 
-> 更新日期：2026-12-17｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
+> 更新日期：2026-12-26｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
 
 ```text
 Bai/
@@ -26,7 +26,7 @@ Bai/
 │   └── agents/{hermes, data-finder, curator}/                  # 现有 3 套 Bot 的 SOUL / MEMORY 快照（脱敏）
 │
 ├── 02-ai-craft/                                                  # 【AI 使用姿势与能力资产】
-│   ├── playbooks/                                                # 多 Agent 协作姿势 + AI 前端设计索引
+│   ├── playbooks/                                                # 多 Agent 协作分工边界（含作战全能机器人/Codex）+ AI 前端设计索引
 │   ├── skills/                                                   # 全部 40 个 Skills（5 大场景精细分组 + INDEX.md）
 │   │   ├── INDEX.md
 │   │   ├── site-and-seo/ (8，含 new-term-radar-v2、google-site-analytics/scripts 与 tests)
@@ -39,7 +39,7 @@ Bai/
 ├── 03-site-building/                                             # 【出海独立站 / 建站全链路（6 大阶段 × 15 子目录）】
 │   ├── README.md
 │   ├── 01-keyword-discovery/                                     # 一、找词与需求挖掘
-│   │   ├── radar-and-sources/                                    # 搜词雷达四件套：keyword-radar-engine / new-term-radar / new-term-radar-v2 / easystarter+trends
+│   │   ├── radar-and-sources/                                    # 搜词雷达四件套：9通道3段式统一引擎(keyword-radar-engine) / new-term-radar-v2 / new-term-radar / easystarter+trends
 │   │   ├── root-words-and-expansion/                             # 51 词根库（seeds-51-roots.json）与拓词规则
 │   │   └── auditing-and-scoring/                                 # 26维评分卡 CSV + keyword-lab 全套代码 + 验证记录
 │   ├── 02-site-planning-and-architecture/                        # 二、立项规划与域名架构

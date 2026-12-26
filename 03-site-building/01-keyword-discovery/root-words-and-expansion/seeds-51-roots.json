@@ -133,8 +133,8 @@
   "game": {
     "description": "Playable browser games, HTML5/WebGL mini-games, puzzle/idle/clicker/music web games.",
     "sitemaps": [
-      {"name": "Poki", "url": "https://poki.com/sitemap.xml", "site_type": "game", "max_urls": 200},
-      {"name": "CrazyGames", "url": "https://www.crazygames.com/sitemap.xml", "site_type": "game", "max_urls": 200},
+      {"name": "Poki", "url": "https://poki.com/en/sitemaps/index.xml", "site_type": "game", "max_urls": 200},
+      {"name": "CrazyGames", "url": "https://www.crazygames.com/sitemap-index.xml", "site_type": "game", "max_urls": 200},
       {"name": "CoolMathGames", "url": "https://www.coolmathgames.com/sitemap.xml", "site_type": "game", "max_urls": 200}
     ],
     "keyword_patterns": [
@@ -183,7 +183,7 @@
       "huggingface"
     ],
     "sitemaps": [
-      {"name": "TheresAnAIForThat", "url": "https://theresanaiforthat.com/sitemap.xml", "site_type": "tool", "max_urls": 200},
+      {"name": "TheresAnAIForThat", "url": "https://theresanaiforthat.com/sitemap.xml", "site_type": "tool", "max_urls": 200, "enabled": false, "disabled_reason": "HTTP 403 Forbidden"},
       {"name": "Toolify", "url": "https://www.toolify.ai/sitemap.xml", "site_type": "tool", "max_urls": 200},
       {"name": "TinyWow", "url": "https://tinywow.com/sitemap.xml", "site_type": "tool", "max_urls": 200}
     ],
@@ -277,8 +277,8 @@
     "description": "Game guides, active codes, wikis, tier lists, walkthroughs, builds, and release/update trackers.",
     "sitemaps": [
       {"name": "Beebom", "url": "https://beebom.com/sitemap_index.xml", "site_type": "guide", "max_urls": 200},
-      {"name": "ProGameGuides", "url": "https://progameguides.com/sitemap_index.xml", "site_type": "guide", "max_urls": 200},
-      {"name": "GameRant", "url": "https://gamerant.com/sitemap_index.xml", "site_type": "guide", "max_urls": 200}
+      {"name": "ProGameGuides", "url": "https://progameguides.com/sitemap_index.xml", "site_type": "guide", "max_urls": 200, "enabled": false, "disabled_reason": "HTTP 403 Forbidden"},
+      {"name": "GameRant", "url": "https://gamerant.com/sitemap_index.xml", "site_type": "guide", "max_urls": 200, "enabled": false, "disabled_reason": "Remote end closed connection"}
     ],
     "keyword_patterns": [
       "codes",
