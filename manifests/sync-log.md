@@ -1,7 +1,7 @@
 # 资产沉淀与同步日志
 
 ## 2026-12-26 — 跨 Bot 投递沉淀：[MERGE] 作战全能机器人/Codex 协作分工边界 & 9通道3段式统一找词雷达升级
-- `[MERGE]` `02-ai-craft/playbooks/multi-agent-collaboration.md` 与 `01-bootstrap/rules/global-rules.md` — 固化主人 2026-12-26 明确的协作分工边界：作战全能机器人只负责分析问题、制定方案与审核验收，不直接动手改站/改码；所有具体执行（GeFei 建站改稿、外部站改码、具体修补工作）统一交给 Codex 执行，完成后交回审核。
+- `[MERGE]` `02-ai-craft/playbooks/multi-agent-collaboration.md` 与 `01-bootstrap/rules/global-rules.md` — 固化主人 2026-12-26 明确的模型级分工边界：Gemini 负责分析问题、制定方案与审核验收（不直接改站/改码），Codex 负责具体干活执行（GeFei 建站改稿、外部站改码、具体修补工作），完成后交回审核。
 - `[MERGE]` `03-site-building/01-keyword-discovery/radar-and-sources/{keyword-radar-engine,new-term-radar-v2,README.md}`、`02-ai-craft/skills/site-and-seo/new-term-radar-v2/SKILL.md`、`seeds-51-roots.json`、`audit_scorecard_26d.csv` — 完整脱敏同步找数据 Bot 升级的 9 通道 3 段式统一找词雷达（`channels/` 9 大可插拔通道、`emd_checker.py`、`unified_runner.py`、`cli.py system-run`、115 项测试与兼容入口）。
 - 同步刷新 `02-ai-craft/skills/INDEX.md`、`WIKI_INDEX.md`、`TREE.md` 与 `manifests/inventory.json`。
 

@@ -18,7 +18,7 @@ cross_refs:
 
 ## 网站改动与多 Agent 分工边界
 - 执行网站改动前，先阅读[网站改动规则](./website-change-rules.md)。
-- **分析/验收与执行解耦（2026-12-26 主人明确）**：**作战全能机器人**只负责分析问题、制定方案与审核验收，不直接动手改站或改码；所有具体执行（GeFei 建站改稿、外部站改码、具体修补工作）统一交给 **Codex** 执行，完成后交回审核。详见[`multi-agent-collaboration.md`](../../02-ai-craft/playbooks/multi-agent-collaboration.md)。
+- **模型级分工边界（2026-12-26 主人明确）**：**Gemini 模型**（如作战全能机器人）负责分析问题、制定方案与审核验收，不直接动手改站或改码；**Codex** 负责具体干活执行（GeFei 建站改稿、外部站改码、具体修补工作），完成后交回审核。详见[`multi-agent-collaboration.md`](../../02-ai-craft/playbooks/multi-agent-collaboration.md)。
 
 ## 跨 Agent 自动沉淀约定
 - 会话中产出具有长期复用价值的成果（报告、方法论、成稿、前端/建站经验、爬虫/搜词脚本、新 Skill/MCP、新偏好）时，主动投递给 `沉淀` 或直接调用 `bai-knowledge-curator` Skill 按 LLM-Wiki 流程查重融合、脱敏并推送至 `baiqwe/Bai`。
