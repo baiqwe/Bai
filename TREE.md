@@ -1,6 +1,6 @@
 # 个人 AI 资产与知识记录树（TREE）
 
-> 更新日期：2026-12-26｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
+> 更新日期：2026-12-29｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
 
 ```text
 Bai/
@@ -60,7 +60,7 @@ Bai/
 │   │   └── payment-and-saas/                                     # Stripe 支付订阅与站长邮件转发
 │   └── 06-infrastructure-and-scraping/                           # 六、基础设施与爬虫采集
 │       ├── scraping-and-crawlers/                                # Scrapling 爬虫架构 + 303站 Sitemap 监控源码 + Sheets 同步脚本
-│       └── vps-deploy-and-ops/                                   # VPS / Orca 运维避坑 + GeFeiSites 老站迁移指南 + WebHub 全站 Git 双向同步脚本
+│       └── vps-deploy-and-ops/                                   # VPS / Orca 运维避坑 + GeFeiSites 老站迁移 + WebHub Git 同步 + Oracle 抗封 IP 加固 SOP
 │
 ├── 04-content-creation/                                          # 【内容创作与自媒体】
 │   ├── publishing-sop/wechat-publishing-sop.md
@@ -68,7 +68,7 @@ Bai/
 │
 ├── 05-research/                                                  # 【行业调研与信息情报】
 │   ├── ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md
-│   └── deep-dives/
+│   └── deep-dives/                                               # README + OC 赛道三件套（AI 宠物调研+MVP / OC 管理赛道 / 链接手册）
 │
 ├── 06-life-and-personal/                                         # 【生活实用专项】
 │   └── renovation/preferences-and-standards.md

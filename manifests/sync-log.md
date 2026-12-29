@@ -1,5 +1,13 @@
 # 资产沉淀与同步日志
 
+## 2026-12-29 — Hermes 投递沉淀：[CREATE/MERGE] OC 赛道三件套（AI 宠物 MVP / OC 管理赛道含海外 / 链接手册）+ Oracle VPS 抗封 IP 加固 SOP
+- `[CREATE]` `05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md` — 领养式 AI 宠物（OC × 真实宠物电子化）竞品调研与软件版 MVP 设计（14 个来源；芙崽/Ropet/QQ 宠物/捏Ta/Bside/星野猫箱/Rooti/萌宠芯；P0 六项、定价、12 周路线、访谈提纲）。
+- `[CREATE]` `05-research/deep-dives/oc-management-market-research-2026-12.md` — OC 管理赛道深度调研 v2：用户画像与渠道、完整路径与痛点、国内管理/社区/AI 三类竞品、海外（Toyhouse/CharacterHub/UnVale/Refsheet 关停/World Anvil/Campfire/Fantasia Archive/Charactry）与 PC 端、60 个来源、原声吐槽与速查表。
+- `[CREATE]` `05-research/deep-dives/oc-community-links-directory-2026-12.md` — OC 用户在哪 / 竞品在哪 / 资讯源链接手册（122 条可点链接 + 导入导出策略评估 + 痛点→功能对照）。
+- `[CREATE]` `03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/oracle-vps-ip-block-hardening-2026-12.md` — Oracle Cloud VPS 抗 IP 封锁与失联加固 SOP（只留 Reality、下线 Hy2/SS2022、Tailscale、备用预留 IP、串口控制台需先设本地密码）。
+- `[MERGE]` `03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md` 补交叉链接；`sanitize_check.py` 白名单补 `<GOOGLE_SHEET_ID>` 占位符（原正则只匹配占位符本身，导致仓库自检 4 条误报）。
+- 同步刷新 `WIKI_INDEX.md`（58 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-26 — 跨 Bot 投递沉淀：[MERGE] 作战全能机器人/Codex 协作分工边界 & 9通道3段式统一找词雷达升级
 - `[MERGE]` `02-ai-craft/playbooks/multi-agent-collaboration.md` 与 `01-bootstrap/rules/global-rules.md` — 固化主人 2026-12-26 明确的模型级分工边界：Gemini 负责分析问题、制定方案与审核验收（不直接改站/改码），Codex 负责具体干活执行（GeFei 建站改稿、外部站改码、具体修补工作），完成后交回审核。
 - `[MERGE]` `03-site-building/01-keyword-discovery/radar-and-sources/{keyword-radar-engine,new-term-radar-v2,README.md}`、`02-ai-craft/skills/site-and-seo/new-term-radar-v2/SKILL.md`、`seeds-51-roots.json`、`audit_scorecard_26d.csv` — 完整脱敏同步找数据 Bot 升级的 9 通道 3 段式统一找词雷达（`channels/` 9 大可插拔通道、`emd_checker.py`、`unified_runner.py`、`cli.py system-run`、115 项测试与兼容入口）。

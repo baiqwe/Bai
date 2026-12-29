@@ -28,6 +28,7 @@ ALLOWLIST_SUBSTRINGS = [
     "sk-ant-xxxxxxxx",
     "sk-xxxxxxxx",
     "<REDACTED",
+    "<GOOGLE_SHEET_ID>",  # placeholder, not a real ID
 ]
 
 

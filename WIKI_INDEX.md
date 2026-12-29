@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-26｜共收录 **54** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-29｜共收录 **58** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -49,6 +49,7 @@
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md) | GeFeiSites 全站 Git 主仓库双向同步脚本与标准目录规范（WebHub） | `GeFeiSites`, `WebHub`, `Git双向同步`, `防覆盖` | 2026-12-06 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md) | GeFeiSites 老站迁入与零 SEO 风险验收指南（Next.js / TanStack / 静态回写） | `GeFeiSites`, `老站迁移`, `Next.js`, `TanStack` | 2026-12-06 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md) | VPS / Orca / GeFeiSites 运维与避坑备忘（脱敏版） | `VPS`, `Orca`, `CloudflareTunnel`, `运维避坑` | 2026-12-06 |
+| [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/oracle-vps-ip-block-hardening-2026-12.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/oracle-vps-ip-block-hardening-2026-12.md) | Oracle Cloud VPS 抗 IP 封锁与失联加固 SOP（代理收敛 / Tailscale / 备用 IP / 串口控制台） | `VPS`, `OracleCloud`, `Tailscale`, `抗封锁` | 2026-12-29 |
 | [`04-content-creation/publishing-sop/wechat-publishing-sop.md`](./04-content-creation/publishing-sop/wechat-publishing-sop.md) | 微信公众号写稿与推送工作流 | - | 2026-12-03 |
 | [`04-content-creation/wechat-articles/2026-11-30/apple-harbor-ai.md`](./04-content-creation/wechat-articles/2026-11-30/apple-harbor-ai.md) | 苹果也研究AI了？新出的苹果AI应用Harbor是什么？ | - | 2026-11-30 |
 | [`04-content-creation/wechat-articles/2026-12-02/baidu-unlimited-svg.md`](./04-content-creation/wechat-articles/2026-12-02/baidu-unlimited-svg.md) | 只剩一张 PNG，还能改 Logo 吗？百度开源了一个新模型 | - | 2026-12-02 |
@@ -57,4 +58,7 @@
 | [`04-content-creation/wechat-articles/2026-12-14/gpt-6-3-astra.md`](./04-content-creation/wechat-articles/2026-12-14/gpt-6-3-astra.md) | GPT-6.3 Astra发布：性能追平Claude Fable 5.2，单任务成本却只要四分之一？ | - | 2026-12-14 |
 | [`05-research/ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md`](./05-research/ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md) | last30days v4.8.1: AI models and AI news | - | 2026-12-03 |
 | [`05-research/deep-dives/README.md`](./05-research/deep-dives/README.md) | 深度调研与横纵分析归档区 | `横纵分析`, `竞品调研`, `DeepResearch` | 2026-12-03 |
+| [`05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md`](./05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md) | 领养式 AI 宠物（OC × 真实宠物电子化）竞品调研与软件版 MVP 设计 | `OC`, `AI宠物`, `竞品调研`, `MVP` | 2026-12-29 |
+| [`05-research/deep-dives/oc-management-market-research-2026-12.md`](./05-research/deep-dives/oc-management-market-research-2026-12.md) | OC 管理赛道深度调研：客户画像、需求路径、痛点与竞品（含海外与 PC 端） | `OC`, `OC管理`, `用户画像`, `竞品调研` | 2026-12-29 |
+| [`05-research/deep-dives/oc-community-links-directory-2026-12.md`](./05-research/deep-dives/oc-community-links-directory-2026-12.md) | OC 赛道链接手册：用户在哪 · 竞品在哪 · 资讯源（122 条） | `OC`, `渠道地图`, `竞品清单`, `资讯源` | 2026-12-29 |
 | [`06-life-and-personal/renovation/preferences-and-standards.md`](./06-life-and-personal/renovation/preferences-and-standards.md) | Home Renovation Preferences | - | 2026-12-03 |
