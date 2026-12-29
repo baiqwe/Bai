@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:05:28Z",
+  "updated_at": "2026-12-29T17:18:18Z",
   "repo": "https://github.com/baiqwe/Bai",
   "owner": "bai blanc / 小白",
   "portable_skill": "01-bootstrap/skills/bai-knowledge-curator/SKILL.md",
@@ -14,7 +14,7 @@
     },
     "mcps_total": 2,
     "agents_total": 3,
-    "wiki_pages_total": 59,
+    "wiki_pages_total": 60,
     "site_building_stages": 6,
     "site_building_subfolders": 15,
     "pending_triage_count": 0
@@ -416,6 +416,7 @@
     "03-site-building/01-keyword-discovery/root-words-and-expansion/README.md",
     "03-site-building/02-site-planning-and-architecture/domains-and-rdap/rdap-domain-strategy.md",
     "03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md",
+    "03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-30kw-quantitative-audit-2026-12-29.md",
     "03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-research-2026-12-29.md",
     "03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md",
     "03-site-building/03-product-and-frontend/ai-ui-design/ui-ux-live-audit/README.md",

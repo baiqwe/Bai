@@ -17,3 +17,4 @@ cross_refs:
 - **链接与渠道手册**：[`oc-community-links-directory-2026-12.md`](./oc-community-links-directory-2026-12.md)（122 条可点链接 + 痛点功能对照）
 - **AI 宠物交叉方向**：[`oc-ai-pet-competitor-research-mvp-2026-12.md`](./oc-ai-pet-competitor-research-mvp-2026-12.md)（领养式 AI 宠物竞品调研与软件版 MVP）
 - **SEO 建站立项与 ROI 分析（建站赛道验证主档）**：[`global-oc-seo-research-2026-12-29.md`](../../03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-research-2026-12-29.md)（六语种 Google Suggest + RDAP 实证 + No-AI 纯前端工具站立项方案）
+- **30 词定量核验与 Top 10 切入词（GO 实证）**：[`global-oc-seo-30kw-quantitative-audit-2026-12-29.md`](../../03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-30kw-quantitative-audit-2026-12-29.md)（Google Ads 30 词 + 12 词实时 SERP/KD + 6 标杆站 DR/流量拆解）

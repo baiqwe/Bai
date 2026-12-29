@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-29 — 跨 Bot 投递沉淀：[CREATE/MERGE] 全球 OC 非 AI 工具赛道 30 词定量核验与标杆站拆解（GO 结论）
+- `[CREATE]` `03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-30kw-quantitative-audit-2026-12-29.md` — 归档 `bot:找数据` 投递的英/日/韩/葡/西 30 词 Google Ads 量价趋势、12 重点词哥飞版实时 SERP/KD 穿透、6 个新老标杆站（`ocidol`/`relationmap`/`profileoc`/`relationcanvas`/`characterhub`/`unvale` + 黑马 `litmemo`/`worldos`）拆解及 Top 10 高量低难切入词清单。
+- `[MERGE]` 原地回填 `global-oc-seo-research-2026-12-29.md` 第 6.3 节立项闸门状态为「✅ 已核验 → GO」，并同步更新 `decision-standards.md`、`05-research/deep-dives/README.md`、`WIKI_INDEX.md`（60 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-29 — 跨 Bot 投递沉淀：[CREATE/MERGE] 全球 OC 赛道 SEO 建站深度调研与投入产出分析
 - `[CREATE]` `03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-research-2026-12-29.md` — 归档作战全能机器人投递的全球 OC 四大赛道 SEO 建站与 ROI 深度调研（六语种 Google Suggest 实测、Komiko AI 关停与 RelationCanvas 3 个月 18 页突围 RDAP/Sitemap 实证、No-AI 纯前端工具站立项方案与 Go/No-Go 定量验证标准）。
 - `[MERGE]` 在 `decision-standards.md` 与 `05-research/deep-dives/README.md` 建立双向交叉引用，与 `05-research/deep-dives/` 已有 OC 三件套形成完整专题知识图谱；刷新 `WIKI_INDEX.md`（59 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。

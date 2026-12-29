@@ -21,4 +21,5 @@ cross_refs:
   - **淘汰**：触发 V1~V4 一票否决或明确授权/合规阻断。
 
 ## 已沉淀赛道立项验证报告
-- [`global-oc-seo-research-2026-12-29.md`](./global-oc-seo-research-2026-12-29.md) — 全球 OC（Original Character）赛道 SEO 建站深度调研与投入产出分析（No-AI 纯前端工具站立项方案与 Go/No-Go 定量验证标准）。
+- [`global-oc-seo-research-2026-12-29.md`](./global-oc-seo-research-2026-12-29.md) — 全球 OC（Original Character）赛道 SEO 建站深度调研与投入产出分析（No-AI 纯前端工具站立项方案）。
+- [`global-oc-seo-30kw-quantitative-audit-2026-12-29.md`](./global-oc-seo-30kw-quantitative-audit-2026-12-29.md) — 全球 OC 非 AI 工具赛道 30 词定量核验、12 词实时 SERP 穿透与 6 标杆站拆解（**GO 结论 + Top 10 切入词**）。

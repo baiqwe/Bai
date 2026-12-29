@@ -6,6 +6,7 @@ last_verified: 2026-12-29
 category: 独立站与建站 / 立项规划与架构 / 赛道验证
 tags: [OC赛道, SEO立项, 投入产出分析, No-AI工具站, GoogleSuggest, RDAP实证]
 cross_refs:
+  - 03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-30kw-quantitative-audit-2026-12-29.md
   - 03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md
   - 05-research/deep-dives/oc-management-market-research-2026-12.md
   - 05-research/deep-dives/oc-community-links-directory-2026-12.md
@@ -132,7 +133,8 @@ source: 作战全能机器人（OC 会话深度调研报告）
   - Phase 1（第 1 个月）：**英文主站**打透 US/UK/CA 高价值流量；
   - Phase 2（起量后）：按同一套前端架构扩展 **日语（JA）、葡语（PT-BR）、韩语（KO）、西语（ES）**，吃下非英语低竞争大池。
 
-### 3. 立项前唯一必做的定量闸门（Go / No-Go 验证）
-在动工写代码前，需先完成一轮 **精准关键词量级与首页难度（KD/外链）核验**（目前调研已验证搜索意图、竞品架构与新站起量速度，尚缺付费词库的精确月搜索量数字）：
-- 拉取 **30 个核心候选词**（英/日/葡/韩）的 **月搜索量（SV）、KD、CPC 与首页前 5 名外链数（RD）**；
-- **立项标准**：至少存在 **5 个以上月搜索量 ≥ 3,000、首页有 DR < 30 新站占位** 的非 AI 工具/模板词，即确认立项；否则转向更高客单价垂直工具赛道。
+### 3. 立项前定量闸门验证结果（✅ 2026-12-29 已完成实测 → 结论：**GO**）
+`bot:找数据` 已完成 30 个多语种候选词 Google Ads 量价趋势、12 个重点词哥飞版实时 SERP 穿透及 6 个新老标杆站 DR/流量拆解，完整数据报告见：[`global-oc-seo-30kw-quantitative-audit-2026-12-29.md`](./global-oc-seo-30kw-quantitative-audit-2026-12-29.md)。
+
+- **核验结论（GO）**：12 个实测重点词中有 **8 个词哥飞版实时 KD < 35（1.4–27.7）**，大量 5–13 个月新站（DR `0.4–18`）直接占领前八——如 `oc template`（8,100/月，KD 27.7）、`oc maker wheel`（880/月，KD 13.5，#1 仅 DR 1）、`オリキャラ 設定シート`（JP 320/月，KD 1.4）；黑马标杆 `litmemo.com`（DR 18，6 个月）凭 EN/JP/KR 同构模板页通吃三语首页，`ocidol.com`（DR 0.4）月访已达 2.5 万。
+- **关键打法修正**：关系图单页需兼容上位词 `relationship chart maker`（2,160/月）；`oc reference sheet template` 需提供可下载 PNG/空白三视图骨架；优先复用 Notion/Markdown/Toyhouse BBCode 导出 + EN/JP/KR 多语言同构路径。
