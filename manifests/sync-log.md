@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-29 — 跨 Bot 投递沉淀：[CREATE/MERGE] 全球 OC 赛道 SEO 建站深度调研与投入产出分析
+- `[CREATE]` `03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-research-2026-12-29.md` — 归档作战全能机器人投递的全球 OC 四大赛道 SEO 建站与 ROI 深度调研（六语种 Google Suggest 实测、Komiko AI 关停与 RelationCanvas 3 个月 18 页突围 RDAP/Sitemap 实证、No-AI 纯前端工具站立项方案与 Go/No-Go 定量验证标准）。
+- `[MERGE]` 在 `decision-standards.md` 与 `05-research/deep-dives/README.md` 建立双向交叉引用，与 `05-research/deep-dives/` 已有 OC 三件套形成完整专题知识图谱；刷新 `WIKI_INDEX.md`（59 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-29 — Hermes 投递沉淀：[CREATE/MERGE] OC 赛道三件套（AI 宠物 MVP / OC 管理赛道含海外 / 链接手册）+ Oracle VPS 抗封 IP 加固 SOP
 - `[CREATE]` `05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md` — 领养式 AI 宠物（OC × 真实宠物电子化）竞品调研与软件版 MVP 设计（14 个来源；芙崽/Ropet/QQ 宠物/捏Ta/Bside/星野猫箱/Rooti/萌宠芯；P0 六项、定价、12 周路线、访谈提纲）。
 - `[CREATE]` `05-research/deep-dives/oc-management-market-research-2026-12.md` — OC 管理赛道深度调研 v2：用户画像与渠道、完整路径与痛点、国内管理/社区/AI 三类竞品、海外（Toyhouse/CharacterHub/UnVale/Refsheet 关停/World Anvil/Campfire/Fantasia Archive/Charactry）与 PC 端、60 个来源、原声吐槽与速查表。

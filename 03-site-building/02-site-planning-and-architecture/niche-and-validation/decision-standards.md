@@ -1,9 +1,11 @@
 ---
 title: 独立站立项决策与交付标准
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-29
 category: 独立站与建站 / 立项规划与架构 / 赛道验证
 tags: [立项决策, 避坑清单, 优先级排序]
+cross_refs:
+  - 03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-research-2026-12-29.md
 ---
 
 # 独立站立项决策与交付标准
@@ -17,3 +19,6 @@ tags: [立项决策, 避坑清单, 优先级排序]
   - **试验**：完整 SERP 达标中分，适合快速 MVP 验证；
   - **观察**：缺同口径搜索量或 SERP/定价关键证据；
   - **淘汰**：触发 V1~V4 一票否决或明确授权/合规阻断。
+
+## 已沉淀赛道立项验证报告
+- [`global-oc-seo-research-2026-12-29.md`](./global-oc-seo-research-2026-12-29.md) — 全球 OC（Original Character）赛道 SEO 建站深度调研与投入产出分析（No-AI 纯前端工具站立项方案与 Go/No-Go 定量验证标准）。
