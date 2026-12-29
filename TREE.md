@@ -43,7 +43,7 @@ Bai/
 │   │   ├── root-words-and-expansion/                             # 51 词根库（seeds-51-roots.json）与拓词规则
 │   │   └── auditing-and-scoring/                                 # 26维评分卡 CSV + keyword-lab 全套代码 + 验证记录
 │   ├── 02-site-planning-and-architecture/                        # 二、立项规划与域名架构
-│   │   ├── niche-and-validation/                                 # 立项决策标准 + 全球 OC 赛道 SEO 调研与 30 词定量核验（GO）
+│   │   ├── niche-and-validation/                                 # 立项决策标准 + 全球 OC 赛道 SEO 调研与两轮 54 词定量核验（含 Option B 破圈）
 │   │   └── domains-and-rdap/                                     # 域名筛选与 RDAP 域龄去伪策略
 │   ├── 03-product-and-frontend/                                  # 三、建站开发与前端视觉
 │   │   ├── templates-and-frameworks/                             # 官方 Pro 模板选型清单 + a7S Builder（Cloudflare 原生 AI SaaS 开源基座）

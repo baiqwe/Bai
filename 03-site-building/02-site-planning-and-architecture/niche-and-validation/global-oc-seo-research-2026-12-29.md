@@ -136,5 +136,7 @@ source: 作战全能机器人（OC 会话深度调研报告）
 ### 3. 立项前定量闸门验证结果（✅ 2026-12-29 已完成实测 → 结论：**GO**）
 `bot:找数据` 已完成 30 个多语种候选词 Google Ads 量价趋势、12 个重点词哥飞版实时 SERP 穿透及 6 个新老标杆站 DR/流量拆解，完整数据报告见：[`global-oc-seo-30kw-quantitative-audit-2026-12-29.md`](./global-oc-seo-30kw-quantitative-audit-2026-12-29.md)。
 
-- **核验结论（GO）**：12 个实测重点词中有 **8 个词哥飞版实时 KD < 35（1.4–27.7）**，大量 5–13 个月新站（DR `0.4–18`）直接占领前八——如 `oc template`（8,100/月，KD 27.7）、`oc maker wheel`（880/月，KD 13.5，#1 仅 DR 1）、`オリキャラ 設定シート`（JP 320/月，KD 1.4）；黑马标杆 `litmemo.com`（DR 18，6 个月）凭 EN/JP/KR 同构模板页通吃三语首页，`ocidol.com`（DR 0.4）月访已达 2.5 万。
-- **关键打法修正**：关系图单页需兼容上位词 `relationship chart maker`（2,160/月）；`oc reference sheet template` 需提供可下载 PNG/空白三视图骨架；优先复用 Notion/Markdown/Toyhouse BBCode 导出 + EN/JP/KR 多语言同构路径。
+- **核验结论（GO，支持 Option B 破圈放大）**：
+  - **第一轮（30 个 OC 垂直词）**：12 个实测重点词中 **8 个哥飞版实时 KD < 35（1.4–27.7）**，如 `oc template`（8,100/月，KD 27.7）、`oc maker wheel`（880/月，KD 13.5，#1 仅 DR 1）、`オリキャラ 設定シート`（JP 320/月，KD 1.4）；黑马 `litmemo.com`（DR 18，6 个月）凭 EN/JP/KR 同构模板页通吃三语首页，`ocidol.com`（DR 0.4）月访 2.5 万。
+  - **第二轮（Option B 24 个泛写作/关系图/跑团上位大词）**：验证了破圈至泛角色设定与关系图的可行性——`character profile template`（6,600/月，KD 36.0）、`character sheet maker`（1,900/月，KD 16.3，DR 0 首页进前八）、`relationship chart maker`（1,900/月，KD 33.8，DR 6–7 压过 Miro）、`キャラクター 設定シート`（JP 720/月，KD 7.2）；目标词盘子由 ~1.7 万/月扩容至 **~4.5 万+/月 Global**，**6–12 个月合理自然流量天花板提升至 5 万–12 万/月**。
+- **关键打法修正**：冷启动优先攻克低难高量上位词与 OC 垂直词组合，避开 `dnd character sheet maker`(KD 52.4) 与 `character sheet template`(KD 54.7) 正面硬刚；通过 Notion/Markdown/Toyhouse BBCode 导出 + 可分享公开页 + EN/JP/KR 多语种同构拉高留存。

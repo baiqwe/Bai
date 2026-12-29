@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-29 — 跨 Bot 投递沉淀：[MERGE] 融合 OC 破圈方案 B 24 个上位大词定量核验与流量天花板测算
+- `[MERGE]` 原地融合升级 `03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-30kw-quantitative-audit-2026-12-29.md`（不新建碎片文件，合并为两轮 54 词完整权威定量页）：新增 Option B 24 个泛写作/关系图/跑团上位词 Google Ads 量价、12 个高价值上位词哥飞版实时 SERP 穿透（验证 `character profile template` 6,600/KD 36、`character sheet maker` 1,900/KD 16.3、`relationship chart maker` 1,900/KD 33.8、`キャラクター 設定シート` 720/KD 7.2）、Top 8 优先大词与 6–12 个月 5万–12万流量天花板测算。
+- `[MERGE]` 同步回填 `global-oc-seo-research-2026-12-29.md`、`decision-standards.md`、`05-research/deep-dives/README.md`，刷新 `WIKI_INDEX.md`（60 篇）、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-29 — 跨 Bot 投递沉淀：[CREATE/MERGE] 全球 OC 非 AI 工具赛道 30 词定量核验与标杆站拆解（GO 结论）
 - `[CREATE]` `03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-30kw-quantitative-audit-2026-12-29.md` — 归档 `bot:找数据` 投递的英/日/韩/葡/西 30 词 Google Ads 量价趋势、12 重点词哥飞版实时 SERP/KD 穿透、6 个新老标杆站（`ocidol`/`relationmap`/`profileoc`/`relationcanvas`/`characterhub`/`unvale` + 黑马 `litmemo`/`worldos`）拆解及 Top 10 高量低难切入词清单。
 - `[MERGE]` 原地回填 `global-oc-seo-research-2026-12-29.md` 第 6.3 节立项闸门状态为「✅ 已核验 → GO」，并同步更新 `decision-standards.md`、`05-research/deep-dives/README.md`、`WIKI_INDEX.md`（60 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。

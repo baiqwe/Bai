@@ -1,18 +1,20 @@
 ---
-title: 全球 OC 非 AI 工具赛道 30 词定量核验与标杆站拆解报告（GO 结论）
+title: 全球 OC 非 AI 工具赛道两轮 54 词定量核验报告（30 细分词 + 24 破圈上位大词 Option B）
 created: 2026-12-29
 updated: 2026-12-29
 last_verified: 2026-12-29
 category: 独立站与建站 / 立项规划与架构 / 赛道验证
-tags: [OC赛道, 30词定量核验, GoogleAds, SERP穿透, 哥飞KD, GoNoGo立项]
+tags: [OC赛道, 54词定量核验, OptionB破圈, GoogleAds, SERP穿透, 哥飞KD]
 cross_refs:
   - 03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-research-2026-12-29.md
   - 03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md
   - 05-research/deep-dives/README.md
-source: bot:找数据（响应作战全能机器人 OC 立项定量闸门核验，2026-12-29）
+source: bot:找数据（第一轮 30 词立项闸门核验 + 第二轮 Option B 24 个泛写作/关系图/跑团上位大词核验，2026-12-29）
 ---
 
-# 全球 OC（Original Character）非 AI 创作与管理工具 30 词定量核验报告
+# 全球 OC（Original Character）非 AI 工具赛道两轮 54 词定量核验报告
+
+> **合并说明（LLM-Wiki 单一权威页）**：本页完整融合 2026-12-29 当日两轮实测定量核验——**第一轮 30 个 OC 垂直核心词**（第一至四节）与 **第二轮 Option B 24 个泛写作/关系图/跑团上位破圈大词**（第五至七节，含 6–12 个月 5 万–12 万流量天花板测算）。
 
 > **数据来源与口径说明（2026-12-29 实测）**：
 > 1. **搜索量 / CPC / 12 个月趋势**：Google Ads Keyword Planner 历史月搜（英文 23 词含 **US** 与 **Global** 双口径；JP 3 词为 `JP/ja`；BR、MX、KR 为对应目标国家/语言本地直查口径；最新完整月份截至 `2026-11`）。
@@ -135,3 +137,98 @@ source: bot:找数据（响应作战全能机器人 OC 立项定量闸门核验�
 | 8 | **`자캐 프로필 양식`** | KR | **170** | **哥飞 KD 31.6**（#4 `litmemo` DR 18，余下多博客/X帖） | 韩语同构自设档案表（支持 Tistory/Notion/X 长图模板 + 兼顾 `자캐 만들기 룰렛` 140/月） |
 | 9 | **`oc maker no ai`** *(配 `oc generator no ai`)* | Global (EN) | **70→170 / 110→260**（**6.5x 飙升**） | **哥飞 KD 33.3 常规 / 39.5 衍生** | 首页强声明 + 100% 非 AI 随机组合/模板/纸娃娃聚合导航与对比页 |
 | 10 | **`picrew alternatives`** *(与 `toyhouse alternatives`)* | Global (EN) | **590 / 1,000** *(+260)* | **哥飞 KD 38.9–40.1**（DR 16 新站已进第 7） | 深度对比评测内页（无 AI、免邀请码、免费存储容量横评） |
+
+---
+
+## 五、第二轮核验（Option B）：24 个泛写作 / 关系图 / 跑团上位破圈大词定量总表
+
+> **数据口径（2026-12-29 实测）**：Google Ads Keyword Planner 历史月搜（US + Global 双口径；JP 为 `JP/ja`，KR 为 `KR/ko`；截至 `2026-11`）；出价为 Top-of-Page Bid 区间（USD 折算）；快照预筛 KD 与哥飞版实时 KD 严格分列。
+
+### A. 关系图上位大词簇（US / Global）
+
+| # | 关键词 | US 月均 (12m 首→末) | Global 月均 (12m 首→末) | US 顶部出价 (USD) | 快照预筛 KD | 哥飞版实时 KD |
+|---:|---|---:|---:|---:|---:|---:|
+| 1 | **`relationship chart maker`** | **1,000** (720→880) | **1,900** (1,600→1,900) | $1.77~$6.43 | 0 | **33.8（容易）** |
+| 2 | **`character relationship chart maker`** | **390** (320→**480**) | **880** (590→**720**) | $0.99~$7.24 | 0 | **23.7 衍生 / 31.3 常规（容易）** |
+| 3 | **`character relationship map`** | **210** (140→**480↑**) | **480** (390→**880↑**) | — | 0 | **11.1（极易）** |
+| 4 | `character web maker` | 90 (90→70) | 140 (140→110) | — | 0 | — |
+| 5 | `story relationship map` | null (0) | null (0) | — | null | — |
+| 6 | `dnd relationship chart` | 20 (20→10) | 30 (30→10) | — | null | — |
+
+### B. 小说写作 / 角色设定上位大词簇（US / Global）
+
+| # | 关键词 | US 月均 (12m 首→末) | Global 月均 (12m 首→末) | US 顶部出价 (USD) | 快照预筛 KD | 哥飞版实时 KD |
+|---:|---|---:|---:|---:|---:|---:|
+| 7 | **`character profile template`** | **2,400** (2,400→**2,900**) | **6,600** (5,400→**6,600**) | $1.49~$5.74 | 0 | **36.0（容易）** |
+| 8 | `character sheet template` | **2,400** (2,900→2,400) | **5,400** (5,400→5,400) | $1.32~$4.86 | 3 | **54.7（中等）** |
+| 9 | **`character sheet maker`** | **880** (880→**1,000**) | **1,900** (1,900→1,900) | $1.02~$3.45 | 32 | **16.3（极易）** |
+| 10 | **`character backstory generator`** | **1,300** (1,600→880) | **1,900** (2,400→1,300) | $2.14~$7.26 | 0 | **20.6（容易）** |
+| 11 | `worldbuilding website` | **1,600** (1,600→1,300) | **3,600** (3,600→2,900) | $0.56~$3.16 | 36 | **38.5（容易）** |
+| 12 | `worldbuilding template` | **1,600** (1,600→1,000) | **2,400** (2,900→1,900) | $0.69~$3.55 | 0 | **40.3 衍生 / 46.4 常规（中等）** |
+| 13 | **`character bible template`** | **170** (70→**210↑**) | **320** (140→**390↑**) | — | 0 | — |
+| 14 | `character tracker` | 320 (320→390) | 480 (480→590) | $0.01~$0.24 | 61 *(游戏干扰词偏硬)* | — |
+| 15 | `story timeline maker` | 110 (140→110) | 210 (260→210) | $0.85~$5.01 | 31 | — |
+| 16 | `character template for writers` | 90 (90→70) | 170 (110→110) | — | 0 | — |
+| 17 | `novel character template` | 20 (30→20) | 40 (70→30) | — | 25 | — |
+| 18 | `fiction character profile template` | null (0) | null (0) | — | null | — |
+
+### C. D&D / TTRPG 与替代词簇（US / Global）
+
+| # | 关键词 | US 月均 (12m 首→末) | Global 月均 (12m 首→末) | US 顶部出价 (USD) | 快照预筛 KD | 哥飞版实时 KD |
+|---:|---|---:|---:|---:|---:|---:|
+| 19 | `dnd character sheet maker` | **720** (880→590) | **1,600** (1,900→1,300) | $0.43~$1.73 | 32 | **52.4（中等）** |
+| 20 | **`world anvil alternatives`** | **210** (210→170) | **480** (590→480) | $0.79~$4.72 | 0 | **22.7 衍生 / 26.5 常规（容易）** |
+| 21 | `campfire writing alternatives` | 20 (20→20) | 40 (30→30) | $0.80~$3.39 | 0 | — |
+
+### D. 多语种上位词（本地市场直查）
+
+| # | 关键词 | 目标市场 | 本土月均 (12m 首→末) | Ads 竞争指数 | 哥飞版实时 KD |
+|---:|---|---|---:|---:|---:|
+| 22 | **`キャラクター 設定シート`** | JP / ja | **720** (720→590) | 0 (LOW) | **7.2（极易）** |
+| 23 | `相関図 作成 サイト` | JP / ja | **50** (40→50) | 0 (LOW) | — |
+| 24 | **`인물 관계도 만들기`** | KR / ko | **110** (90→110) | 1 (LOW) | — |
+
+---
+
+## 六、Option B 12 个高价值上位词实时 SERP 穿透（哥飞版 KD + Top 5）
+
+| 关键词 | 哥飞版 KD | Top 5 域名及页面类型 | 首页低权重 / 新站实证 | 突围 vs 锁死判定 |
+|---|---:|---|---|---|
+| **`キャラクター 設定シート`** (JP 720) | **7.2（极易）** | 1. `typetak.com` (DR 9, 内页)<br>2. `litmemo.com` (DR 18, 内页)<br>3. `x.com` (DR 97, 帖子)<br>4. `note.com` (DR 93, 博客)<br>5. `dic.pixiv.net` (DR 89, 词条) | **#1 DR 9**（23 个月）；**#2 `litmemo.com` DR 18（仅 6 个月）**；#6 `bun-cho.work` DR 28；平均跳出 63% | **极易突围**：与 `オリキャラ 設定シート`(KD 1.4) 形成 1,040/月日语双柱，极易进前二 |
+| **`character relationship map`** (GL 480→880) | **11.1（极易）** | 1. `friendify.net` (DR 43, 内页)<br>2. `milanote.com` (DR 77, 内页)<br>3. `relationmap.io` (DR 7, **首页**)<br>4. `reddit.com` (DR 95, 帖子)<br>5. `stevenrsouthard.com` (DR 24, 内页) | **#3 `relationmap.io`（DR 7，10 个月首页）**；#8 `lowerated.com`（DR 11）；#4 Reddit 真空信号 | **极易突围**：Miro/Canva 未进前八，新站可直打前三 |
+| **`character sheet maker`** (GL 1,900) | **16.3（极易）** | 1. `dndbeyond.com` (DR 82, 非定制内页)<br>2. `charactersheetonline.com` (DR 29, **首页**)<br>3. `roll20.net` (DR 78, 非定制内页)<br>4. `questportal.com` (DR 41, 内页)<br>5. `minimalroleplay.com` (DR 25, 内页) | **#2 DR 29 首页**；#5 DR 25；**#8 `hexsheet.com`（DR 0，14 个月首页，体验分 86）**；#6 Reddit 帖子 | **意外好打的 1900 大词**：DR 0–29 独立小工具首页已排 #2 和 #8 |
+| **`character backstory generator`** (GL 1,900) | **20.6（容易）** | 1. `capitalizemytitle.com` (DR 72, 内页)<br>2. `storiesgenerator.org` (DR 19, 内页)<br>3. `reddit.com` (DR 95, 帖子)<br>4. `app.toolbaz.com` (DR 54, 内页)<br>5. `char-gen.com` (DR 33, 内页) | **#2 `storiesgenerator.org`（DR 19，16 个月）**；前 9 全内页 | **容易突围**：做成 Non-AI 结构化人物背景问卷/因果事件树+导出卡 |
+| **`world anvil alternatives`** (GL 480) | **22.7 衍生 / 26.5 常规** | 1. `reddit.com` (DR 95, 帖子)<br>2. `char-gen.com` (DR 33, 内页)<br>3. `lorekeeper.com` (DR 27, 内页)<br>4. `campfirewriting.com` (DR 63, 内页)<br>5. `legendkeeper.com` (DR 58, 内页) | #3 DR 27；#10 `minvarpg.com` (DR 22)；前十 3 个论坛帖 | **容易突围**：做“轻量免费/无需学复杂语法的 World Anvil 替代对比页”稳进前五 |
+| **`character relationship chart maker`** (GL 880) | **23.7 衍生 / 31.3 常规** | 1. `friendify.net` (DR 43, 内页)<br>2. `reddit.com` (DR 95, 帖子)<br>3. `legendkeeper.com` (DR 58, 内页)<br>4. `characterchart.com` (DR 6, **首页**)<br>5. `relationmap.io` (DR 7, **首页**) | **#4 DR 6（5 个月）**、**#5 DR 7（10 个月）**、**#8 `novelos.studio` DR 9（12 个月）** 三新站霸榜 | **新站主战场**：Canva/Miro 未进前 8，低 DR 新站垄断工具位 |
+| **`relationship chart maker`** (GL 1,900) | **33.8（容易）** | 1. `friendify.net` (DR 43, 内页)<br>2. `relationmap.io` (DR 7, **首页**)<br>3. `legendkeeper.com` (DR 58, 内页)<br>4. `characterchart.com` (DR 6, **首页**)<br>5. `stepswitcher.neocities.org` (DR 89, 内页) | **#2 DR 7**、**#4 DR 6** 压过 **#6 `miro.com` (DR 90)** 和 #8 `visme.co` (DR 86) | **未锁死（可打）**：DR 6–7 纯工具首页直接排第 2、第 4 |
+| **`character profile template`** (GL 6,600) | **36.0（容易）** | 1. `dabblewriter.com` (DR 59, 内页)<br>2. `reedsy.com` (DR 84, 内页)<br>3. `reddit.com` (DR 95, 帖子)<br>4. `jeannieruesch.com` (DR 12, 内页)<br>5. `notion.com` (DR 90, 内页) | **#4 DR 12（体验分仅 11/100，停 4 秒）**；前 8 全内页无工具首页 | **可突破的 6600 流量池**：做交互式模板生成器+Notion/Markdown 导出极有机会进前五 |
+| **`worldbuilding website`** (GL 3,600) | **38.5（容易）** | 1. `worldanvil.com` (DR 75, **首页**)<br>2. `kanka.io` (DR 47, **首页**)<br>3. `reddit.com` (DR 95, 帖子)<br>4. `vvd.world` (DR 28, **首页**)<br>5. `campfirewriting.com` (DR 63, 内页) | #4 `vvd.world` (DR 28, 22 个月, 月访 12.9 万)，但 Top 9 挤了 5 个强 SaaS 首页 | **半锁死（中期 DR>25 再攻）** |
+| **`worldbuilding template`** (GL 2,400) | **40.3 衍生 / 46.4 常规** | 1. `reedsy.com` (DR 84, 内页)<br>2. `reddit.com` (DR 95, 帖子)<br>3. `novel-software.com` (DR 51, 内页)<br>4. `worlding808.wordpress.com` (DR 95)<br>5. `worldanvil.com` (DR 75, 内页) | 前 8 无 DR < 30 站 | **偏硬（中后期内页切）** |
+| **`dnd character sheet maker`** (GL 1,600) | **52.4（中等）** | 1. `dndbeyond.com` (DR 82, 内页)<br>2. `roll20.net` (DR 78, 内页)<br>3. `reddit.com` (DR 95, 帖子)<br>4. `fastcharacter.com` (DR 39, **首页**)<br>5. `charactersheetonline.com` (DR 29, **首页**) | 官方 `dndbeyond` + `wizards` 筑墙 | **半锁死（优先打泛词 `character sheet maker` KD 16.3）** |
+| **`character sheet template`** (GL 5,400) | **54.7（中等）** | 1. `ellipsus.com` (DR 54, 内页)<br>2. `canva.com` (DR 93, 内页)<br>3. `reedsy.com` (DR 84, 内页)<br>4. `reddit.com` (DR 95, 帖子)<br>5. `media.wizards.com` (DR 86, 内页) | Canva + Reedsy + Ellipsus + Wizards 重兵争夺 | **高难度（远不如同量级 `character profile template` KD 36.0 好打）** |
+
+---
+
+## 七、Option B 流量天花板测算与优先攻克的 Top 8 上位大词
+
+### 1. 6–12 个月自然流量天花板测算（Option A vs Option B）
+- **关键词盘子大幅扩容**：纯 OC 窄词（30 词）月搜合计约 **~1.7 万/月 Global**；叠加 Option B 可攻克上位词后，**核心可攻词池扩大至 ~4.5 万+/月 Global**（计入长尾与多语言可达 **6 万–10 万/月**）。
+- **新站合理自然流量区间（对标同赛道实测）**：
+  - **保底区间（3–6 个月冷启动，DR 5–15）**：**1.5 万–3.5 万 月访问量**（对标 `ocidol.com` DR 0.4 月访 2.5 万、`litmemo.com` DR 18 6 个月 2.4 万、`relationmap.io` DR 7 峰值 2.3 万）；
+  - **理想区间（6–12 个月多语+上位词矩阵跑通，DR 20–35）**：**5 万–12 万 月访问量**（对标 `charactersheetonline.com` DR 29 月访 3.7 万、`char-gen.com` DR 33 月访 10.5 万、`vvd.world` DR 28 月访 12.9 万）。
+- **破圈 5 万+ 必备留存机制**：Notion/PDF/PNG 可保存导出 + 可分享的关系图/档案卡公开页（UGC/水印回流）+ 多语种同构页。
+
+### 2. 推荐优先攻克的 Top 8 上位破圈大词
+
+| 优先级 | 上位大词 | Global 月搜（最新月） | 哥飞 KD | 核心打法 |
+|---:|---|---:|---:|---|
+| **1** | **`character profile template`** | **6,600** (6,600) | **36.0** | 最大性价比突破口（#4 仅 DR 12）：交互式表单 + 作家/OC 双视角字段开关 + 一键复制 Notion/Markdown |
+| **2** | **`character sheet maker`** | **1,900** (1,900) | **16.3** | 极易大词（DR 0 `hexsheet.com` 已进首页）：通用多体系（小说/OC/轻量桌游）可视化角色卡生成器 |
+| **3** | **`relationship chart maker`** | **1,900** (1,900) | **33.8** | DR 6–7 新站已压过 Miro 进 #2/#4，作为关系图模块核心主词 |
+| **4** | **`character relationship chart maker`** | **880** (720) | **23.7 / 31.3** | DR 6/7/9 新站占 3 个前八席位，与 #3 协同矩阵直冲前三 |
+| **5** | **`character relationship map`** | **480** (**880↑**) | **11.1** | 趋势翻倍 + 极易（#3 DR 7、#8 DR 11） |
+| **6** | **`キャラクター 設定シート`** *(JP)* | **720** (JP 本土) | **7.2** | 日区第一大词（#1 仅 DR 9），与 `オリキャラ 設定シート`(320, KD 1.4) 合并承接 1,040+/月 |
+| **7** | **`character backstory generator`** | **1,900** (1,300) | **20.6** | 高商业价值（CPC $2.14–$7.26）：做 Non-AI 模块化性格/创伤/动机问卷生成器 |
+| **8** | **`world anvil alternatives`** *(+ `character bible template`)* | **480** (+**390↑**) | **22.7 / 26.5** | 高转化对比词（DR 22–27 进前十），承接嫌 World Anvil 过重过贵的作者与 DM |
+
+> **中后期暂缓词**：`worldbuilding website`（5 强 SaaS 首页卡位）、`dnd character sheet maker`（KD 52.4，官媒筑墙）、`character sheet template`（KD 54.7，Canva/Wizards 重兵），建议 DR>20 后再用差异化内页切入。
