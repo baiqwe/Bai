@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-31 — 跨 Bot 投递沉淀：[MERGE] BaiQuant V6.0 Gate 1 20 组双周期实证（E1_DIV 突破 / T4 证伪 / T3 消费门对照）
+- `[MERGE]` 原地融合升级 `06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md`（不新建重复碎片页，保持 63 篇权威 Wiki 架构）并留档完整原报 `raw-reviews/v6_gate1_report.md` — 纳入 Item #368 20 组双周期真实账本结果：`E1_DIV`（`V4_R3_C` 科技 + `T2` 红利公用）首次打破低仓位与死锁瓶颈（中位仓位 `24.49%–28.90%`、两窗空仓各仅 `4` 天、22–26 `+42.08%`/×2 `+32.72%`/去前二 `+22.37%`/MDD `9.30%`/Sharpe `1.21`、18–22 `+6.09%`/MDD `6.70%`）；同时记录 `T4` 周期轨前窗虚假暴利证伪（藏格矿业单票停用重跑从 `15.69%` 骤降至 `6.14%`、后窗 `T4` 净亏 `-22,267` 元）及 `T3` 消费宽度门跨窗方向不一致。
+- `[MERGE]` 同步更新 `baiquant-factor-model-v2.md` 演进摘要、`WIKI_INDEX.md`（63 篇）、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-31 — 跨 Bot 投递沉淀：[CREATE/MERGE] BaiQuant V6.0 多板块分轨架构蓝图（四方两轮互评）+ R3_C 扩池实证
 - `[CREATE]` `06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md` — 归档 Antigravity / Claude / Codex / DeepSeek Harness 四方两轮互评收敛的 BaiQuant V6.0 全市场多板块分轨蓝图（4+1 互斥分轨、轨内独立冷却 + 120–252 日滚动峰值防死锁与 6%–8% 探针仓位、三阶务实仓位晋级标准与 Gate 1 E1/E2/E3 最小受控实验矩阵）。
 - `[MERGE]` 原地融合 Item #366（扩池 100 科技 + 放开 `C3_trend` 席位 20 组账本实证，证伪“单一科技扩池即可达 5–6 成仓位”——均仓最高 `8.90%`、中位 `0%`、`tier≥2` 为 `0` 天、`18–22` 从 `+5.99%` 反跌至 `+1.58%`）入 `baiquant-v4-backtest-and-r3c-paper-baseline.md`，留档完整原报 `raw-reviews/r3c_expand_report.md`，并在 `baiquant-factor-model-v2.md` 补全 V6.0 双向交叉链接；刷新 `WIKI_INDEX.md`（63 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
