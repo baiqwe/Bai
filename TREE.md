@@ -72,7 +72,7 @@ Bai/
 │
 ├── 06-life-and-personal/                                         # 【生活实用与个人专项】
 │   ├── renovation/preferences-and-standards.md
-│   └── quant-investing/baiquant/                                 # BaiQuant V2.2.2 规范 + V4/扩池/跨周期实证 + V6.0/V6.1 分轨、滚动与修复裁决（含 raw-reviews/）
+│   └── quant-investing/baiquant/                                 # BaiQuant V2.2.2 规范 + V4/扩池/跨周期实证 + V6.0–V6.2 分轨演进与 V6.2_DY5 主基线（含 raw-reviews/）
 │
 ├── 99-inbox-triage/                                              # 【待确定区：分诊缓冲池】
 │   ├── README.md
