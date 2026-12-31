@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-31 — 跨 Bot 投递沉淀：[MERGE] BaiQuant V6.1 最小修复 70 组账本裁决（TRIM 工程胜出 / COOL·STOP15·AB 证伪）
+- `[MERGE]` 原地融合升级 `06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md`（保持 63 篇权威 Wiki 页，不重复建碎片页）并留档完整原报 `raw-reviews/v6_1_report.md` — 新增第七章归档 Item #371 70 组本地账本裁决：保留 `V6.0` 正式基线，证伪淘汰 `COOL`（60 日冷却致 `22–24` 退 `-7.09pp`）、`STOP15`（放回撤降收益）与 `AB`（9 年 `×1` 暴损 `-12.12pp`）；**`V6.1_TRIM`** 精准根治 T2 碎单死循环（减仓 `276 → 3`、碎单 `50 → 0`、成交 `-73.52%`、T2 胜率 `40.58% → 51.56%`、9 年 `+61.45%` / `×2` `+40.89%` / MDD `7.77%` / 去 2025 `+28.90%`），因六窗中位收益略降与 `×2` 费用降幅未达 25% 暂不替换，留作 2027 与 `V6.0` 并行前瞻纸盘验证。
+- `[MERGE]` 同步更新 `baiquant-factor-model-v2.md`、`WIKI_INDEX.md`（63 篇）、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-31 — 跨 Bot 投递沉淀：[MERGE] BaiQuant 双基线 V4 / V6.0 滚动 3 年（24 组）+ 连续 9 年（4 组）稳健性与路径依赖验证
 - `[MERGE]` 原地融合升级 `06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md`（保持 63 篇权威 Wiki 页，不重复建碎片页）并留档完整原报 `raw-reviews/v4_v6_rolling_report.md` — 新增第六章完整归档 Item #369 28 条本地缓存核验账本：`V6.0`（`E1_DIV`）在 6 个滚动 3 年窗口 **`6/6` 正收益**（中位 `+12.30%`，`5/6` 领先 `V4`），`2018–2026` 连续 9 年 **`+52.26%`** / 去 2025 其余 8 年仍赚 **`+26.31%`**（×2 `+23.22%`）、MDD 仅 `7.95%`（同期沪深 300 `-1.99%` / MDD `45.60%`），同时诚实记录 `2020–2022` 最脆弱窗（×1 `+0.17%` / ×2 `-1.81%`）与新易盛同日买卖差 `18,484` 元的路径依赖量化铁证。
 - `[MERGE]` 同步更新 `baiquant-v4-backtest-and-r3c-paper-baseline.md`、`baiquant-factor-model-v2.md`、`WIKI_INDEX.md`（63 篇）、`TREE.md` 与 `manifests/inventory.json`。
