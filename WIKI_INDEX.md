@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-29｜共收录 **60** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-31｜共收录 **61** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -17,7 +17,7 @@
 | [`01-bootstrap/rules/global-rules.md`](./01-bootstrap/rules/global-rules.md) | 全局规则与站长配置（脱敏版） | `全局规则`, `站长配置`, `脱敏`, `分工边界` | 2026-12-26 |
 | [`01-bootstrap/rules/website-change-rules.md`](./01-bootstrap/rules/website-change-rules.md) | 网站改动规则：严格保护存量内容 | `网站改动`, `SEO`, `审批` | 2026-12-03 |
 | [`02-ai-craft/mcp/README.md`](./02-ai-craft/mcp/README.md) | MCP 能力清单与脱敏接入指南 | `MCP`, `gefeisites`, `scrapling`, `脱敏模板` | 2026-12-03 |
-| [`02-ai-craft/playbooks/multi-agent-collaboration.md`](./02-ai-craft/playbooks/multi-agent-collaboration.md) | 多 Agent 分工与协作姿势 | `多Agent`, `Orca`, `协作姿势`, `分工边界` | 2026-12-26 |
+| [`02-ai-craft/playbooks/multi-agent-collaboration.md`](./02-ai-craft/playbooks/multi-agent-collaboration.md) | 多 Agent 分工与协作姿势 | `多Agent`, `Orca`, `协作姿势`, `分工边界` | 2026-12-31 |
 | [`02-ai-craft/playbooks/ui-design-with-ai.md`](./02-ai-craft/playbooks/ui-design-with-ai.md) | AI 做前端与 UI 设计的实战姿势（索引） | `AI使用姿势`, `前端UI`, `交叉索引` | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/README.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/README.md) | 26 维建站可行性审核与 Keyword-Lab 工具包 | `26维评分卡`, `keyword-auditor`, `keyword-lab`, `一票否决` | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab/README.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab/README.md) | Hermes 独立找词工具 | - | 2026-12-03 |
@@ -63,4 +63,5 @@
 | [`05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md`](./05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md) | 领养式 AI 宠物（OC × 真实宠物电子化）竞品调研与软件版 MVP 设计 | `OC`, `AI宠物`, `竞品调研`, `MVP` | 2026-12-29 |
 | [`05-research/deep-dives/oc-community-links-directory-2026-12.md`](./05-research/deep-dives/oc-community-links-directory-2026-12.md) | OC 赛道链接手册：用户在哪 · 竞品在哪 · 资讯源 | `OC`, `渠道地图`, `竞品清单`, `资讯源` | 2026-12-29 |
 | [`05-research/deep-dives/oc-management-market-research-2026-12.md`](./05-research/deep-dives/oc-management-market-research-2026-12.md) | OC 管理赛道深度调研：客户画像、需求路径、痛点与竞品（含海外与 PC 端） | `OC`, `OC管理`, `用户画像`, `竞品调研` | 2026-12-29 |
+| [`06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md`](./06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md) | BaiQuant 决策因子模型 V2.0（三模型黑盒互评融合基线策略） | `BaiQuant`, `A股量化`, `决策因子模型`, `左侧低频` | 2026-12-31 |
 | [`06-life-and-personal/renovation/preferences-and-standards.md`](./06-life-and-personal/renovation/preferences-and-standards.md) | Home Renovation Preferences | - | 2026-12-03 |

@@ -1,6 +1,6 @@
 # 个人 AI 资产与知识记录树（TREE）
 
-> 更新日期：2026-12-29｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
+> 更新日期：2026-12-31｜由 `bai-knowledge-curator` 自动维护，每次变更同步刷新。
 
 ```text
 Bai/
@@ -70,8 +70,9 @@ Bai/
 │   ├── ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md
 │   └── deep-dives/                                               # README + OC 赛道三件套（AI 宠物调研+MVP / OC 管理赛道 / 链接手册）
 │
-├── 06-life-and-personal/                                         # 【生活实用专项】
-│   └── renovation/preferences-and-standards.md
+├── 06-life-and-personal/                                         # 【生活实用与个人专项】
+│   ├── renovation/preferences-and-standards.md
+│   └── quant-investing/baiquant/                                 # BaiQuant A股量化决策因子模型 V2.0 基线（含三模型黑盒互评 raw-reviews/）
 │
 ├── 99-inbox-triage/                                              # 【待确定区：分诊缓冲池】
 │   ├── README.md

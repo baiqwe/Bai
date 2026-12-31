@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-31 — 跨 Bot 投递沉淀：[CREATE/MERGE] BaiQuant 决策因子模型 V2.0 基线策略 & 三模型黑盒互评方法论
+- `[CREATE]` `06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md`（及 `raw-reviews/{r1,r2}_{antigravity,claude,codex}.md` 6 份三方互评原稿）— 归档量化机器人投递、主人拍板采纳的 A 股消费/科技偏左侧低频量化决策因子模型 V2.0 基线策略（8 条一票否决硬门禁、消费/科技双尺估值、5 条互斥路径、闭合跳空风险公式、跌停卖出待执行台账与无死锁空仓恢复试验）。
+- `[MERGE]` 在 `02-ai-craft/playbooks/multi-agent-collaboration.md` 新增「量化机器人」角色并提炼「三模型独立黑盒设计 + 交叉互评收敛」高风险架构设计方法论，与 BaiQuant V2.0 建立双向交叉链接；刷新 `WIKI_INDEX.md`（61 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-29 — 跨 Bot 投递沉淀：[MERGE] 融合 OC 破圈方案 B 24 个上位大词定量核验与流量天花板测算
 - `[MERGE]` 原地融合升级 `03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-30kw-quantitative-audit-2026-12-29.md`（不新建碎片文件，合并为两轮 54 词完整权威定量页）：新增 Option B 24 个泛写作/关系图/跑团上位词 Google Ads 量价、12 个高价值上位词哥飞版实时 SERP 穿透（验证 `character profile template` 6,600/KD 36、`character sheet maker` 1,900/KD 16.3、`relationship chart maker` 1,900/KD 33.8、`キャラクター 設定シート` 720/KD 7.2）、Top 8 优先大词与 6–12 个月 5万–12万流量天花板测算。
 - `[MERGE]` 同步回填 `global-oc-seo-research-2026-12-29.md`、`decision-standards.md`、`05-research/deep-dives/README.md`，刷新 `WIKI_INDEX.md`（60 篇）、`TREE.md` 与 `manifests/inventory.json`。

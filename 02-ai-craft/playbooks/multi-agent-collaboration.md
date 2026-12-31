@@ -1,13 +1,14 @@
 ---
 title: 多 Agent 分工与协作姿势
 created: 2026-12-03
-updated: 2026-12-26
-last_verified: 2026-12-26
+updated: 2026-12-31
+last_verified: 2026-12-31
 category: AI 使用姿势与能力 / Playbooks
-tags: [多Agent, Orca, 协作姿势, 分工边界, Codex]
+tags: [多Agent, Orca, 协作姿势, 分工边界, Codex, 三模型黑盒互评]
 cross_refs:
   - 01-bootstrap/rules/global-rules.md
   - 01-bootstrap/rules/website-change-rules.md
+  - 06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md
 ---
 
 # 多 Agent 分工与协作姿势
@@ -20,6 +21,7 @@ cross_refs:
 | **Codex** | 统一干活与工程执行专员 | 负责全部具体动手实施：GeFei 建站改稿、外部站改码、代码修补与脚本开发 | 承接 Gemini（作战全能机器人）派单，执行完毕交回审核验收 |
 | **Hermes** | 总控型 AI 助手 | 出海工具站统筹、找词与趋势决策、公众号写稿、装修选材、自动化工作流 | 产出高价值成果时 handoff 给 `沉淀` |
 | **找数据** | 网页抓取与找词雷达专员 | 9 通道 3 段式统一找词雷达、Scrapling（`--ai-targeted`）动态/静态抓取、外链目录池维护、竞品站点报表 | 产出报表、雷达升级或目录池更新时 handoff 给 `沉淀` |
+| **量化机器人** | A 股量化投研与风控策略专员 | BaiQuant 因子模型设计、数据验证、边界测试与每日收盘决策单 | 定稿基线策略与方法论时 handoff 给 `沉淀` |
 | **沉淀** | 个人 AI 资产与 LLM-Wiki 管家 | 价值筛选、LLM-Wiki 去重融合、精细分类、严格脱敏、同步 `baiqwe/Bai`、待确定区提醒 | 接收 `@沉淀` / handoff；封装为可迁移 Skill `bai-knowledge-curator` |
 
 ## 二、主人明确的刚性协作边界（2026-12-26）
@@ -28,3 +30,11 @@ cross_refs:
   - **Gemini（作战全能机器人等分析/主控角色）**：负责问题诊断、制定方案、审 Diff 与审核验收，**不再直接动手改站或改码**。
   - **Codex**：统一负责所有具体干活执行（包括 GeFeiSites 建站改稿、外部独立站改码、具体 Bug/SEO/UI 修补），完成后交回 Gemini 审核验收。
   - 所有网站改动同步遵守 [`01-bootstrap/rules/website-change-rules.md`](../../01-bootstrap/rules/website-change-rules.md) 的 L0/L1/L2 分级审批保护规则。
+
+## 三、高风险架构设计姿势：三模型独立黑盒设计 + 交叉互评收敛（2026-12-31 实战验证）
+
+适用于量化风控、系统架构、关键商业决策等**单模型易产生盲区或逻辑死锁**的高风险设计任务：
+1. **Round 1（独立黑盒设计）**：将同一份约束需求分别交给 **Antigravity / Claude / Codex** 独立完成完整方案（彼此不可见，防锚定效应与从众偏误）。
+2. **Round 2（交叉盲审互评）**：将三份 R1 方案互相交叉审阅，强制挑出隐藏时序冲突、动作矛盾、量纲错误、死锁条件与过度复杂因子。
+3. **Final（单一真源融合收敛）**：吸收各家最强机制、剔除互评暴露的缺陷，收敛为单一权威规则表（Single Source of Truth）交主人拍板。
+- **标杆案例**：[`BaiQuant 决策因子模型 V2.0`](../../06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md)（通过三模型互评消除了突破时序未来函数、空仓净值反弹死锁与付费因子依赖）。
