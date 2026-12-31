@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-31 — 跨 Bot 投递沉淀：[MERGE] BaiQuant 决策因子模型原地升级至 V2.2.2（三方三轮会签 3/3 PASS 冻结定稿）
+- `[MERGE]` 原地升级 `06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md`（不新建重复版本文件，保持单一权威规范页）：从 V2.0 初始先验基线升级为基于 50 万 5 年真实回测与三轮红队会签 3/3 PASS 的 **V2.2.2 冻结定稿**（新增 PIT 唯一互斥三风格归轨、可执行 `Q/H/S` 公式与科技 65% 技术权重、取消 `20k` 死锁、闭合 `F/T_real/RR/2R₀` 止盈与止损冷却、`C3` 时点隔离、`W2` 盘中零未来数据独立分支、16 条验收边界用例与 Gate 0 验证重排）。
+- 同步刷新 `WIKI_INDEX.md`（61 篇）、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-31 — 跨 Bot 投递沉淀：[CREATE/MERGE] BaiQuant 决策因子模型 V2.0 基线策略 & 三模型黑盒互评方法论
 - `[CREATE]` `06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md`（及 `raw-reviews/{r1,r2}_{antigravity,claude,codex}.md` 6 份三方互评原稿）— 归档量化机器人投递、主人拍板采纳的 A 股消费/科技偏左侧低频量化决策因子模型 V2.0 基线策略（8 条一票否决硬门禁、消费/科技双尺估值、5 条互斥路径、闭合跳空风险公式、跌停卖出待执行台账与无死锁空仓恢复试验）。
 - `[MERGE]` 在 `02-ai-craft/playbooks/multi-agent-collaboration.md` 新增「量化机器人」角色并提炼「三模型独立黑盒设计 + 交叉互评收敛」高风险架构设计方法论，与 BaiQuant V2.0 建立双向交叉链接；刷新 `WIKI_INDEX.md`（61 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。

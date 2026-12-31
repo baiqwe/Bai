@@ -63,5 +63,5 @@
 | [`05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md`](./05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md) | 领养式 AI 宠物（OC × 真实宠物电子化）竞品调研与软件版 MVP 设计 | `OC`, `AI宠物`, `竞品调研`, `MVP` | 2026-12-29 |
 | [`05-research/deep-dives/oc-community-links-directory-2026-12.md`](./05-research/deep-dives/oc-community-links-directory-2026-12.md) | OC 赛道链接手册：用户在哪 · 竞品在哪 · 资讯源 | `OC`, `渠道地图`, `竞品清单`, `资讯源` | 2026-12-29 |
 | [`05-research/deep-dives/oc-management-market-research-2026-12.md`](./05-research/deep-dives/oc-management-market-research-2026-12.md) | OC 管理赛道深度调研：客户画像、需求路径、痛点与竞品（含海外与 PC 端） | `OC`, `OC管理`, `用户画像`, `竞品调研` | 2026-12-29 |
-| [`06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md`](./06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md) | BaiQuant 决策因子模型 V2.0（三模型黑盒互评融合基线策略） | `BaiQuant`, `A股量化`, `决策因子模型`, `左侧低频` | 2026-12-31 |
+| [`06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md`](./06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md) | BaiQuant 决策因子模型 V2.2.2（三方三轮会签 3/3 PASS 冻结定稿） | `BaiQuant`, `A股量化`, `V2.2.2冻结定稿`, `PIT三风格归轨` | 2026-12-31 |
 | [`06-life-and-personal/renovation/preferences-and-standards.md`](./06-life-and-personal/renovation/preferences-and-standards.md) | Home Renovation Preferences | - | 2026-12-03 |

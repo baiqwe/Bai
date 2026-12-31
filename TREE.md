@@ -72,7 +72,7 @@ Bai/
 │
 ├── 06-life-and-personal/                                         # 【生活实用与个人专项】
 │   ├── renovation/preferences-and-standards.md
-│   └── quant-investing/baiquant/                                 # BaiQuant A股量化决策因子模型 V2.0 基线（含三模型黑盒互评 raw-reviews/）
+│   └── quant-investing/baiquant/                                 # BaiQuant 决策因子模型 V2.2.2（三方三轮会签 3/3 PASS 冻结定稿 + raw-reviews/）
 │
 ├── 99-inbox-triage/                                              # 【待确定区：分诊缓冲池】
 │   ├── README.md
