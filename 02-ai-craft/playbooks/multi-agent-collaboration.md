@@ -9,6 +9,7 @@ cross_refs:
   - 01-bootstrap/rules/global-rules.md
   - 01-bootstrap/rules/website-change-rules.md
   - 06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md
+  - 06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md
 ---
 
 # 多 Agent 分工与协作姿势
@@ -31,10 +32,10 @@ cross_refs:
   - **Codex**：统一负责所有具体干活执行（包括 GeFeiSites 建站改稿、外部独立站改码、具体 Bug/SEO/UI 修补），完成后交回 Gemini 审核验收。
   - 所有网站改动同步遵守 [`01-bootstrap/rules/website-change-rules.md`](../../01-bootstrap/rules/website-change-rules.md) 的 L0/L1/L2 分级审批保护规则。
 
-## 三、高风险架构设计姿势：三模型独立黑盒设计 + 交叉互评收敛（2026-12-31 实战验证）
+## 三、高风险架构设计姿势：多模型独立黑盒设计 + 交叉盲审收敛（三方 → 四方闭环，2026-12-31 实战验证）
 
 适用于量化风控、系统架构、关键商业决策等**单模型易产生盲区或逻辑死锁**的高风险设计任务：
-1. **Round 1（独立黑盒设计）**：将同一份约束需求分别交给 **Antigravity / Claude / Codex** 独立完成完整方案（彼此不可见，防锚定效应与从众偏误）。
-2. **Round 2（交叉盲审互评）**：将三份 R1 方案互相交叉审阅，强制挑出隐藏时序冲突、动作矛盾、量纲错误、死锁条件与过度复杂因子。
-3. **Final（单一真源融合收敛）**：吸收各家最强机制、剔除互评暴露的缺陷，收敛为单一权威规则表（Single Source of Truth）交主人拍板。
-- **标杆案例**：[`BaiQuant 决策因子模型 V2.0`](../../06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md)（通过三模型互评消除了突破时序未来函数、空仓净值反弹死锁与付费因子依赖）。
+1. **Round 1（独立黑盒设计）**：将同一份约束需求分别交给 **Antigravity / Claude / Codex**（并可引入 **DeepSeek Harness `dsh`** 形成四方独立视角）独立完成完整方案（彼此不可见，防锚定效应与从众偏误）。
+2. **Round 2+（交叉盲审与受控迭代）**：交叉审阅暴露隐藏时序冲突、未来函数、动作矛盾、死锁条件与过拟合隐患，配合固定数据集与确定性脚本逐轮受控验证。
+3. **Final（单一真源冻结收敛）**：吸收各家最强机制、剔除证伪路径，收敛为单一权威规则表（Single Source of Truth）交主人拍板。
+- **标杆案例**：[`BaiQuant V2.2.2 决策因子规范`](../../06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md) 与 [`BaiQuant V4 R1–R3 四方回测及 R3_C 前瞻纸盘定稿`](../../06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md)（四方评审闭环将 50 万 5 年回测从 V2.1 `-3.85%` 稳步收敛至 `R3_C +24.38% / MDD 4.98% / LOYO 全正`）。

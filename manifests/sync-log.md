@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-31 — 跨 Bot 投递沉淀：[CREATE/MERGE] BaiQuant V4 三轮回测与 R3_C 前瞻纸盘定稿（四方评审闭环）
+- `[CREATE]` `06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md`（及 `raw-reviews/v4_r{1,2,3}_report.md` 3 份完整原报归档）— 归档量化机器人引入 DeepSeek Harness（`dsh`）四方评审后的 R1/R2/R3 三轮 50 万 5 年受控回测、全维压测与 `2027-01-04` 前瞻纸盘定稿（主组 `R3_C`：`+24.38%`, MDD `4.98%`, 胜率 `60%`, 双费 `+17.42%`, 去 Top3 `+1.82%`, LOYO 全正；对照 `R3_A` 14/14 逐字节复现 `R2_D`）。
+- `[MERGE]` 同步更新 `baiquant-factor-model-v2.md` 版本演进链与 `02-ai-craft/playbooks/multi-agent-collaboration.md`（升级为含 DeepSeek Harness 的四方评审闭环姿势）；刷新 `WIKI_INDEX.md`（62 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-31 — 跨 Bot 投递沉淀：[MERGE] BaiQuant 决策因子模型原地升级至 V2.2.2（三方三轮会签 3/3 PASS 冻结定稿）
 - `[MERGE]` 原地升级 `06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md`（不新建重复版本文件，保持单一权威规范页）：从 V2.0 初始先验基线升级为基于 50 万 5 年真实回测与三轮红队会签 3/3 PASS 的 **V2.2.2 冻结定稿**（新增 PIT 唯一互斥三风格归轨、可执行 `Q/H/S` 公式与科技 65% 技术权重、取消 `20k` 死锁、闭合 `F/T_real/RR/2R₀` 止盈与止损冷却、`C3` 时点隔离、`W2` 盘中零未来数据独立分支、16 条验收边界用例与 Gate 0 验证重排）。
 - 同步刷新 `WIKI_INDEX.md`（61 篇）、`TREE.md` 与 `manifests/inventory.json`。

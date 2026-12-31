@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-31｜共收录 **61** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-31｜共收录 **62** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -53,15 +53,16 @@
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md) | VPS / Orca / GeFeiSites 运维与避坑备忘（脱敏版） | `VPS`, `Orca`, `CloudflareTunnel`, `运维避坑` | 2026-12-29 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/oracle-vps-ip-block-hardening-2026-12.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/oracle-vps-ip-block-hardening-2026-12.md) | Oracle Cloud VPS 抗 IP 封锁与失联加固 SOP（代理收敛 / Tailscale / 备用 IP / 串口控制台） | `VPS`, `OracleCloud`, `Tailscale`, `sing-box` | 2026-12-29 |
 | [`04-content-creation/publishing-sop/wechat-publishing-sop.md`](./04-content-creation/publishing-sop/wechat-publishing-sop.md) | 微信公众号写稿与推送工作流 | - | 2026-12-03 |
-| [`04-content-creation/wechat-articles/2026-11-30/apple-harbor-ai.md`](./04-content-creation/wechat-articles/2026-11-30/apple-harbor-ai.md) | 苹果也研究AI了？新出的苹果AI应用Harbor是什么？ | - | 2026-11-30 |
-| [`04-content-creation/wechat-articles/2026-12-02/baidu-unlimited-svg.md`](./04-content-creation/wechat-articles/2026-12-02/baidu-unlimited-svg.md) | 只剩一张 PNG，还能改 Logo 吗？百度开源了一个新模型 | - | 2026-12-02 |
+| [`04-content-creation/wechat-articles/2026-11-30/apple-harbor-ai.md`](./04-content-creation/wechat-articles/2026-11-30/apple-harbor-ai.md) | 苹果也研究AI了？新出的苹果AI应用Harbor是什么？ | - | 2026-12-03 |
+| [`04-content-creation/wechat-articles/2026-12-02/baidu-unlimited-svg.md`](./04-content-creation/wechat-articles/2026-12-02/baidu-unlimited-svg.md) | 只剩一张 PNG，还能改 Logo 吗？百度开源了一个新模型 | - | 2026-12-03 |
 | [`04-content-creation/wechat-articles/2026-12-03/ai-design-system-guide.md`](./04-content-creation/wechat-articles/2026-12-03/ai-design-system-guide.md) | AI写网页样式纯靠抽奖？你该掌握一套设计语言！ | - | 2026-12-03 |
-| [`04-content-creation/wechat-articles/2026-12-09/nano-banana-3.md`](./04-content-creation/wechat-articles/2026-12-09/nano-banana-3.md) | Google正式发布Nano Banana 3：一键拆图层、点选改像素，AI生图终于告别“抽卡”了？ | - | 2026-12-09 |
-| [`04-content-creation/wechat-articles/2026-12-14/gpt-6-3-astra.md`](./04-content-creation/wechat-articles/2026-12-14/gpt-6-3-astra.md) | GPT-6.3 Astra发布：性能追平Claude Fable 5.2，单任务成本却只要四分之一？ | - | 2026-12-14 |
+| [`04-content-creation/wechat-articles/2026-12-09/nano-banana-3.md`](./04-content-creation/wechat-articles/2026-12-09/nano-banana-3.md) | Google正式发布Nano Banana 3：一键拆图层、点选改像素，AI生图终于告别“抽卡”了？ | - | 2026-12-03 |
+| [`04-content-creation/wechat-articles/2026-12-14/gpt-6-3-astra.md`](./04-content-creation/wechat-articles/2026-12-14/gpt-6-3-astra.md) | GPT-6.3 Astra发布：性能追平Claude Fable 5.2，单任务成本却只要四分之一？ | - | 2026-12-03 |
 | [`05-research/ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md`](./05-research/ai-industry/2026-12-03-ai-models-and-ai-news-raw-v3.md) | last30days v4.8.1: AI models and AI news | - | 2026-12-03 |
 | [`05-research/deep-dives/README.md`](./05-research/deep-dives/README.md) | 深度调研与横纵分析归档区 | `横纵分析`, `竞品调研`, `DeepResearch`, `OC赛道` | 2026-12-29 |
 | [`05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md`](./05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md) | 领养式 AI 宠物（OC × 真实宠物电子化）竞品调研与软件版 MVP 设计 | `OC`, `AI宠物`, `竞品调研`, `MVP` | 2026-12-29 |
 | [`05-research/deep-dives/oc-community-links-directory-2026-12.md`](./05-research/deep-dives/oc-community-links-directory-2026-12.md) | OC 赛道链接手册：用户在哪 · 竞品在哪 · 资讯源 | `OC`, `渠道地图`, `竞品清单`, `资讯源` | 2026-12-29 |
 | [`05-research/deep-dives/oc-management-market-research-2026-12.md`](./05-research/deep-dives/oc-management-market-research-2026-12.md) | OC 管理赛道深度调研：客户画像、需求路径、痛点与竞品（含海外与 PC 端） | `OC`, `OC管理`, `用户画像`, `竞品调研` | 2026-12-29 |
 | [`06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md`](./06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md) | BaiQuant 决策因子模型 V2.2.2（三方三轮会签 3/3 PASS 冻结定稿） | `BaiQuant`, `A股量化`, `V2.2.2冻结定稿`, `PIT三风格归轨` | 2026-12-31 |
+| [`06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md`](./06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md) | BaiQuant V4 三轮迭代回测与 R3_C 前瞻纸盘定稿（2027-01-04 基线） | `BaiQuant`, `V4回测`, `R3_C纸盘基线`, `DeepSeekHarness` | 2026-12-31 |
 | [`06-life-and-personal/renovation/preferences-and-standards.md`](./06-life-and-personal/renovation/preferences-and-standards.md) | Home Renovation Preferences | - | 2026-12-03 |

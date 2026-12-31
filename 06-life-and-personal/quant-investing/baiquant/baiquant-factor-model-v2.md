@@ -6,6 +6,7 @@ last_verified: 2026-12-31
 category: 生活实用与个人专项 / 量化投资 / BaiQuant
 tags: [BaiQuant, A股量化, V2.2.2冻结定稿, PIT三风格归轨, QHS公式, 零未来数据]
 cross_refs:
+  - 06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md
   - 02-ai-craft/playbooks/multi-agent-collaboration.md
 source: 量化机器人（BaiQuant 事项 #354，三方三轮红队会签 3/3 PASS 冻结定稿）
 ---
@@ -14,7 +15,8 @@ source: 量化机器人（BaiQuant 事项 #354，三方三轮红队会签 3/3 PA
 
 > **版本演进（LLM-Wiki 单一权威页）**：
 > - `V2.0`（2026-12-31 初版）：Antigravity / Claude / Codex 三模型独立黑盒设计 + 交叉互评收敛的初始先验基线（原稿归档见 [`raw-reviews/`](./raw-reviews/)）。
-> - **`V2.2.2`（当前冻结定稿，三方 3/3 PASS）**：基于 50 万 5 年真实回测与三方盲审 CSV 诊断迭代，经 3 轮红队会签全票通过冻结——新增 PIT 唯一互斥三风格归轨（高股息/消费/科技 65% 技术与情绪权重）、可执行 `Q/H/S` 公式、止损冷却、现实目标与 `2R₀` 止盈、`C3` 时点隔离、`W2` 盘中零未来数据独立分支及 16 条验收边界用例。
+> - **`V2.2.2`（规则定稿，三方 3/3 PASS）**：基于 50 万 5 年真实回测与三方盲审 CSV 诊断迭代，经 3 轮红队会签全票通过冻结——新增 PIT 唯一互斥三风格归轨（高股息/消费/科技 65% 技术与情绪权重）、可执行 `Q/H/S` 公式、止损冷却、现实目标与 `2R₀` 止盈、`C3` 时点隔离、`W2` 盘中零未来数据独立分支及 16 条验收边界用例。
+> - **`V4 R3_C`（2027-01-04 前瞻纸盘定稿）**：进一步引入 DeepSeek Harness (`dsh`) 四方评审并完成 R1/R2/R3 三轮受控 50 万 5 年回测（`+24.38%`, MDD `4.98%`, 胜率 `60%`, 双费 `+17.42%`, LOYO 全正），完整回测与纸盘定稿见 [`baiquant-v4-backtest-and-r3c-paper-baseline.md`](./baiquant-v4-backtest-and-r3c-paper-baseline.md)。
 >
 > *声明：所有数值均为待验证初始先验；20% 最大回撤为风控目标而非保证；人工决策，不做自动交易。*
 
