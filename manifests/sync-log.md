@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-31 — 跨 Bot 投递沉淀：[CREATE/MERGE] BaiQuant V6.0 多板块分轨架构蓝图（四方两轮互评）+ R3_C 扩池实证
+- `[CREATE]` `06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md` — 归档 Antigravity / Claude / Codex / DeepSeek Harness 四方两轮互评收敛的 BaiQuant V6.0 全市场多板块分轨蓝图（4+1 互斥分轨、轨内独立冷却 + 120–252 日滚动峰值防死锁与 6%–8% 探针仓位、三阶务实仓位晋级标准与 Gate 1 E1/E2/E3 最小受控实验矩阵）。
+- `[MERGE]` 原地融合 Item #366（扩池 100 科技 + 放开 `C3_trend` 席位 20 组账本实证，证伪“单一科技扩池即可达 5–6 成仓位”——均仓最高 `8.90%`、中位 `0%`、`tier≥2` 为 `0` 天、`18–22` 从 `+5.99%` 反跌至 `+1.58%`）入 `baiquant-v4-backtest-and-r3c-paper-baseline.md`，留档完整原报 `raw-reviews/r3c_expand_report.md`，并在 `baiquant-factor-model-v2.md` 补全 V6.0 双向交叉链接；刷新 `WIKI_INDEX.md`（63 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-31 — 跨 Bot 投递沉淀：[MERGE] BaiQuant 三大冻结版本 2018–2022 跨周期样本外回测与 V5_A 证伪
 - `[MERGE]` 原地融合升级 `06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md`（不新建重复碎片页，保持 62 篇权威 Wiki 架构）并留档完整原报 `raw-reviews/bt_2018_2022_report.md` — 新增 `V4_R3_C`、`V5_A`、`V3_A_high` 三大冻结版本在 2018–2022（1,215 交易日、熊牛熊完整周期）与 2022–2026 双周期标准/双费全维对照，明确 `V4_R3_C` 为唯一双周期双费全正策略（早期 `+5.99%`/MDD `4.42%`/5 自然年全正，后期 `+24.38%`/MDD `4.98%`），正式证伪 `V5_A` 高仓位+双 ETF 共享回撤锁机制（早期 `-4.78%`、786 天禁增、最长水下 910 日），同步揭示 60 股幸存者偏差与三版均缺乏高仓位跑赢证据的诚实边界。
 - `[MERGE]` 同步更新 `baiquant-factor-model-v2.md` 演进摘要、`WIKI_INDEX.md`（62 篇）、`TREE.md` 与 `manifests/inventory.json`。

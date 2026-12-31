@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:05:02Z",
+  "updated_at": "2026-12-31T06:27:22Z",
   "repo": "https://github.com/baiqwe/Bai",
   "owner": "bai blanc / 小白",
   "portable_skill": "01-bootstrap/skills/bai-knowledge-curator/SKILL.md",
@@ -14,7 +14,7 @@
     },
     "mcps_total": 2,
     "agents_total": 3,
-    "wiki_pages_total": 62,
+    "wiki_pages_total": 63,
     "site_building_stages": 6,
     "site_building_subfolders": 15,
     "pending_triage_count": 0
@@ -452,6 +452,7 @@
     "05-research/deep-dives/oc-management-market-research-2026-12.md",
     "06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md",
     "06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md",
+    "06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md",
     "06-life-and-personal/renovation/preferences-and-standards.md"
   ]
 }

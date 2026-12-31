@@ -7,6 +7,7 @@ category: 生活实用与个人专项 / 量化投资 / BaiQuant
 tags: [BaiQuant, A股量化, V2.2.2冻结定稿, PIT三风格归轨, QHS公式, 零未来数据]
 cross_refs:
   - 06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md
+  - 06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md
   - 02-ai-craft/playbooks/multi-agent-collaboration.md
 source: 量化机器人（BaiQuant 事项 #354，三方三轮红队会签 3/3 PASS 冻结定稿）
 ---
@@ -16,7 +17,8 @@ source: 量化机器人（BaiQuant 事项 #354，三方三轮红队会签 3/3 PA
 > **版本演进（LLM-Wiki 单一权威页）**：
 > - `V2.0`（2026-12-31 初版）：Antigravity / Claude / Codex 三模型独立黑盒设计 + 交叉互评收敛的初始先验基线（原稿归档见 [`raw-reviews/`](./raw-reviews/)）。
 > - **`V2.2.2`（规则定稿，三方 3/3 PASS）**：基于 50 万 5 年真实回测与三方盲审 CSV 诊断迭代，经 3 轮红队会签全票通过冻结——新增 PIT 唯一互斥三风格归轨（高股息/消费/科技 65% 技术与情绪权重）、可执行 `Q/H/S` 公式、止损冷却、现实目标与 `2R₀` 止盈、`C3` 时点隔离、`W2` 盘中零未来数据独立分支及 16 条验收边界用例。
-> - **`V4 R3_C`（2027-01-04 前瞻纸盘定稿 + 2018–2022 跨周期验证）**：引入 DeepSeek Harness (`dsh`) 四方评审并完成 R1/R2/R3 三轮受控回测（2022–2026 `+24.38%` / MDD `4.98%` / 双费 `+17.42%` / LOYO 全正），随后通过 2018–2022 熊牛熊跨周期样本外检验（`+5.99%` / MDD `4.42%` / 5 自然年全正 / 双费 `+4.35%`），成为唯一双周期双费全正基线，同时证伪 `V5_A` 共享回撤锁机制（2018–2022 `-4.78%`、786 天禁增）；详见 [`baiquant-v4-backtest-and-r3c-paper-baseline.md`](./baiquant-v4-backtest-and-r3c-paper-baseline.md)。
+> - **`V4 R3_C`（2027-01-04 前瞻纸盘定稿 + 2018–2022 跨周期验证）**：引入 DeepSeek Harness (`dsh`) 四方评审并完成 R1/R2/R3 三轮受控回测（2022–2026 `+24.38%` / MDD `4.98%` / 双费 `+17.42%` / LOYO 全正），随后通过 2018–2022 熊牛熊跨周期样本外检验（`+5.99%` / MDD `4.42%` / 5 自然年全正 / 双费 `+4.35%`），成为唯一双周期双费全正基线，同时证伪 `V5_A` 共享回撤锁机制（2018–2022 `-4.78%`、786 天禁增）与“单一科技扩池 100 只即可达 5–6 成仓位”（均仓上限仅 `8.90%`、18–22 反跌）；详见 [`baiquant-v4-backtest-and-r3c-paper-baseline.md`](./baiquant-v4-backtest-and-r3c-paper-baseline.md)。
+> - **`V6.0`（全市场多板块分轨演进蓝图）**：四方两轮互评收敛的 4+1 互斥分轨（T1 科技 / T2 红利公用 / T3 消费门控 / T4 周期右侧 / T5 预留）、轨内独立冷却 + 120–252 日滚动峰值防死锁与 Gate 1 最小实验蓝图，详见 [`baiquant-v6-multisector-blueprint.md`](./baiquant-v6-multisector-blueprint.md)。
 >
 > *声明：所有数值均为待验证初始先验；20% 最大回撤为风控目标而非保证；人工决策，不做自动交易。*
 

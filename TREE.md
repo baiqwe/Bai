@@ -72,7 +72,7 @@ Bai/
 │
 ├── 06-life-and-personal/                                         # 【生活实用与个人专项】
 │   ├── renovation/preferences-and-standards.md
-│   └── quant-investing/baiquant/                                 # BaiQuant 决策因子 V2.2.2 规范 + V4 三轮与 2018–2022 跨周期实证 / R3_C 纸盘定稿（含 raw-reviews/）
+│   └── quant-investing/baiquant/                                 # BaiQuant V2.2.2 规范 + V4/扩池/跨周期实证与 R3_C 纸盘定稿 + V6.0 多板块分轨蓝图（含 raw-reviews/）
 │
 ├── 99-inbox-triage/                                              # 【待确定区：分诊缓冲池】
 │   ├── README.md

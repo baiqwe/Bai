@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-31｜共收录 **62** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2026-12-31｜共收录 **63** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -65,4 +65,5 @@
 | [`05-research/deep-dives/oc-management-market-research-2026-12.md`](./05-research/deep-dives/oc-management-market-research-2026-12.md) | OC 管理赛道深度调研：客户画像、需求路径、痛点与竞品（含海外与 PC 端） | `OC`, `OC管理`, `用户画像`, `竞品调研` | 2026-12-29 |
 | [`06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md`](./06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md) | BaiQuant 决策因子模型 V2.2.2（三方三轮会签 3/3 PASS 冻结定稿） | `BaiQuant`, `A股量化`, `V2.2.2冻结定稿`, `PIT三风格归轨` | 2026-12-31 |
 | [`06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md`](./06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md) | BaiQuant V4 三轮迭代回测、2018–2022 跨周期实证与 R3_C 纸盘定稿（2027-01-04 基线） | `BaiQuant`, `V4回测`, `跨周期样本外`, `R3_C纸盘基线` | 2026-12-31 |
+| [`06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md`](./06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md) | BaiQuant V6.0 全市场多板块分轨策略蓝图（四方两轮互评收敛定稿） | `BaiQuant`, `V6多板块分轨`, `4+1互斥架构`, `轨内独立冷却` | 2026-12-31 |
 | [`06-life-and-personal/renovation/preferences-and-standards.md`](./06-life-and-personal/renovation/preferences-and-standards.md) | Home Renovation Preferences | - | 2026-12-03 |
