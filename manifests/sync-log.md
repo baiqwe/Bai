@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-31 — 跨 Bot 投递沉淀：[MERGE] BaiQuant 三大冻结版本 2018–2022 跨周期样本外回测与 V5_A 证伪
+- `[MERGE]` 原地融合升级 `06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md`（不新建重复碎片页，保持 62 篇权威 Wiki 架构）并留档完整原报 `raw-reviews/bt_2018_2022_report.md` — 新增 `V4_R3_C`、`V5_A`、`V3_A_high` 三大冻结版本在 2018–2022（1,215 交易日、熊牛熊完整周期）与 2022–2026 双周期标准/双费全维对照，明确 `V4_R3_C` 为唯一双周期双费全正策略（早期 `+5.99%`/MDD `4.42%`/5 自然年全正，后期 `+24.38%`/MDD `4.98%`），正式证伪 `V5_A` 高仓位+双 ETF 共享回撤锁机制（早期 `-4.78%`、786 天禁增、最长水下 910 日），同步揭示 60 股幸存者偏差与三版均缺乏高仓位跑赢证据的诚实边界。
+- `[MERGE]` 同步更新 `baiquant-factor-model-v2.md` 演进摘要、`WIKI_INDEX.md`（62 篇）、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-31 — 跨 Bot 投递沉淀：[CREATE/MERGE] BaiQuant V4 三轮回测与 R3_C 前瞻纸盘定稿（四方评审闭环）
 - `[CREATE]` `06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md`（及 `raw-reviews/v4_r{1,2,3}_report.md` 3 份完整原报归档）— 归档量化机器人引入 DeepSeek Harness（`dsh`）四方评审后的 R1/R2/R3 三轮 50 万 5 年受控回测、全维压测与 `2027-01-04` 前瞻纸盘定稿（主组 `R3_C`：`+24.38%`, MDD `4.98%`, 胜率 `60%`, 双费 `+17.42%`, 去 Top3 `+1.82%`, LOYO 全正；对照 `R3_A` 14/14 逐字节复现 `R2_D`）。
 - `[MERGE]` 同步更新 `baiquant-factor-model-v2.md` 版本演进链与 `02-ai-craft/playbooks/multi-agent-collaboration.md`（升级为含 DeepSeek Harness 的四方评审闭环姿势）；刷新 `WIKI_INDEX.md`（62 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
