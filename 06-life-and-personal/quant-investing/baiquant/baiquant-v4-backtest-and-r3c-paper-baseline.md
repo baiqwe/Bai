@@ -143,4 +143,4 @@ source: 量化机器人（BaiQuant 事项 #362 V4 R1–R3；事项 #364 2018–2
 - 第三轮终局报告（2022–2026）：[`raw-reviews/v4_r3_report.md`](./raw-reviews/v4_r3_report.md)
 - 三大冻结版本 2018–2022 跨周期样本外回测原报：[`raw-reviews/bt_2018_2022_report.md`](./raw-reviews/bt_2018_2022_report.md)（本地临时明细曾生成于 `/tmp/baiquant_bt_2018_2022/`）
 - Item #366 `R3_C` 扩池 100 科技 + 席位对照 20 组账本原报：[`raw-reviews/r3c_expand_report.md`](./raw-reviews/r3c_expand_report.md)（本地临时明细曾生成于 `/tmp/baiquant_bt_r3c_expand/`）
-- 下一代多板块分轨架构蓝图（V6.0）：[`baiquant-v6-multisector-blueprint.md`](./baiquant-v6-multisector-blueprint.md)
+- Item #369 双基线 `V4` vs `V6.0` 滚动 3 年（24 组）+ 连续 9 年（4 组）稳健性与路径依赖验证（`V4` 9 年 `+38.37%` / 去 2025 仅 `+5.70%`，`V6.0` 9 年 `+52.26%` / 去 2025 `+26.31%`，六窗 `6/6` 正收益且 `5/6` 领先 `V4`）：详见 [`baiquant-v6-multisector-blueprint.md`](./baiquant-v6-multisector-blueprint.md) 第六章及原报 [`raw-reviews/v4_v6_rolling_report.md`](./raw-reviews/v4_v6_rolling_report.md)

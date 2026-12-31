@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2026-12-31 — 跨 Bot 投递沉淀：[MERGE] BaiQuant 双基线 V4 / V6.0 滚动 3 年（24 组）+ 连续 9 年（4 组）稳健性与路径依赖验证
+- `[MERGE]` 原地融合升级 `06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md`（保持 63 篇权威 Wiki 页，不重复建碎片页）并留档完整原报 `raw-reviews/v4_v6_rolling_report.md` — 新增第六章完整归档 Item #369 28 条本地缓存核验账本：`V6.0`（`E1_DIV`）在 6 个滚动 3 年窗口 **`6/6` 正收益**（中位 `+12.30%`，`5/6` 领先 `V4`），`2018–2026` 连续 9 年 **`+52.26%`** / 去 2025 其余 8 年仍赚 **`+26.31%`**（×2 `+23.22%`）、MDD 仅 `7.95%`（同期沪深 300 `-1.99%` / MDD `45.60%`），同时诚实记录 `2020–2022` 最脆弱窗（×1 `+0.17%` / ×2 `-1.81%`）与新易盛同日买卖差 `18,484` 元的路径依赖量化铁证。
+- `[MERGE]` 同步更新 `baiquant-v4-backtest-and-r3c-paper-baseline.md`、`baiquant-factor-model-v2.md`、`WIKI_INDEX.md`（63 篇）、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-31 — 跨 Bot 投递沉淀：[MERGE] BaiQuant V6.0 Gate 1 20 组双周期实证（E1_DIV 突破 / T4 证伪 / T3 消费门对照）
 - `[MERGE]` 原地融合升级 `06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md`（不新建重复碎片页，保持 63 篇权威 Wiki 架构）并留档完整原报 `raw-reviews/v6_gate1_report.md` — 纳入 Item #368 20 组双周期真实账本结果：`E1_DIV`（`V4_R3_C` 科技 + `T2` 红利公用）首次打破低仓位与死锁瓶颈（中位仓位 `24.49%–28.90%`、两窗空仓各仅 `4` 天、22–26 `+42.08%`/×2 `+32.72%`/去前二 `+22.37%`/MDD `9.30%`/Sharpe `1.21`、18–22 `+6.09%`/MDD `6.70%`）；同时记录 `T4` 周期轨前窗虚假暴利证伪（藏格矿业单票停用重跑从 `15.69%` 骤降至 `6.14%`、后窗 `T4` 净亏 `-22,267` 元）及 `T3` 消费宽度门跨窗方向不一致。
 - `[MERGE]` 同步更新 `baiquant-factor-model-v2.md` 演进摘要、`WIKI_INDEX.md`（63 篇）、`TREE.md` 与 `manifests/inventory.json`。
