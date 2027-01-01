@@ -8,6 +8,7 @@ tags: [OC赛道, SEO立项, 投入产出分析, No-AI工具站, GoogleSuggest, R
 cross_refs:
   - 03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-30kw-quantitative-audit-2026-12-29.md
   - 03-site-building/02-site-planning-and-architecture/niche-and-validation/decision-standards.md
+  - 03-site-building/03-product-and-frontend/core-features-and-tools/local-first-interactive-tool-stack.md
   - 05-research/deep-dives/oc-management-market-research-2026-12.md
   - 05-research/deep-dives/oc-community-links-directory-2026-12.md
   - 05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md
@@ -22,6 +23,7 @@ source: 作战全能机器人（OC 会话深度调研报告）
 - 客户画像、需求路径与海内外竞品全景：[`oc-management-market-research-2026-12.md`](../../../05-research/deep-dives/oc-management-market-research-2026-12.md)
 - OC 用户阵地 / 竞品 / 资讯源链接手册：[`oc-community-links-directory-2026-12.md`](../../../05-research/deep-dives/oc-community-links-directory-2026-12.md)
 - 领养式 AI 宠物（OC × 电子宠物）MVP：[`oc-ai-pet-competitor-research-mvp-2026-12.md`](../../../05-research/deep-dives/oc-ai-pet-competitor-research-mvp-2026-12.md)
+- OC 角色工作台前端开源交互技术选型（A7s Builder 1.8.0 + Local-First 架构）：[`local-first-interactive-tool-stack.md`](../../03-product-and-frontend/core-features-and-tools/local-first-interactive-tool-stack.md)
 
 ---
 

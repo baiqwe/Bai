@@ -46,9 +46,9 @@ Bai/
 │   │   ├── niche-and-validation/                                 # 立项决策标准 + 全球 OC 赛道 SEO 调研与两轮 54 词定量核验（含 Option B 破圈）
 │   │   └── domains-and-rdap/                                     # 域名筛选与 RDAP 域龄去伪策略
 │   ├── 03-product-and-frontend/                                  # 三、建站开发与前端视觉
-│   │   ├── templates-and-frameworks/                             # 官方 Pro 模板选型清单 + a7S Builder（Cloudflare 原生 AI SaaS 开源基座）
+│   │   ├── templates-and-frameworks/                             # 官方 Pro 模板选型清单 + a7S Builder 1.8.0（Cloudflare 原生开源建站基座）
 │   │   ├── ai-ui-design/                                         # AI 设计 Skill 姿势 + 零伤SEO实机UI/UX体检指南与 Playwright 脚本
-│   │   └── core-features-and-tools/                              # 工具站通用功能组件与性能优化区
+│   │   └── core-features-and-tools/                              # 重交互 Local-First 工具站开源技术选型（Dexie/xyflow/snapdom/mediabunny/docx+pdf）与性能优化区
 │   ├── 04-seo-and-backlinks/                                     # 四、SEO 优化与外链建设
 │   │   ├── on-page-and-technical-seo/                            # 站内与技术 SEO 规范 + 已起量工具站零干扰拓词指南
 │   │   ├── backlink-pools/                                       # 605+ 外链目录总池 CSV + Cubox 外链原文合集

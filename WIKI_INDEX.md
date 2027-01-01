@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2026-12-31｜共收录 **63** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2027-01-01｜共收录 **64** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -33,8 +33,9 @@
 | [`03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-research-2026-12-29.md`](./03-site-building/02-site-planning-and-architecture/niche-and-validation/global-oc-seo-research-2026-12-29.md) | 全球 OC（Original Character）赛道 SEO 建站深度调研与投入产出分析 | `OC赛道`, `SEO立项`, `投入产出分析`, `No-AI工具站` | 2026-12-29 |
 | [`03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md`](./03-site-building/03-product-and-frontend/ai-ui-design/pro-templates-and-ai-design-skills.md) | AI 做页面防错位与去 AI 感指南：官方 Pro 模板 + AI 设计 Skill 姿势 | `前端UI`, `Pro模板`, `AI设计Skill`, `去AI感` | 2026-12-06 |
 | [`03-site-building/03-product-and-frontend/ai-ui-design/ui-ux-live-audit/README.md`](./03-site-building/03-product-and-frontend/ai-ui-design/ui-ux-live-audit/README.md) | GeFeiSites 站群零伤 SEO 文案 UI/UX 实机体检方法论与 7 站共性避坑指南 | `UI/UX体检`, `零伤SEO`, `Playwright审计`, `AppleHIG` | 2026-12-06 |
-| [`03-site-building/03-product-and-frontend/core-features-and-tools/README.md`](./03-site-building/03-product-and-frontend/core-features-and-tools/README.md) | 工具站通用功能组件与性能优化沉淀区 | `工具站组件`, `性能优化`, `前端复用` | 2026-12-03 |
-| [`03-site-building/03-product-and-frontend/templates-and-frameworks/a7s-builder-starter.md`](./03-site-building/03-product-and-frontend/templates-and-frameworks/a7s-builder-starter.md) | a7S Builder：Cloudflare 原生 AI 独立站开源建站基座调研与用法 | `a7S-Builder`, `Cloudflare`, `TanStack-Start`, `AI-SaaS基座` | 2026-12-15 |
+| [`03-site-building/03-product-and-frontend/core-features-and-tools/README.md`](./03-site-building/03-product-and-frontend/core-features-and-tools/README.md) | 工具站通用功能组件与性能优化沉淀区 | `工具站组件`, `性能优化`, `前端复用`, `Local-First` | 2027-01-01 |
+| [`03-site-building/03-product-and-frontend/core-features-and-tools/local-first-interactive-tool-stack.md`](./03-site-building/03-product-and-frontend/core-features-and-tools/local-first-interactive-tool-stack.md) | 重交互 Local-First 工具站前端开源技术选型（A7s Builder 1.8.0 + OC 工作台实战） | `Local-First`, `前端技术栈`, `A7s-Builder-1.8`, `xyflow` | 2027-01-01 |
+| [`03-site-building/03-product-and-frontend/templates-and-frameworks/a7s-builder-starter.md`](./03-site-building/03-product-and-frontend/templates-and-frameworks/a7s-builder-starter.md) | a7S Builder：Cloudflare 原生 AI/重交互独立站开源建站基座调研与用法（含 1.8.0 实测） | `a7S-Builder`, `Cloudflare`, `TanStack-Start`, `AI-SaaS基座` | 2027-01-01 |
 | [`03-site-building/03-product-and-frontend/templates-and-frameworks/pro-templates-selection.md`](./03-site-building/03-product-and-frontend/templates-and-frameworks/pro-templates-selection.md) | 成熟 UI 体系官方 Pro 模板选型清单 | `Pro模板`, `AntDesignPro`, `shadcn-ui`, `Arco` | 2026-12-15 |
 | [`03-site-building/04-seo-and-backlinks/audit-reports/adventwithfriends_domains_2026-12-02.md`](./03-site-building/04-seo-and-backlinks/audit-reports/adventwithfriends_domains_2026-12-02.md) | Advent With Friends 近期注册及近似域名全量清单（139 个） | - | 2026-12-02 |
 | [`03-site-building/04-seo-and-backlinks/audit-reports/backlink_report_2026-12-01.md`](./03-site-building/04-seo-and-backlinks/audit-reports/backlink_report_2026-12-01.md) | 外链资源池反查报告（近 30 天 & 近 7 天新留外链站点） | - | 2026-12-01 |

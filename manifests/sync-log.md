@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2027-01-01 — 跨 Bot 投递沉淀：[CREATE/MERGE] 重交互 Local-First 工具站开源技术选型 & A7s Builder 1.8.0 实查融合
+- `[CREATE]` `03-site-building/03-product-and-frontend/core-features-and-tools/local-first-interactive-tool-stack.md` — 归档作战全能机器人基于 A7s Builder 1.8.0 实查与 OC 工作台场景沉淀的重交互 Local-First 工具站五大开源模块选型（`dexie`+`zustand`/`zundo`+`browser-fs-access`+`fflate`、`@xyflow/react` 双向弯曲边+圆形辐射布局、`@dnd-kit`+`gsap`+`@zumer/snapdom`、`mediabunny` WebCodecs 纯前端 9:16 MP4、`docx`+`@react-pdf/renderer`+防剧透单文件 HTML 百科）、3 条工程避坑铁律（重包懒加载守 `bundle-budget`、SSR+`<ClientOnly>` 分层、免登录一次性买断 License Key）与三周落地节奏（已脱敏移除本机工作区路径）。
+- `[MERGE]` 同步升级 `03-site-building/03-product-and-frontend/templates-and-frameworks/a7s-builder-starter.md`（补充 1.8.0 实测依赖栈、`playwright.commerce`、`bundle-budget` 与 Admin MCP 联动）、`core-features-and-tools/README.md` 与 `global-oc-seo-research-2026-12-29.md` 双向交叉链接；刷新 `WIKI_INDEX.md`（64 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
+
 ## 2026-12-31 — 跨 Bot 投递沉淀：[MERGE] BaiQuant V6.2 买卖点体检与 84 账本定稿（`V6.2_DY5` 首个 12/12 滚动双费全正主基线）
 - `[MERGE]` 原地融合升级 `06-life-and-personal/quant-investing/baiquant/baiquant-v6-multisector-blueprint.md`（保持 63 篇权威 Wiki 页，不重复建碎片页）并留档完整原报 `raw-reviews/v6_2_report.md` — 新增第八章归档 Item #373 Part A 独立信号体检（`dy ≥ 5%` 120d 中位 `+7.25%`/正率 `74.61%`/触 `-10%` 仅 `12.80%`；T1 `2R卖1/3+3.5ATR` 带内期望 `+6.84%` vs `+5.39%`；`geometry` 20d 中位 `+1.53%` 短期有效）与 Part B 84 账本对照，确立 **`V6.2_DY5`** 为 **2027-01-04 建议盘主基线**（9 年 `+63.57%` / `×2` `+41.93%` / MDD `6.48%`，6 个滚动 3 年窗双费 **`12/12` 全正**，最差窗 `+3.76%` / `+3.54%`），`DCA`/`EXIT`/`FULL` 未过组合关、仅保留人工观察项。
 - `[MERGE]` 同步更新 `baiquant-factor-model-v2.md`、`WIKI_INDEX.md`（63 篇）、`TREE.md` 与 `manifests/inventory.json`。
