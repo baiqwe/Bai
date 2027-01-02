@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2027-01-02 — 跨 Bot 投递沉淀：[MERGE] BaiQuant `V6.3_CLEAN` 56 账本封版定稿（2027-01-04 正式主基线，NOCHASE 证伪淘汰）
+- `[MERGE]` 原地融合升级 `06-life-and-personal/quant-investing/baiquant/baiquant-v6-3-dividend-data-pitfalls-and-clean-audit.md`（保持 66 篇权威 Wiki 页，不新建碎片页）并留档完整原报 `raw-reviews/v6_3_gate2_report.md` — 新增第五章完整归档 Item #454 Gate 2 56 本账 / `52,376` 账户日离线核验：三大 P0 污染清零（假高息 `52→0`、假削息 `20→0`、银行 OCF 单卖 `95→0`），正式封版 **`V6.3_CLEAN`** 为 2027-01-04 建议盘主基线（两档滚动 3 年 `12/12` 全正、9 年 `+59.44%` / `×2` `+41.49%` / MDD `6.94% / 5.92%`，银行 OCF 留仓 250 日配对胜现金 `+16.28%` / `11/12` 日正，同步诚实记录 `2020–2022` 仅 `+123.24` 元安全余量与 `2026-12-30` T2 全池 0 新开快照），并严格按预设规则淘汰 `V6.3_C2_NOCHASE`（`×1` `2020–2022` `-0.436%`、`×2` 去最大赢家 `-3,098.19` 元）。
+- `[MERGE]` 同步更新 `baiquant-v6-multisector-blueprint.md`、`baiquant-factor-model-v2.md`、`WIKI_INDEX.md`（66 篇）、`TREE.md` 与 `manifests/inventory.json`。
+
 ## 2027-01-02 — 跨 Bot 投递沉淀：[CREATE/MERGE] BaiQuant V6.3 四方交叉审计：A 股红利三大 P0 数据口径坑、统计幻觉破案与 `V6.3_CLEAN` 收敛定稿
 - `[CREATE]` `06-life-and-personal/quant-investing/baiquant/baiquant-v6-3-dividend-data-pitfalls-and-clean-audit.md`（及 `raw-reviews/v6_3_r2_{antigravity,codex,claude,deepseek_clean}.md` 4 份原稿归档）— 系统沉淀量化机器人 Item #452 四模型独立只读复算实锤的 A 股红利三大 P0 数据口径陷阱（365 日窗口除权双计伪造高息、中期+末期拆期分红致 100% 假削息误杀、银行 `OCF不足` 存贷款摆动错配）、两大统计幻觉破案（`geometry>pass` 辛普森悖论、`EXIT` 78% 跨轨现金挤占悖论），以及 4/4 全票收敛的 `V6.3_CLEAN`（零自由度纠偏）+ `C2_NO_CHASE`（零参数不追高开）防过拟合裁决与 2027-01-04 开盘前必修扫描口径。
 - `[MERGE]` 同步在 `baiquant-v6-multisector-blueprint.md` 与 `baiquant-factor-model-v2.md` 补全 V6.3 P0 纠偏警示与双向交叉链接；刷新 `WIKI_INDEX.md`（66 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
