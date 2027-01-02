@@ -1,6 +1,6 @@
 # LLM-Wiki 知识总索引（WIKI_INDEX）
 
-> 更新日期：2027-01-01｜共收录 **64** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
+> 更新日期：2027-01-02｜共收录 **65** 个权威 Wiki 页面。**任何 Agent 沉淀新内容前必须先查本表（配合 `wiki_dedup_check.py`），同类主题优先 `MERGE` 融合升级，绝不重复累加！**
 
 | 权威页面路径 | 主题标题 | 标签 | 最近更新 |
 |---|---|---|---|
@@ -22,7 +22,7 @@
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/README.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/README.md) | 26 维建站可行性审核与 Keyword-Lab 工具包 | `26维评分卡`, `keyword-auditor`, `keyword-lab`, `一票否决` | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab-verification-2026-11-30.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab-verification-2026-11-30.md) | Hermes 找词工具验证记录 | - | 2026-11-30 |
 | [`03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab/README.md`](./03-site-building/01-keyword-discovery/auditing-and-scoring/keyword-lab/README.md) | Hermes 独立找词工具 | - | 2026-12-03 |
-| [`03-site-building/01-keyword-discovery/radar-and-sources/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/README.md) | 搜词雷达与多源需求挖掘能力总览 | `搜词雷达`, `统一找词雷达`, `9通道`, `EasyStarter` | 2026-12-16 |
+| [`03-site-building/01-keyword-discovery/radar-and-sources/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/README.md) | 搜词雷达与多源需求挖掘能力总览 | `搜词雷达`, `统一找词雷达`, `9通道`, `EasyStarter` | 2027-01-02 |
 | [`03-site-building/01-keyword-discovery/radar-and-sources/keyword-radar-engine/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/keyword-radar-engine/README.md) | Keyword Radar & Audit Skills (`keyword-discovery` + `keyword-auditor`) | - | 2026-12-03 |
 | [`03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar-v2/README.md`](./03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar-v2/README.md) | 9 通道 3 段式统一找词雷达系统（New-Term-Radar V2 / system-run） | `统一找词雷达`, `9通道`, `三段式漏斗`, `EMD快检` | 2026-12-16 |
 | [`03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar/README.zh-CN.md`](./03-site-building/01-keyword-discovery/radar-and-sources/new-term-radar/README.zh-CN.md) | new-term-radar（新词雷达） | - | 2026-12-03 |
@@ -49,9 +49,10 @@
 | [`03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md`](./03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md) | GSC / GA4 数据运营与反馈闭环及多站只读授权 | `GSC`, `GA4`, `反馈闭环`, `数据运营` | 2026-12-17 |
 | [`03-site-building/05-operations-and-monetization/payment-and-saas/README.md`](./03-site-building/05-operations-and-monetization/payment-and-saas/README.md) | 支付、订阅积分与站长商业化配置 | `Stripe`, `SaaS`, `邮件转发`, `GeFeiSites` | 2026-12-15 |
 | [`03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md`](./03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md) | 爬虫与全网数据采集能力架构（Scrapling / Playwright / Sitemap 监控） | `Scrapling`, `Playwright`, `Sitemap监控`, `爬虫` | 2026-12-03 |
+| [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/cloudflare-d1-bloat-gc-and-zero-cost-guard-2027-01.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/cloudflare-d1-bloat-gc-and-zero-cost-guard-2027-01.md) | Cloudflare D1 雷达库空间膨胀定位、自动 GC 与零付费保护治理实战 | `Cloudflare-D1`, `自动GC`, `零付费保护`, `雷达库运维` | 2027-01-02 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md) | GeFeiSites 全站 Git 主仓库双向同步脚本与标准目录规范（WebHub） | `GeFeiSites`, `WebHub`, `Git双向同步`, `防覆盖` | 2026-12-06 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md) | GeFeiSites 老站迁入与零 SEO 风险验收指南（Next.js / TanStack / 静态回写） | `GeFeiSites`, `老站迁移`, `Next.js`, `TanStack` | 2026-12-06 |
-| [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md) | VPS / Orca / GeFeiSites 运维与避坑备忘（脱敏版） | `VPS`, `Orca`, `CloudflareTunnel`, `运维避坑` | 2026-12-29 |
+| [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md) | VPS / Orca / GeFeiSites 运维与避坑备忘（脱敏版） | `VPS`, `Orca`, `CloudflareTunnel`, `Cloudflare-D1` | 2027-01-02 |
 | [`03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/oracle-vps-ip-block-hardening-2026-12.md`](./03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/oracle-vps-ip-block-hardening-2026-12.md) | Oracle Cloud VPS 抗 IP 封锁与失联加固 SOP（代理收敛 / Tailscale / 备用 IP / 串口控制台） | `VPS`, `OracleCloud`, `Tailscale`, `sing-box` | 2026-12-29 |
 | [`04-content-creation/publishing-sop/wechat-publishing-sop.md`](./04-content-creation/publishing-sop/wechat-publishing-sop.md) | 微信公众号写稿与推送工作流 | - | 2026-12-03 |
 | [`04-content-creation/wechat-articles/2026-11-30/apple-harbor-ai.md`](./04-content-creation/wechat-articles/2026-11-30/apple-harbor-ai.md) | 苹果也研究AI了？新出的苹果AI应用Harbor是什么？ | - | 2026-12-03 |

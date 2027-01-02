@@ -1,5 +1,9 @@
 # 资产沉淀与同步日志
 
+## 2027-01-02 — 跨 Bot 投递沉淀：[CREATE/MERGE] Cloudflare D1 雷达库空间膨胀定位、自动 GC 与零付费保护治理实战
+- `[CREATE]` `03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/cloudflare-d1-bloat-gc-and-zero-cost-guard-2027-01.md` — 归档找数据 Bot（Item #422，`baiqwe/radar-intelligence` `main@02a6501` 实盘验证）Cloudflare D1 雷达库治理全案：定位 `needs-*`/`flow-*`/`slice-*` 孤立页（87.33 MB / 4,586 行）叠加 `ops/capacity.py` 900s 字节预留双计数致撞 340 MB 停机线；固化先 `0600` 备份再安全 GC（`288.51 MB → 202.94 MB`）、`ops/graph_gc.py` 发布后自动回收（实盘盘中 `244.17 MB → 207.72 MB`）、仅清理无依赖历史库 `gptimage2-staging`（释放 `100.96 MB`），以及 `d1 info` vs `d1 list` 缓存差、Free/Paid 套餐核验与 ARM64 误装 x86-64 `gh` 避坑（已严格脱敏私有域名、D1 实例后缀与本地绝对路径）。
+- `[MERGE]` 在 `infra-notes.md` 与 `03-site-building/01-keyword-discovery/radar-and-sources/README.md` 补全双向交叉链接；刷新 `WIKI_INDEX.md`（65 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。
+
 ## 2027-01-01 — 跨 Bot 投递沉淀：[CREATE/MERGE] 重交互 Local-First 工具站开源技术选型 & A7s Builder 1.8.0 实查融合
 - `[CREATE]` `03-site-building/03-product-and-frontend/core-features-and-tools/local-first-interactive-tool-stack.md` — 归档作战全能机器人基于 A7s Builder 1.8.0 实查与 OC 工作台场景沉淀的重交互 Local-First 工具站五大开源模块选型（`dexie`+`zustand`/`zundo`+`browser-fs-access`+`fflate`、`@xyflow/react` 双向弯曲边+圆形辐射布局、`@dnd-kit`+`gsap`+`@zumer/snapdom`、`mediabunny` WebCodecs 纯前端 9:16 MP4、`docx`+`@react-pdf/renderer`+防剧透单文件 HTML 百科）、3 条工程避坑铁律（重包懒加载守 `bundle-budget`、SSR+`<ClientOnly>` 分层、免登录一次性买断 License Key）与三周落地节奏（已脱敏移除本机工作区路径）。
 - `[MERGE]` 同步升级 `03-site-building/03-product-and-frontend/templates-and-frameworks/a7s-builder-starter.md`（补充 1.8.0 实测依赖栈、`playwright.commerce`、`bundle-budget` 与 Admin MCP 联动）、`core-features-and-tools/README.md` 与 `global-oc-seo-research-2026-12-29.md` 双向交叉链接；刷新 `WIKI_INDEX.md`（64 篇）、`TREE.md`、`README.md` 与 `manifests/inventory.json`。

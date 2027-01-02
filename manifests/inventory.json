@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:40:36Z",
+  "updated_at": "2027-01-02T09:41:31Z",
   "repo": "https://github.com/baiqwe/Bai",
   "owner": "bai blanc / 小白",
   "portable_skill": "01-bootstrap/skills/bai-knowledge-curator/SKILL.md",
@@ -14,7 +14,7 @@
     },
     "mcps_total": 2,
     "agents_total": 3,
-    "wiki_pages_total": 64,
+    "wiki_pages_total": 65,
     "site_building_stages": 6,
     "site_building_subfolders": 15,
     "pending_triage_count": 0
@@ -436,6 +436,7 @@
     "03-site-building/05-operations-and-monetization/analytics-and-gsc/README.md",
     "03-site-building/05-operations-and-monetization/payment-and-saas/README.md",
     "03-site-building/06-infrastructure-and-scraping/scraping-and-crawlers/scrapling-and-crawler-architecture.md",
+    "03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/cloudflare-d1-bloat-gc-and-zero-cost-guard-2027-01.md",
     "03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-git-sync/README.md",
     "03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/gefeisites-legacy-migration-playbook.md",
     "03-site-building/06-infrastructure-and-scraping/vps-deploy-and-ops/infra-notes.md",
