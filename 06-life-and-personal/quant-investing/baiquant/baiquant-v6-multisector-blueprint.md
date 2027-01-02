@@ -6,6 +6,7 @@ last_verified: 2026-12-31
 category: 生活实用与个人专项 / 量化投资 / BaiQuant
 tags: [BaiQuant, V6_2_DY5主基线, 12_12双费全正, 买卖点体检, V6多板块分轨, V6_1_TRIM]
 cross_refs:
+  - 06-life-and-personal/quant-investing/baiquant/baiquant-v6-3-dividend-data-pitfalls-and-clean-audit.md
   - 06-life-and-personal/quant-investing/baiquant/baiquant-v4-backtest-and-r3c-paper-baseline.md
   - 06-life-and-personal/quant-investing/baiquant/baiquant-factor-model-v2.md
   - 02-ai-craft/playbooks/multi-agent-collaboration.md
@@ -20,6 +21,7 @@ source: 量化机器人（BaiQuant 事项 #366/#367 V6.0 蓝图；#368 Gate 1；
 > - **滚动 3 年 + 连续 9 年双基线验证（Item #369）**：证实 `V6.0` 跨窗口稳健性（`6/6` 正窗、9 年 `+52.26%` / 去 2025 `+26.31%`），并量化给出路径依赖铁证。
 > - **V6.1 最小修复 70 组裁决（Item #371）**：证伪淘汰 `COOL` / `STOP15` / `AB`；**`V6.1_TRIM`** 精准根治 T2 碎单死循环（减仓 `276 → 3`、碎单 `50 → 0`、成交 `-73.52%`）。
 > - **V6.2 买卖点体检 + 84 账本定稿（Item #373）**：在 `V6.1_TRIM` 上仅叠加 **T2 近 12 个月实付股息率 `dy ≥ 5%`**，确立 **`V6.2_DY5` 为 2027-01-04 建议盘主基线**——成为**首个 6 个滚动 3 年窗双倍成本 `12/12` 全正策略**（9 年 **`+63.57%` / ×2 `+41.93%` / MDD `6.48%`**，滚动最差窗 `+3.76%` / ×2 `+3.54%`），并把科技 `2R 卖 1/3 + 3.5ATR`、红利三笔分批成本、`geometry` 短期跟踪保留为人工观察项（不并入主账）。
+> - **V6.3 四方交叉审计与 P0 口径纠偏（Item #452，2027-01-02）**：四模型只读复算实锤 `V6.2_DY5` 底层存在 **3 项零自由度 P0 口径 Bug**（365 日窗口除权双计伪造高息、中期+末期拆期分红致 100% 假削息误杀、银行 `OCF不足` 存贷款摆动错配），并破案 `geometry>pass` 辛普森悖论与 `EXIT` 78% 跨轨现金挤占悖论；4/4 全票收敛为先跑 **`V6.3_CLEAN` 零自由度纠偏** + 唯一零参数实验 **`C2_NO_CHASE`**（不追高开），**2027-01-04 开盘前必须先修复线上扫描口径**，详见专题页 [`baiquant-v6-3-dividend-data-pitfalls-and-clean-audit.md`](./baiquant-v6-3-dividend-data-pitfalls-and-clean-audit.md)。
 > - *声明：基于冻结池历史回放，存在幸存者偏差与早期估值预热缺口；不涉及当日个股指令，人工决策，不自动交易。*
 
 ---
@@ -224,3 +226,4 @@ source: 量化机器人（BaiQuant 事项 #366/#367 V6.0 蓝图；#368 Gate 1；
 - Item #369 双基线 V4 / V6.0 滚动 3 年 + 连续 9 年稳健性原报：[`raw-reviews/v4_v6_rolling_report.md`](./raw-reviews/v4_v6_rolling_report.md)（本地临时明细曾生成于 `/tmp/baiquant_bt_rolling3y/`）
 - Item #371 V6.1 最小修复 70 组账本裁决原报：[`raw-reviews/v6_1_report.md`](./raw-reviews/v6_1_report.md)（本地临时明细曾生成于 `/tmp/baiquant_bt_v6_1/`）
 - Item #373 V6.2 买卖点体检与 84 账本定稿原报：[`raw-reviews/v6_2_report.md`](./raw-reviews/v6_2_report.md)（本地临时明细曾生成于 `/tmp/baiquant_bt_v6_2/`）
+- Item #452 V6.3 四方交叉审计（A 股红利三大 P0 口径坑、辛普森悖论与 `V6.3_CLEAN` 收敛专题）：[`baiquant-v6-3-dividend-data-pitfalls-and-clean-audit.md`](./baiquant-v6-3-dividend-data-pitfalls-and-clean-audit.md)
